@@ -6,7 +6,7 @@ A colleague asks if you have a minute. Would you rather arrange a call or ask fo
 
 ![Three ways to respond to an interruption](assets/screenshot.png)
 
-[Mobile view](assets/mobile.png)
+[Mobile view](assets/mobile.png) · [Vocabulary preview](assets/vocabulary.png)
 
 ![QR code for the reader](assets/qr.png)
 
@@ -20,7 +20,9 @@ A colleague asks if you have a minute. Would you rather arrange a call or ask fo
 >
 > 可以。能重点看一下重试逻辑吗？剩下的主要是改名。
 
-The 174-page illustrated book covers 68 everyday situations and 12 engineering conversations, from code reviews to incidents. Each of the 52 abbreviations has three examples. In total there are 396 bilingual examples and 80 conversation starters.
+The 196-page illustrated book covers 68 everyday situations and 12 engineering conversations, from code reviews to incidents. Each of the 52 abbreviations has three examples. In total there are 396 bilingual examples and 80 conversation starters.
+
+The [vocabulary list](https://office-english.xiaosang.cc/#vocab) groups 476 highlights into 359 entries. Filter by [engineering](https://office-english.xiaosang.cc/#vocab-T), hide the meanings and try explaining **flaky**. Expand a word for examples, bookmark it for later or [download the CSV](research/词汇表.csv).
 
 Press `/` to search for a Chinese phrase or a term like PR. Use the arrow keys to turn pages. Bookmarks stay in the current browser and are separate for each site and offline copy.
 
@@ -35,7 +37,7 @@ pnpm test
 pnpm start
 ```
 
-The local site runs on port 48761. Edit the [scenarios](book/scenes.json) and [glossary](book/terms.json). Keep IDs and search aliases stable. The build updates the reader, CSV files and PDF.
+The local site runs on port 48761. Edit the [scenarios](book/scenes.json) and [glossary](book/terms.json). The [vocabulary file](book/vocabulary.json) maps highlighted phrases to meanings. Abbreviations reuse the glossary. Keep IDs and search aliases stable. The build updates the reader, CSV files and PDF.
 
 ## Credits
 

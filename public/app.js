@@ -1,10 +1,11 @@
-const {chapters, scenes, terms, sources, topics} = book
+const {chapters, scenes, terms, vocabulary, sources, topics} = book
 const $ = selector => document.querySelector(selector)
 const view = $('#view'), query = $('#q'), library = $('#library')
 const route = () => location.hash.slice(1) || scenes[0].id
 const illustration = code => `<img class="spot" src="illustrations/${code}.webp" width="144" height="96" alt="" decoding="async">`
 const entries = [...scenes, ...terms]
 const byId = new Map(entries.map(s => [s.id, s]))
+const byWord = new Map(vocabulary.map(w => [w.id,w]))
 const byNo = new Map(sources.map(s => [s.no, s]))
 const read = sources.filter(s => s.at)
 const sets = {
@@ -22,7 +23,7 @@ const picks = [
 let saved = new Set()
 try {
   const ids = JSON.parse(localStorage.getItem('inpractice') || '[]')
-  saved = new Set(ids.filter(id => byId.has(id)))
+  saved = new Set(ids.filter(id => byId.has(id) || byWord.has(id)))
 } catch {}
 
 const paths = {
@@ -35,6 +36,7 @@ const paths = {
   D:'M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Zm13 1h2a3 3 0 0 1 0 6h-2M7 3v2m4-2v2m4-2v2',
   T:'m7 7-5 5 5 5m10-10 5 5-5 5m-3-13-4 16',
   saved:'M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4Z',
+  vocab:'M4 18 9 5l5 13m-8-5h6m3-3h5m-5 4h5m-4 4h4',
   terms:'M3 5q5-2 9 1 4-3 9-1v14q-5-2-9 1-4-3-9-1ZM12 6v14',
   sources:'M9 7h11M9 12h11M9 17h11M4 7h.5M4 12h.5M4 17h.5',
   map:'M4 20v-8m8 8V4m8 16V9',
@@ -55,7 +57,9 @@ const link = (href, name, glyph, selected=false) => `<a href="#${href}"${current
 
 function menu(id) {
   const chapter = chapters[id[0]] && byId.has(id) ? id[0] : ''
-  const group = id.startsWith('sources') || byNo.has(id) ? 'sources' : id.startsWith('G') ? 'terms' : id
+  const group = isVocab(id) ? 'vocab'
+    : id.startsWith('sources') || byNo.has(id) ? 'sources'
+    : id.startsWith('G') ? 'terms' : id
   const links = items => Object.entries(items).map(([key,name]) => link(key,name,key,group===key)).join('')
   const siblings = scenes.filter(s => s.id[0]===chapter)
   const items = siblings.map(s => `<a href="#${s.id}"${current(s.id===id)}>${esc(s.title)}</a>`).join('')
@@ -64,7 +68,7 @@ function menu(id) {
     return link(first.id,name,key,key===chapter) + (key===chapter ? `<nav id="topics" aria-label="本章场景"><h2>${name}</h2>${items}</nav>` : '')
   }).join('')
   library.innerHTML = `
-    <div>${link('saved','收藏夹','saved',id==='saved')}${links({terms:'缩写'})}</div>
+    <div>${link('saved','收藏夹','saved',id==='saved')}${links({vocab:'词汇表',terms:'缩写'})}</div>
     <div>${folders}</div>
     <div>${links({picks:'选读',sources:'原帖',map:'场景分布'})}</div>
     <footer>
@@ -72,7 +76,7 @@ function menu(id) {
       ${action('分享外企英语','share','id="share" aria-haspopup="dialog"')}
       <div class="links">
         <a href="https://github.com/holynova/office-english" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#guide" aria-label="关于外企英语 v0.3.3" title="关于">v0.3.3</a>
+        <a href="#guide" aria-label="关于外企英语 v0.3.4" title="关于">v0.3.4</a>
       </div>
     </footer>`
   $('#topics [aria-current]')?.scrollIntoView({block:'nearest'})
@@ -133,6 +137,64 @@ const result = (id,title,extra) => `<a class="result" href="#${id}">${esc(title)
 const original = s => result(s.no,s.title,`${s.likes} 赞 · ${s.at || '仅题名'}`)
 const normalize = s => s.toLowerCase().replace(/[’‘]/g,"'").replace(/[\s、，。？！,.?!：-]+/gu,'')
 const searchText = ({focus,...fields}) => Object.values(fields).flat(2).join(' ')
+const isVocab = id => id==='vocab' || id.startsWith('vocab-')
+const groups = {...chapters,G:'缩写'}
+let hideMeanings = false
+const wordIndex = vocabulary.map(w => {
+  const phrases = w.uses.map(([id,i])=>byId.get(id).focus[i])
+  return normalize([w.en,w.zh,byId.get(w.id)?.full,...phrases].join(' | '))
+})
+
+function wordRow(w) {
+  return `<div class="vocab-row">
+    <details data-word="${w.id}"><summary>
+      <strong lang="en">${esc(w.en)}</strong><span>${esc(w.zh)}</span>
+    </summary></details>
+    ${favorite(w.id)}
+  </div>`
+}
+
+// Only render the sentences the reader opens. The examples stay in the book.
+view.addEventListener('toggle',e => {
+  const d=e.target
+  if (!d.open || !d.dataset.word || d.children.length>1) return
+  const w=byWord.get(d.dataset.word), full=byId.get(w.id)?.full
+  const examples=w.uses.map(([id,i]) => {
+    const item=byId.get(id)
+    const pair=item.prompt ? (i===0 ? item.prompt : item.examples[i-1]) : item.examples[i]
+    return line(pair,item.focus[i])
+  }).join('')
+  const ids=new Set(w.uses.map(([id])=>id))
+  const links=[...ids].map(id => {
+    const item=byId.get(id)
+    return `<a href="#${id}">${esc(item.title || item.term+' 的用法')}${icon('next')}</a>`
+  }).join('')
+  d.insertAdjacentHTML('beforeend',`<div class="usage">${full?'<p lang="en">'+esc(full)+'</p>':''}${examples}<nav>${links}</nav></div>`)
+},true)
+
+function wordList(id,key) {
+  const group=id.split('-')[1]
+  const k=normalize(key)
+  const items=vocabulary.filter((w,i) => {
+    if (k && !wordIndex[i].includes(k)) return false
+    if (group==='saved') return saved.has(w.id)
+    return !Object.hasOwn(groups,group) || w.groups.includes(group)
+  })
+  // Put an exact match (especially a short acronym like PR) before partial matches.
+  const rank=w => w.en.toLowerCase()===key.toLowerCase() ? 0 : w.groups[0]===group ? 1 : 2
+  if (group || key) items.sort((a,b)=>rank(a)-rank(b))
+  const options=Object.entries({saved:'已收藏',...groups}).map(([code,name])=>
+    `<option value="#vocab-${code}" ${code===group?'selected':''}>${name}</option>`).join('')
+  return `<div class="vocabulary${hideMeanings?' recall':''}">
+    <div class="word-tools">
+      <h1>词汇表</h1><span aria-live="polite">${items.length}</span>
+      <select id="word-group" aria-label="筛选词汇"><option value="#vocab">全部分类</option>${options}</select>
+      <button id="recall">${hideMeanings?'显示释义':'隐藏释义'}</button>
+    </div>
+    ${items.map(wordRow).join('') || '<p class="empty">'+(key?'没有找到相关词汇':'暂无收藏')+'</p>'}
+  </div>`
+}
+
 function results(key) {
   const k = normalize(key)
   const match = item => {
@@ -144,12 +206,14 @@ function results(key) {
   const lessons = scenes.filter(s => exact ?
     searchText(s).toLowerCase().split(/[^a-z0-9;&/:]+/).includes(exact.term.toLowerCase()) : match(s))
   const words = exact ? [exact] : terms.filter(match)
+  const phrases = vocabulary.filter((w,i) => !byId.has(w.id) &&
+    (key ? !exact && k && wordIndex[i].includes(k) : saved.has(w.id)))
   const notes = key ? sources.filter(s => exact ? s.keys?.toLowerCase().split(' / ').includes(exact.term.toLowerCase()) : match(s)) : []
   const section = (name,items,render) => items.length ? `<section><h2>${name}</h2>${items.map(render).join('')}</section>` : ''
   return `<div class="title"><h1>${key ? '搜索结果' : '收藏夹'}</h1>${action('返回阅读','close','data-reset')}</div>`+
     (exact ? term(exact) : '') + section('场景',lessons,s => result(s.id,s.title,s.key)) +
-    (exact ? '' : section('缩写',words,term)) + section('原帖',notes,original) +
-    (!lessons.length && !words.length && !notes.length ? `<p class="empty">${key?'没有找到相关内容':'暂无收藏'}</p>` : '')
+    section('词汇',phrases,wordRow) + (exact ? '' : section('缩写',words,term)) + section('原帖',notes,original) +
+    (!lessons.length && !phrases.length && !words.length && !notes.length ? `<p class="empty">${key?'没有找到相关内容':'暂无收藏'}</p>` : '')
 }
 
 const filterTopic = (items,name) => name ? items.filter(s => s.topic===name) : items
@@ -215,8 +279,11 @@ function toggleMenu(open) {
 function render() {
   const id = route(), key = query.value.trim(), where = id.startsWith('term-')?'terms':id
   toggleMenu(false)
-  menu(key?'search':where)
-  view.innerHTML = key ? results(key) : content(where)
+  const learning = isVocab(where)
+  query.placeholder = learning ? '搜索词汇' : '搜索'
+  query.setAttribute('aria-label',learning ? '搜索词汇' : '搜索全书')
+  menu(key && !learning ? 'search' : where)
+  view.innerHTML = learning ? wordList(where,key) : key ? results(key) : content(where)
   document.title = (view.querySelector('h1,h2')?.textContent || '外企英语')+' · 外企英语'
   window.scrollTo(0,0)
   if (!key && where!==id) document.getElementById(id)?.scrollIntoView()
@@ -227,14 +294,41 @@ function navigate() {
   query.blur()
   render()
 }
-window.addEventListener('hashchange',navigate)
+window.addEventListener('hashchange',e => {
+  if (isVocab(route()) && isVocab(new URL(e.oldURL).hash.slice(1))) {
+    render()
+    $('#word-group').focus({preventScroll:true})
+    return
+  }
+  const back=isVocab(route()) && history.state?.vocab
+  if (!back) return navigate()
+  query.value=back.key
+  render()
+  const row=view.querySelector(`[data-word="${CSS.escape(back.id)}"]`)
+  if (row) {
+    row.open=true
+    row.scrollIntoView({block:'center'})
+    row.querySelector('summary').focus({preventScroll:true})
+  }
+  history.replaceState(null,'')
+})
 query.addEventListener('input',render)
-view.addEventListener('change',e => { if(e.target.id==='filter') location.hash=e.target.value })
+view.addEventListener('change',e => { if(['filter','word-group'].includes(e.target.id)) location.hash=e.target.value })
 $('#menu').onclick = () => toggleMenu(!document.body.classList.contains('open'))
 
 document.addEventListener('click',async event => {
   const el = event.target.closest('button,a')
   if (!el) return
+  if (el.id==='recall') {
+    hideMeanings=$('.vocabulary').classList.toggle('recall')
+    if (hideMeanings) view.querySelectorAll('details[open]').forEach(d=>d.open=false)
+    el.textContent=hideMeanings?'显示释义':'隐藏释义'
+    return
+  }
+  const word=el.closest('details[data-word]')
+  if (word && el.hash && isVocab(route()) && !event.metaKey && !event.ctrlKey) {
+    history.replaceState({vocab:{id:word.dataset.word,key:query.value}},'')
+  }
   if (el.hasAttribute('data-reset')) {
     if (query.value) navigate()
     else location.hash=scenes[0].id
@@ -255,8 +349,17 @@ document.addEventListener('click',async event => {
     else saved.add(id)
     try { localStorage.setItem('inpractice',JSON.stringify([...saved])) }
     catch { $('#notice').textContent='浏览器未允许保存，收藏仅在本页有效' }
-    if (route()==='saved' && !query.value) render()
-    else el.outerHTML=favorite(id)
+    if (route()==='vocab-saved' && !saved.has(id)) {
+      el.closest('.vocab-row').remove()
+      const count=view.querySelectorAll('.vocab-row').length
+      if (count) $('.word-tools span').textContent=count
+      else render()
+    } else if (route()==='saved' && !query.value) render()
+    else {
+      el.setAttribute('aria-pressed',String(saved.has(id)))
+      el.title=saved.has(id)?'取消收藏':'收藏'
+      el.setAttribute('aria-label',el.title)
+    }
   }
   if (el.hash==='#'+route() && !el.target) navigate()
 })

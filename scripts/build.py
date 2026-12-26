@@ -57,7 +57,55 @@ csvout('research/双语例句.csv',['编号','情境','角色','英文','中文'
 csvout('research/缩写.csv',['缩写','全称','含义','例句','译文','提示','关联选题'],
        [(t['term'],t['full'],t['zh'],en,zh,t['tip'],','.join(t['refs']) or '补充') for t in terms for en,zh in t['examples']])
 csvout('research/核读笔记.csv',['编号','标题','链接','主题','约在','要点','表达'],[(r['no'],r['title'],r['url'],r['topic'],r['at'],r['summary'],r['keys'])for r in catalog if r['no'] in read])
-data=dict(topics=topics,chapters=chapters,scenes=scenes,terms=terms,sources=catalog)
+# Index exact highlights so edits cannot silently attach an example to another word.
+vocabulary=[]
+by_focus={}
+for word in json.loads(Path('book/vocabulary.json').read_text()):
+    assert word['en'].strip() and word['zh'].strip() and word['focus']
+    slug=re.sub('[^a-z0-9-]+','_',word['en'].lower()).strip('_')
+    row=dict(id='V-'+slug,en=word['en'],zh=word['zh'],uses=[])
+    vocabulary.append(row)
+    for phrase in word['focus']:
+        assert phrase not in by_focus,phrase
+        by_focus[phrase]=row
+
+scene_phrases={phrase for s in scenes for phrase in s['focus']}
+assert by_focus.keys()<=scene_phrases,by_focus.keys()-scene_phrases
+for t in terms:
+    row=dict(id=t['id'],en=t['term'],zh=t['zh'],uses=[[t['id'],i] for i in range(len(t['examples']))])
+    vocabulary.append(row)
+    if t['term'] in scene_phrases:
+        assert t['term'] not in by_focus
+        by_focus[t['term']]=row
+assert len({v['id'] for v in vocabulary})==len(vocabulary)
+assert len({v['en'].casefold() for v in vocabulary})==len(vocabulary)
+for s in scenes:
+    for i,phrase in enumerate(s['focus']):
+        assert phrase in by_focus,(s['id'],phrase)
+        by_focus[phrase]['uses'].append([s['id'],i])
+
+by_id={s['id']:s for s in entries}
+# The existing programmer section of the abbreviation list starts at PR.
+engineering_terms={t['id'] for t in terms[terms.index(by_id['G41']):]}
+for word in vocabulary:
+    word['groups']=list(dict.fromkeys(key[0] for key,_ in word['uses']))
+    if word['id'] in engineering_terms:
+        word['groups'].append('T')
+
+def word_row(word):
+    en,zh,refs=[],[],[]
+    for key,i in word['uses']:
+        item=by_id[key]
+        pairs=[item['prompt'],*item['examples']] if 'prompt' in item else item['examples']
+        en.append(pairs[i][0])
+        zh.append(pairs[i][1])
+        refs.append(key)
+    groups=[chapters.get(code,'缩写') for code in word['groups']]
+    return [word['en'],word['zh'],by_id.get(word['id'],{}).get('full',''),'、'.join(groups),
+            '\n'.join(en),'\n'.join(zh),','.join(dict.fromkeys(refs))]
+csvout('research/词汇表.csv',['词汇','释义','缩写全称','分类','英文例句','例句翻译','书中编号'],map(word_row,vocabulary))
+print('vocabulary',len(vocabulary),'entries,',sum(len(v['uses']) for v in vocabulary),'examples')
+data=dict(topics=topics,chapters=chapters,scenes=scenes,terms=terms,vocabulary=vocabulary,sources=catalog)
 raw=json.dumps(data,ensure_ascii=False,separators=(',',':'))
 assert not re.search(r'xsec_|xhscdn|\.work/|cookie=',raw,re.I)
 Path('public/data.js').write_text('const book='+raw+';\n')

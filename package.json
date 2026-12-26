@@ -2,7 +2,7 @@
  "name": "office-english",
  "private": true,
  "license": "UNLICENSED",
- "version": "0.3.3",
+ "version": "0.3.4",
  "type": "module",
  "scripts": {
   "build": "python3 scripts/build.py && node scripts/print.mjs",

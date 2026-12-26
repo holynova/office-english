@@ -186,3 +186,55 @@ dialog img { display:block;width:100%;height:auto;border:1px solid var(--line);b
 .share-actions a { background:var(--active);color:#614108 }
 .share-actions a:hover { background:#ffe4a2 }
 dialog p { text-align:center;color:var(--muted);font-size:13px;margin-top:10px }
+
+.word-tools {
+  position:sticky;top:0;z-index:1;background:#fff;display:flex;align-items:center;
+  gap:12px;padding:16px 0;border-bottom:1px solid var(--line)
+}
+.word-tools span { font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums }
+.word-tools select { margin:0 0 0 auto;max-width:42%;border-color:var(--line);border-radius:8px }
+.word-tools button { width:auto;font-size:14px;color:var(--accent);padding:0 6px }
+.word-tools button:hover { background:var(--active) }
+.vocab-row { position:relative;border-bottom:1px solid var(--line) }
+.vocab-row>button { position:absolute;right:-5px;top:11px }
+.vocab-row summary {
+  display:grid;grid-template-columns:10px minmax(0,1.1fr) minmax(0,1fr);
+  width:100%;padding:13px 40px 13px 2px;min-height:56px;align-items:center;gap:14px;
+  font-size:15px;line-height:1.5
+}
+.vocab-row summary:before { color:#909399;margin:0 }
+.vocab-row details[open] summary:before { margin:0 0 3px }
+.vocab-row summary strong { font-size:17px;font-weight:600;color:var(--ink);letter-spacing:-.01em }
+.vocab-row summary:hover strong,.vocab-row details[open] summary strong { color:var(--accent) }
+.recall details:not([open]) summary span { display:none }
+.recall details:not([open]) summary strong { grid-column:2/-1 }
+.usage { margin:1px 0 18px 26px;padding:0 0 0 16px;border-left:2px solid #efb64f }
+.usage .line { margin:14px 0;color:var(--ink) }
+.usage .line [lang=en] { font-size:17px }
+.usage p { margin:0 }
+.usage .zh { margin-top:3px;font-size:14px }
+.usage nav { display:flex;flex-wrap:wrap;gap:0 18px }
+.usage a { display:inline-flex;align-items:center;font-size:13px }
+.usage a svg { width:14px;height:14px }
+@media(max-width:960px) {
+  .vocab-row summary { gap:10px;font-size:14px }
+  .vocab-row summary strong { font-size:16px }
+  .word-tools { gap:8px }
+  .usage { margin-left:20px }
+}
+@media(max-width:720px) {
+  .word-tools { top:61px;padding:10px 0 }
+  .word-tools select { padding:5px 6px;font-size:13px;max-width:38% }
+  .word-tools button { padding:0;font-size:13px }
+  .word-tools span { font-size:12px }
+}
+@media(max-width:530px) {
+  .vocab-row summary { grid-template-columns:8px 1fr;gap:3px 10px;padding:12px 32px 12px 2px }
+  .vocab-row summary span { grid-column:2 }
+  .vocab-row>button { top:8px }
+  .usage { padding-left:12px }
+}
+@media(max-width:360px) {
+  .word-tools { gap:5px }
+  .word-tools select { max-width:37%;padding-inline:2px }
+}

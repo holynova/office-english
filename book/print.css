@@ -52,3 +52,10 @@ aside {font-size:14px;line-height:1.65;margin:18px 0 10px}
 .entry i {font-size:15px}
 .entry p {margin:4px 0}
 .entry a {font-weight:600}
+.vocab .indexhead { margin:3px 0 14px }
+.vocab-row { display:grid;grid-template-columns:1.25fr 1fr 68px;gap:8px;align-items:center;
+  min-height:32px;border-bottom:1px solid #eaeaec;font-size:14px;line-height:1.35;padding:4px 0 }
+.vocab-row strong { font:550 15px/1.35 -apple-system,sans-serif }
+.vocab-row span { color:#54565c }
+.vocab-row b { text-align:right;font-size:13px;font-weight:500;font-variant-numeric:tabular-nums }
+.vocab-row a { padding:5px 0 }
