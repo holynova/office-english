@@ -39,13 +39,14 @@ try{
      const rows=article.querySelectorAll('.line')
      if(rows.length!==pairs.length) throw Error('Missing sentence in '+id)
      rows.forEach((row,i)=>{
-       const p=row.querySelector('[lang=en]'), strong=p.querySelector('strong')
+       const p=row.querySelector('[lang=en]'), hint=p.querySelector('.hint')
        const [en,zh,clip]=pairs[i]
        if(!clip?.startsWith(id+'-'+i+'-') || row.querySelector('[data-audio]')?.dataset.audio!==clip)
          throw Error('Incorrect recording: '+id+' '+i)
        if(p.textContent!==en || row.querySelector('.zh').textContent!==zh || row.querySelector('[data-copy]').dataset.copy!==en ||
-          strong?.textContent!==item.focus[i] || +getComputedStyle(strong).fontWeight<=+getComputedStyle(p).fontWeight)
-         throw Error('Incorrect emphasis or sentence: '+id+' '+i)
+          p.querySelector('strong,b') || hint?.textContent!==item.hints[i] ||
+          (hint && getComputedStyle(hint).fontWeight!==getComputedStyle(p).fontWeight))
+         throw Error('Incorrect hint or sentence: '+id+' '+i)
      })
    }
  })
@@ -70,7 +71,26 @@ try{
    await click('li:first-child [data-audio]')
    assert.equal(await page.locator('button.playing').count(),0)
  }
- assert.deepEqual(await page.locator('.lesson strong').allTextContents(),['have a minute','in the middle of','send me the details','tied up'])
+ assert.deepEqual(await page.locator('.lesson .hint').allTextContents(),['in the middle of','tied up'])
+ if(width===1440){
+   await page.mouse.move(0,0)
+   await page.evaluate(()=>document.activeElement.blur())
+   const hint=page.locator('li:first-child .hint')
+   const color=el=>el.evaluate(node=>getComputedStyle(node).textDecorationColor)
+   const invisible='rgba(0, 0, 0, 0)'
+   const before=await hint.boundingBox()
+   assert.equal(await color(hint),invisible)
+   await page.locator('li:first-child [lang=en]').hover()
+   assert.equal(await color(hint),'rgb(178, 163, 140)')
+   assert.deepEqual(await hint.boundingBox(),before)
+   assert.equal(await color(page.locator('li:last-child .hint')),invisible)
+   await page.mouse.move(0,0)
+   assert.equal(await color(hint),invisible)
+   await page.locator('blockquote [data-copy]').focus()
+   await page.keyboard.press('Tab')
+   assert.equal(await page.locator('li:first-child [data-audio]:focus-visible').count(),1)
+   assert.equal(await color(hint),'rgb(178, 163, 140)')
+ }
  await click('li:first-child [data-copy]')
 
  assert.equal(await page.evaluate(()=>window.lastCopy),"I'm in the middle of something. Can I call you back at three?")
@@ -113,7 +133,7 @@ try{
  await search("I'm tied up until noon")
  assert.match(await body(),/现在走不开/)
  await search('Q&A')
- assert.equal(await page.locator('.term .line strong').first().textContent(),'Q&A')
+ assert.deepEqual(await page.locator('.term .line .hint').allTextContents(),['Q&A'])
  await search('DND')
  assert.match(await body(),/do not disturb/)
  await search('tbd')
@@ -130,7 +150,7 @@ try{
  await page.waitForSelector('[data-fav="T01"]')
  await sidebar('a[href="#T04"]')
  await page.waitForSelector('[data-fav="T04"]')
- assert.match(await body(),/retry logic/)
+ assert.deepEqual(await page.locator('.lesson .hint').allTextContents(),['PR','retry logic','times out'])
  await page.screenshot({path:'.work/programmer-'+width+'.png'})
  await page.keyboard.press('ArrowRight')
  await page.waitForSelector('[data-fav="T05"]')
@@ -175,13 +195,13 @@ try{
          const item=entries.get(id)
          const [en,zh,clip]=(item.prompt?[item.prompt,...item.examples]:item.examples)[i]
          if (!clip || rows[n].querySelector('[data-audio]')?.dataset.audio!==clip ||
-             !links.has('#'+id) || rows[n].querySelector('strong').textContent!==item.focus[i] ||
+             !links.has('#'+id) || rows[n].querySelector('strong,b') || rows[n].querySelector('.hint')?.textContent!==item.hints[i] ||
              rows[n].querySelector('[data-copy]').dataset.copy!==en || rows[n].querySelector('.zh').textContent!==zh ||
              seen.has(id+':'+i)) throw Error('Word example '+w.id)
          seen.add(id+':'+i)
        })
      })
-     if (seen.size!==[...entries.values()].reduce((sum,e)=>sum+e.focus.length,0)) throw Error('Missing highlights')
+     if (seen.size!==[...entries.values()].reduce((sum,e)=>sum+e.examples.length+(e.prompt?1:0),0)) throw Error('Missing vocabulary examples')
    })
    await fits()
  }
@@ -301,6 +321,14 @@ try{
  await page.waitForSelector('[data-fav="T11"]')
  assert.deepEqual(errors,[])
  await page.close()
- console.log(width,'PASS: 476 linked recordings, bold phrases and intact bilingual pairs, copy payload (clipboard stub), favorites, search, reset, source, chapter, keys, all 80 lessons, vocabulary, recall, word filters, glossary, scene counts, hot/read/all filters, no overflow')
+ console.log(width,'PASS: 476 linked recordings, optional hints and intact bilingual pairs, copy payload (clipboard stub), favorites, search, reset, source, chapter, keys, all 80 lessons, vocabulary, recall, word filters, glossary, scene counts, hot/read/all filters, no overflow')
  }
+ const touch=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true})
+ await touch.goto(url+'#T07')
+ const mobileHint=touch.locator('.lesson .hint')
+ assert.equal(await mobileHint.textContent(),'reproduce')
+ assert.equal(await mobileHint.evaluate(el=>getComputedStyle(el).textDecorationColor),'rgb(207, 194, 174)')
+ assert.equal(await touch.locator('.line strong,.line b').count(),0)
+ await touch.close()
+ console.log('PASS: hover, keyboard focus and touch hints')
 }finally{await browser.close()}

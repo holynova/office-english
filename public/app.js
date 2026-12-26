@@ -81,7 +81,7 @@ function menu(id) {
       ${action('分享外企英语','share','id="share" aria-haspopup="dialog"')}
       <div class="links">
         <a href="https://github.com/holynova/office-english" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#guide" aria-label="关于外企英语 v0.3.6" title="关于">v0.3.6</a>
+        <a href="#guide" aria-label="关于外企英语 v0.3.7" title="关于">v0.3.7</a>
       </div>
     </footer>`
   $('#topics [aria-current]')?.scrollIntoView({block:'nearest'})
@@ -134,8 +134,8 @@ async function speak(button) {
 }
 window.addEventListener('pagehide',stopAudio)
 
-function line([en,zh,clip], focus) {
-  const english = esc(en).replace(esc(focus),'<strong>$&</strong>')
+function line([en,zh,clip], hint) {
+  const english = hint ? esc(en).replace(esc(hint),'<span class="hint">$&</span>') : esc(en)
   return `<div class="line">
     <div><p lang="en">${english}</p><p class="zh">${esc(zh)}</p></div>
     <div class="line-tools">
@@ -159,8 +159,8 @@ function scene(s) {
   const prev = scenes[i-1], next = scenes[i+1]
   return `<article class="lesson" data-id="${s.id}">
     <div class="title"><h1>${esc(s.title)}</h1>${illustration(s.id[0])}${favorite(s.id)}</div>
-    <blockquote aria-label="对方说">${line(s.prompt,s.focus[0])}</blockquote>
-    <ol aria-label="回应">${s.examples.map((pair,i) => `<li>${line(pair,s.focus[i+1])}</li>`).join('')}</ol>
+    <blockquote aria-label="对方说">${line(s.prompt,s.hints[0])}</blockquote>
+    <ol aria-label="回应">${s.examples.map((pair,i) => `<li>${line(pair,s.hints[i+1])}</li>`).join('')}</ol>
     ${details(s)}
     <nav class="pager" aria-label="翻页">
       ${prev?link(prev.id,prev.title,'prev'):''}
@@ -173,7 +173,7 @@ function term(t) {
   return `<article class="term" id="term-${t.id}">
     <div class="title"><h2><a href="#${t.id}">${esc(t.term)}</a> <span>${t.zh}</span></h2>${favorite(t.id)}</div>
     <p lang="en" class="full">${esc(t.full)}</p>
-    ${t.examples.map((pair,i) => line(pair,t.focus[i])).join('')}${details(t)}
+    ${t.examples.map((pair,i) => line(pair,t.hints[i])).join('')}${details(t)}
   </article>`
 }
 
@@ -191,7 +191,7 @@ function source(s) {
 const result = (id,title,extra) => `<a class="result" href="#${id}">${esc(title)}<small>${esc(extra)}</small></a>`
 const original = s => result(s.no,s.title,`${s.likes} 赞 · ${s.at || '仅题名'}`)
 const normalize = s => s.toLowerCase().replace(/[’‘]/g,"'").replace(/[\s、，。？！,.?!：-]+/gu,'')
-const searchText = ({focus,...fields}) => Object.values(fields).flat(2).join(' ')
+const searchText = ({focus,hints,...fields}) => Object.values(fields).flat(2).join(' ')
 const isVocab = id => id==='vocab' || id.startsWith('vocab-')
 const groups = {...chapters,G:'缩写'}
 let hideMeanings = false
@@ -218,7 +218,7 @@ view.addEventListener('toggle',e => {
   const examples=w.uses.map(([id,i]) => {
     const item=byId.get(id)
     const pair=item.prompt ? (i===0 ? item.prompt : item.examples[i-1]) : item.examples[i]
-    return line(pair,item.focus[i])
+    return line(pair,item.hints[i])
   }).join('')
   const ids=new Set(w.uses.map(([id])=>id))
   const links=[...ids].map(id => {

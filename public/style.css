@@ -68,7 +68,14 @@ h2 { font-size:20px;line-height:1.5;letter-spacing:-.02em }
 .title>button svg { width:21px;height:21px }
 .line { position:relative;gap:16px;justify-content:space-between;align-items:flex-start }
 .line [lang=en] { font-size:21px;line-height:1.48;letter-spacing:-.018em;font-weight:450;text-wrap:pretty }
-.line strong { font-weight:700;color:var(--ink) }
+.hint { text-decoration:underline transparent 1px;text-underline-offset:.2em }
+@media (hover:hover) {
+  .line:hover .hint { text-decoration-color:#b2a38c }
+}
+@media (hover:none), print {
+  .hint { text-decoration-color:#cfc2ae }
+}
+.line:has(:focus-visible) .hint { text-decoration-color:#b2a38c }
 .zh { color:var(--muted);font-size:15px;margin-top:7px;line-height:1.7 }
 .line-tools { display:flex;flex:none;margin-right:-6px }
 .line button { color:#797c82 }

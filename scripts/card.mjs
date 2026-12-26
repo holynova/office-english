@@ -22,7 +22,7 @@ try {
     h1 {letter-spacing:-3px;font-size:78px;line-height:1.1;margin:0 0 20px}
     .art {position:absolute;right:56px;top:86px;width:475px}
     p {line-height:1.4;max-width:535px;font-size:42px;letter-spacing:-1px;margin:50px 0 12px;text-wrap:balance}
-    strong {box-shadow:inset 0 -17px #ffe2a3}
+    .hint {font:inherit;color:inherit;text-decoration:underline #c4b69f 2px;text-underline-offset:.2em}
     span {font-size:27px;color:#67656a}
     footer {position:absolute;bottom:0;right:0;left:0;background:#fff4d9;padding:23px 80px;font-size:25px;letter-spacing:.02em}
     .qr {position:absolute;width:156px;bottom:31px;right:70px}

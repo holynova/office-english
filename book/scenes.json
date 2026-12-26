@@ -13,6 +13,7 @@
       "Y123"
     ],
     "focus": ["have a minute", "in the middle of", "send me the details", "tied up"],
+    "hints": {"1": "in the middle of", "3": "tied up"},
     "prompt": ["Do you have a minute to talk through a change?", "有空聊一下要改的地方吗？"],
     "examples": [
       ["I'm in the middle of something. Can I call you back at three?", "我手上正忙。三点给你回电话行吗？"],
@@ -29,6 +30,7 @@
     "tip": "第一句适合熟悉的同事。对方可能只想问个问题，先了解工作量再承诺时间。",
     "refs": ["Y099", "Y079", "Y287"],
     "focus": ["How busy are you", "What's up", "booked until", "Would that be enough"],
+    "hints": {"2": "booked"},
     "prompt": ["How busy are you this afternoon?", "你今天下午忙不忙？"],
     "examples": [
       ["I'm finishing the weekly update. What's up?", "我在收尾周报。怎么了？"],
@@ -49,6 +51,7 @@
       "Y524"
     ],
     "focus": ["at the top of your list", "put the report on hold", "will slip to", "I'm due to"],
+    "hints": {"1": "on hold", "2": "take this on"},
     "prompt": ["Could you put this at the top of your list?", "能先做这个吗？"],
     "examples": [
       ["I can switch now. Should I put the report on hold?", "我可以现在切过去。那份报告先暂停吗？"],
@@ -70,6 +73,7 @@
       "Y326"
     ],
     "focus": ["own the weekly report", "at capacity", "walk someone through", "take it on"],
+    "hints": {"1": "at capacity", "2": "walk someone through"},
     "prompt": ["Can you own the weekly report as well?", "每周的报告也能由你负责吗？"],
     "examples": [
       ["I'm at capacity this week. I can't take that on.", "我这周已经排满了，这项我接不了。"],
@@ -90,6 +94,7 @@
       "Y091"
     ],
     "focus": ["the whole write-up", "the outline", "too soon for", "wait until tomorrow"],
+    "hints": {"0": "write-up"},
     "prompt": ["Could you send the whole write-up by noon?", "中午前能把完整说明发来吗？"],
     "examples": [
       ["I can send the outline by noon and the full draft by five.", "中午前能给提纲，五点前给完整初稿。"],
@@ -106,6 +111,7 @@
     "tip": "第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。",
     "refs": ["Y257", "Y509", "Y427"],
     "focus": ["jumping on a call", "double-booked", "sit this one out", "can't make this call"],
+    "hints": {"1": "double-booked", "2": "sit this one out"},
     "prompt": ["We're jumping on a call in five. Can you join?", "我们五分钟后开个会。你能来吗？"],
     "examples": [
       ["I'm double-booked. Can I send my update in writing?", "我这段时间有别的会。能把进展写下来发给你吗？"],
@@ -122,6 +128,7 @@
     "tip": "keep this in chat 表明希望全程用文字。加上 if 就给通话设了一个具体条件。",
     "refs": ["Y258", "Y255"],
     "focus": ["It'll be easier if", "keep this in chat", "hop on a call", "write down"],
+    "hints": {"2": "hop on a call"},
     "prompt": ["It'll be easier if I call you now.", "我现在直接打给你更方便。"],
     "examples": [
       ["Could we keep this in chat? I'd like to have the steps in writing.", "可以在聊天里说吗？我想把步骤留成文字。"],
@@ -160,6 +167,7 @@
     "tip": "愿意先判断紧急程度用第一句。决定明天处理用第二句。first thing 是一上班就做，别随口许诺。",
     "refs": ["Y169", "Y237"],
     "focus": ["before you log off", "can it wait", "first thing tomorrow", "will have to wait"],
+    "hints": {"2": "signing off"},
     "prompt": ["One last thing before you log off. Can you check this?", "下线前还有一件事，能帮忙检查一下吗？"],
     "examples": [
       ["Does this need to go out tonight, or can it wait until tomorrow morning?", "这个今晚必须发吗，还是明早也行？"],
@@ -176,6 +184,7 @@
     "tip": "第一句只指路，第二句承诺引荐。没有征得对方同意前，别代她承诺完成时间。",
     "refs": ["Y096", "Y527", "Y057"],
     "focus": ["request for access", "the right person to ask", "handles access requests", "where to submit it"],
+    "hints": {"1": "approval rights"},
     "prompt": ["Can you approve my request for access?", "你能批一下我的权限申请吗？"],
     "examples": [
       ["I don't have approval rights. Sam is the right person to ask.", "我没有审批权限，找 Sam 就对了。"],
@@ -196,6 +205,7 @@
       "Y013"
     ],
     "focus": ["a quick favor", "What's involved", "a second opinion", "before I commit to it"],
+    "hints": {"2": "second opinion"},
     "prompt": ["Can I ask you for a quick favor?", "能请你帮个小忙吗？"],
     "examples": [
       ["What's involved? I've got ten minutes before my next call.", "具体要做什么？下一通电话前我有十分钟。"],
@@ -212,6 +222,7 @@
     "tip": "具体说要检查哪部分、多久和截止日期。给出另一个人选，适合可以换人做的事。",
     "refs": ["Y463", "Y132", "Y082"],
     "focus": ["need a hand with", "Do you have ten minutes", "If you're tied up", "I'm stuck on"],
+    "hints": {"0": "need a hand"},
     "prompt": ["What do you need a hand with?", "你需要我帮什么忙？"],
     "examples": [
       ["Do you have ten minutes to check the last two steps with me?", "你能抽十分钟，跟我一起核对最后两步吗？"],
@@ -228,6 +239,7 @@
     "tip": "说出你能控制的动作。提交申请、催一次、告知进展都可以承诺，批准时间由审批人决定。",
     "refs": ["Y305", "Y395", "Y337"],
     "focus": ["have approval by Friday", "can't guarantee", "up to the review team", "where things stand"],
+    "hints": {"3": "where things stand"},
     "prompt": ["Can you guarantee we'll have approval by Friday?", "你能保证周五前批下来吗？"],
     "examples": [
       ["I can submit the request today, but I can't guarantee a decision by Friday.", "我今天可以提交申请，但没法保证周五前有结果。"],
@@ -262,6 +274,7 @@
     "tip": "cover 指讨论范围，decide 点明会议产出。如果决策人缺席，改成 agree on a recommendation，先形成建议。",
     "refs": ["Y253", "Y510"],
     "focus": ["need to cover", "I'd like to start with", "pick a launch date", "the open questions"],
+    "hints": {"3": "open questions"},
     "prompt": ["What do we need to cover today?", "今天要谈哪几件事？"],
     "examples": [
       ["I'd like to start with the two launch options and hear your concerns.", "我想先过一遍两个上线方案，听听大家的顾虑。"],
@@ -282,6 +295,7 @@
       "Y076"
     ],
     "focus": ["move the cutoff", "didn't catch", "not following", "Just to check"],
+    "hints": {"0": "cutoff", "1": "didn't catch", "2": "not following"},
     "prompt": ["Can we move the cutoff to the fifteenth?", "能把截止日调到十五号吗？"],
     "examples": [
       ["Sorry, I didn't catch the date. Did you say the fifth or the fifteenth?", "抱歉，日期我没听清。你说的是五号还是十五号？"],
@@ -314,6 +328,7 @@
     "tip": "offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。",
     "refs": ["Y060", "Y084", "Y110", "Y204", "Y040"],
     "focus": ["go through", "park that", "take this offline", "save the exceptions for"],
+    "hints": {"1": "park that", "2": "take this offline"},
     "prompt": ["Should we go through every exception now?", "现在要把每个例外情况都过一遍吗？"],
     "examples": [
       ["Could we park that until we have the full list?", "等清单齐了再谈这部分，行吗？"],
@@ -330,6 +345,7 @@
     "tip": "先叫对方名字，再把话交还给他。连续被打断时不必反复说 sorry。",
     "refs": ["Y431", "Y109"],
     "focus": ["jump in", "Let me finish", "finish my point", "come back to it"],
+    "hints": {"0": "jump in"},
     "prompt": ["Can I jump in for a second?", "我能插一句吗？"],
     "examples": [
       ["Of course. Let me finish this example first.", "当然可以。我先把这个例子讲完。"],
@@ -349,6 +365,7 @@
       "Y331"
     ],
     "focus": ["stay for the discussion", "drop off", "confirm my availability", "stay for the first five minutes"],
+    "hints": {"1": "drop off"},
     "prompt": ["Can you stay for the discussion about next week?", "你能留下来讨论下周的安排吗？"],
     "examples": [
       ["I have to drop off at three. Could we cover my part first?", "我三点得下线。能先过一下我负责的部分吗？"],
@@ -365,6 +382,7 @@
     "tip": "纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。",
     "refs": ["Y205", "Y271", "Y045"],
     "focus": ["all set", "Before we wrap up", "once she signs off", "add a due date"],
+    "hints": {"1": "wrap up", "2": "signs off"},
     "prompt": ["Are we all set, then?", "那我们都定好了吗？"],
     "examples": [
       ["Before we wrap up, could we confirm who owns the final check?", "结束前能确认一下谁负责最后检查吗？"],
@@ -383,6 +401,7 @@
       "Y023"
     ],
     "focus": ["might be a stretch", "Which part worries you most", "too ambitious", "What would we need to change"],
+    "hints": {"0": "a stretch"},
     "prompt": ["Moving five teams to the new system this month might be a stretch.", "这个月把五个组迁到新系统可能有点勉强。"],
     "examples": [
       ["Which part worries you most, timing or staffing?", "你最担心哪一块，时间还是人手？"],
@@ -399,6 +418,7 @@
     "tip": "重复一个可以证实或纠正的结论，比跟着大家说 yes 更能发现分歧。",
     "refs": ["Y238", "Y444", "Y259"],
     "focus": ["on the same page", "Let me check my understanding", "Can we agree on", "planning to deliver"],
+    "hints": {"0": "on the same page"},
     "prompt": ["Are we all on the same page?", "我们理解一致吗？"],
     "examples": [
       ["Let me check my understanding. We're testing in one city first, right?", "我确认一下我的理解。我们先在一个城市试，对吗？"],
@@ -437,6 +457,7 @@
       "Y200"
     ],
     "focus": ["on mute", "Let me start that part again", "How much of that did you catch", "Thanks for letting me know"],
+    "hints": {"0": "on mute"},
     "prompt": ["We can't hear you, Jo. I think you're on mute.", "Jo，我们听不到你说话。你好像静音了。"],
     "examples": [
       ["Thanks, I was on mute. Let me start that part again.", "谢谢提醒，我刚静音了。我从那部分重新讲。"],
@@ -457,6 +478,7 @@
       "Y404"
     ],
     "focus": ["breaking up", "Is the audio any better", "go ahead without me", "dial in"],
+    "hints": {"0": "breaking up", "3": "dial in"},
     "prompt": ["You're breaking up. We missed the last bit.", "你声音断断续续，最后一点我们没听到。"],
     "examples": [
       ["I'll turn off my camera. Is the audio any better now?", "我先关掉摄像头。现在声音好点了吗？"],
@@ -473,6 +495,7 @@
     "tip": "先排除听错。如果数字会影响当场决定，及时纠正，讲完把话交还给发言人。",
     "refs": ["Y392", "Y460", "Y111"],
     "focus": ["days left", "Sorry to jump in", "calendar days", "double-check that date"],
+    "hints": {"2": "calendar days"},
     "prompt": ["So we have fifteen days left before launch.", "这么说，离上线还有十五天。"],
     "examples": [
       ["Sorry to jump in. Did you say fifteen or fifty?", "抱歉插一句。你刚说的是十五还是五十？"],
@@ -489,6 +512,7 @@
     "tip": "熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。",
     "refs": ["Y157", "Y450", "Y195"],
     "focus": ["You were saying", "lost my train of thought", "Let me check my notes", "go back one slide"],
+    "hints": {"1": "lost my train of thought"},
     "prompt": ["You were saying something about the second option?", "你刚才是要讲第二个选项吗？"],
     "examples": [
       ["Yes, thanks. I lost my train of thought for a second. The second option is cheaper.", "对，谢谢。我刚才一下忘了要说什么。第二个选项成本更低。"],
@@ -510,6 +534,7 @@
       "Y345"
     ],
     "focus": ["Can you explain", "walk us through it", "follow up after the meeting", "take it from there"],
+    "hints": {"1": "walk us through", "2": "follow up", "3": "take it from there"},
     "prompt": ["Can you explain how the new process will work?", "可以讲一下新流程怎么走吗？"],
     "examples": [
       ["Lee designed the process. Lee, could you walk us through it?", "流程是 Lee 设计的。Lee，能带我们过一下吗？"],
@@ -526,6 +551,7 @@
     "tip": "先确认共享正常，再指出希望对方调整的位置。zoom 改大小，scroll 换位置。",
     "refs": ["Y352", "Y062"],
     "focus": ["showing up", "zoom in a little", "scroll up to", "is cut off"],
+    "hints": {"3": "cut off"},
     "prompt": ["Is the error message showing up on your screen?", "你那边能看到报错信息吗？"],
     "examples": [
       ["I can see it. Could you zoom in a little so I can read the last line?", "看得到。能放大一点吗？我想看清最后一行。"],
@@ -546,6 +572,7 @@
       "Y120"
     ],
     "focus": ["the revised plan", "haven't had a chance to", "send my comments by", "skimmed the plan"],
+    "hints": {"3": "skimmed"},
     "prompt": ["Have you seen the revised plan I sent this morning?", "今早发的新版计划你看了吗？"],
     "examples": [
       ["Thanks, I got it. I haven't had a chance to read it yet.", "谢谢，收到了。我还没来得及看。"],
@@ -562,6 +589,7 @@
     "tip": "先描述你能看到什么。也可能是系统移除了附件，不必断定是对方忘了发。",
     "refs": ["Y339", "Y489"],
     "focus": ["I've attached", "on my end", "share a link", "won't open"],
+    "hints": {"1": "on my end"},
     "prompt": ["I've attached the notes from today's call.", "今天的会议记录在附件里。"],
     "examples": [
       ["I don't see an attachment on my end. Could you resend it?", "我这边没看到附件，能再发一次吗？"],
@@ -594,6 +622,7 @@
     "tip": "只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。",
     "refs": ["Y001", "Y390", "Y283", "Y440", "Y034", "Y295", "Y320"],
     "focus": ["on Tuesday or Thursday", "got the day wrong", "Please disregard", "updated the calendar invite"],
+    "hints": {"2": "disregard"},
     "prompt": ["Is the review on Tuesday or Thursday?", "评审是周二还是周四？"],
     "examples": [
       ["I got the day wrong in my last email. The review is on Thursday.", "上一封邮件里我把日期写错了。评审在周四。"],
@@ -610,6 +639,7 @@
     "tip": "只需知会可用 for visibility。需要行动时，明确点名并写出动作，别指望对方从抄送名单猜到任务。",
     "refs": ["Y430", "Y227", "Y270"],
     "focus": ["on this thread", "for visibility", "looping in", "a separate summary"],
+    "hints": {"1": "for visibility", "2": "looping in"},
     "prompt": ["Should we include Priya on this thread?", "这串邮件要加上 Priya 吗？"],
     "examples": [
       ["I'm copying Priya for visibility. No action needed on her end.", "我抄送给 Priya 让她了解一下。她不用做什么。"],
@@ -626,6 +656,7 @@
     "tip": "转发之前补一句摘要，告诉对方是查结论还是要做选择。只转有必要共享的部分。",
     "refs": ["Y225", "Y489", "Y065"],
     "focus": ["forward the discussion", "the thread below", "still open", "forwarding just the latest reply"],
+    "hints": {"1": "thread"},
     "prompt": ["Can you forward the discussion about the deadline?", "能把讨论截止时间的邮件转给我吗？"],
     "examples": [
       ["I've forwarded the thread below. Jo's last message has the new date.", "下面是转发的邮件。Jo 最后一封里写了新日期。"],
@@ -685,6 +716,7 @@
     "tip": "自己转述前确认决定确实已定。需要负责人公开确认时用第二句，不要转发私聊截图。",
     "refs": ["Y046", "Y229"],
     "focus": ["go with option B", "post a quick recap", "share the decision", "in the group chat"],
+    "hints": {"1": "recap"},
     "prompt": ["Let's go with option B. Can you let the others know?", "选 B 吧。你能通知一下其他人吗？"],
     "examples": [
       ["I'll post a quick recap in the project channel so everyone has the same context.", "我会在项目频道发个简短回顾，让大家都了解情况。"],
@@ -707,6 +739,7 @@
       "Y178"
     ],
     "focus": ["still waiting for", "for convenience", "a specific point I missed", "in a separate thread"],
+    "hints": {"1": "for convenience"},
     "prompt": ["We're still waiting for your comments.", "我们还在等你的意见。"],
     "examples": [
       ["I sent them on Tuesday. I'm attaching them again here for convenience.", "我周二发过了。为了方便查看，这里再附一次。"],
@@ -723,6 +756,7 @@
     "tip": "告诉对方文件在哪、该打开哪一份。分享工作文件前，先核对收件人和访问权限。",
     "refs": ["Y296", "Y218"],
     "focus": ["yesterday's test run", "too large to attach", "sign in with your work account", "linked below"],
+    "hints": {"0": "test run"},
     "prompt": ["Could you send me the logs from yesterday's test run?", "能把昨天那轮测试的日志发给我吗？"],
     "examples": [
       ["The file is too large to attach, so I've put it in our shared folder.", "文件太大，没法做附件。我放到咱们的共享文件夹里了。"],
@@ -755,6 +789,7 @@
     "tip": "把第二句的原因换成真实发生的事。不要用 almost there 掩盖尚未动工。",
     "refs": ["Y059", "Y095"],
     "focus": ["How far along are we", "haven't started it yet", "takes priority", "agree on the audience"],
+    "hints": {"0": "How far along", "2": "takes priority"},
     "prompt": ["How far along are we with the draft?", "初稿进度怎么样？"],
     "examples": [
       ["I haven't started it yet. I can send an outline by lunch and a draft tomorrow.", "还没开始。我能在午饭前发提纲，明天发初稿。"],
@@ -771,6 +806,7 @@
     "tip": "说明原承诺受影响，给部分交付或新日期。涉及双方约定时，别把申请改期说成对方已经接受。",
     "refs": ["Y073", "Y473"],
     "focus": ["on track", "a day behind", "miss today's deadline", "taking longer than expected"],
+    "hints": {"0": "on track", "2": "handoff"},
     "prompt": ["Are we still on track for today?", "我们今天还能按计划交吗？"],
     "examples": [
       ["We're a day behind. I can send the finished sections now and the rest tomorrow morning.", "我们慢了一天。完成的部分现在能发，其余明早发。"],
@@ -787,6 +823,7 @@
     "tip": "ASAP 表达着急，不能代替截止时间。对跨时区同事，把 three 改成 3 pm Shanghai time。",
     "refs": ["Y207", "Y268"],
     "focus": ["ASAP", "work back from there", "Which would help more", "send the key points first"],
+    "hints": {"0": "ASAP", "1": "work back from"},
     "prompt": ["Could you get this to me ASAP?", "能尽快把这个发我吗？"],
     "examples": [
       ["What time do you need it for? I can work back from there.", "你几点要用？我可以倒推安排。"],
@@ -803,6 +840,7 @@
     "tip": "给不出结果时也可以承诺下一次更新，前提是你能控制这个时间点。",
     "refs": ["Y048", "Y158", "Y384", "Y248"],
     "focus": ["tests passed", "the exact count handy", "when those will be ready", "as soon as they finish"],
+    "hints": {"1": "handy", "2": "QA"},
     "prompt": ["How many of the tests passed?", "测试通过了多少项？"],
     "examples": [
       ["I don't have the exact count handy. I'll check the dashboard and get back to you by two.", "我手头没有准确数字。我查一下看板，两点前回复你。"],
@@ -822,6 +860,7 @@
       "Y126"
     ],
     "focus": ["at once", "I see the appeal", "hold off on a full rollout", "I'd be more comfortable"],
+    "hints": {"2": "full rollout"},
     "prompt": ["Why don't we switch all teams over at once?", "为什么不一次把所有团队都切过去？"],
     "examples": [
       ["I see the appeal. Could we try it with one team first and compare the results?", "我理解这样做的好处。能不能先在一个团队试一下，再对比结果？"],
@@ -838,6 +877,7 @@
     "tip": "review 可以只要意见。写清你检查的是哪部分，以及谁有最终批准权。",
     "refs": ["Y104", "Y227", "Y106"],
     "focus": ["for your review", "do you need my sign-off", "approve the wording", "the final approval"],
+    "hints": {"0": "deck", "1": "sign-off"},
     "prompt": ["Here's the revised deck for your review.", "修改版演示稿发你审阅。"],
     "examples": [
       ["Are you looking for comments, or do you need my sign-off?", "你想要修改意见，还是需要我正式确认？"],
@@ -870,6 +910,7 @@
     "tip": "要判断上线日期，就问依赖和预计时间。只想知道谁负责时，没必要索要整份进度报告。",
     "refs": ["Y241", "Y311", "Y087"],
     "focus": ["working on it", "Which milestone", "what's blocked", "What still needs to happen"],
+    "hints": {"1": "milestone"},
     "prompt": ["We're working on it.", "我们在做了。"],
     "examples": [
       ["Which milestone are we working toward now?", "我们现在在推进哪个里程碑？"],
@@ -886,6 +927,7 @@
     "tip": "工时和交付日期是两个问题。说明估算包含什么，以及什么条件满足后才能给准确日期。",
     "refs": ["Y313"],
     "focus": ["put Wednesday on the schedule", "a rough estimate", "doesn't include", "leave it open"],
+    "hints": {"1": "rough estimate", "3": "trial run"},
     "prompt": ["You said two days. Can I put Wednesday on the schedule?", "你说要两天。那我能把交付日期排在周三吗？"],
     "examples": [
       ["Two days is a rough estimate. I still need to check how much data we have to move.", "两天是粗估。我还得确认要迁多少数据。"],
@@ -904,6 +946,7 @@
       "Y006"
     ],
     "focus": ["As discussed", "the first I've heard of", "haven't agreed on", "as an option"],
+    "hints": {"0": "As discussed"},
     "prompt": ["As discussed, we'll move the launch up to Monday.", "按之前谈的，我们把上线日提前到周一。"],
     "examples": [
       ["This is the first I've heard of a Monday launch. Is that a proposed date?", "我第一次听说周一上线。这还是个提议吗？"],
@@ -920,6 +963,7 @@
     "tip": "先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。",
     "refs": ["Y011", "Y215", "Y041"],
     "focus": ["more strategic", "Which part would you like us to rethink", "suggest a change", "give me one example"],
+    "hints": {"2": "flag"},
     "prompt": ["I think the plan needs to be more strategic.", "我觉得这份方案还得更有战略性。"],
     "examples": [
       ["Which part would you like us to rethink, the scope or the timeline?", "你希望我们重新考虑哪一块，工作范围还是时间安排？"],
@@ -938,6 +982,7 @@
       "Y009"
     ],
     "focus": ["Jumping in here", "One detail worth adding", "put this chart together", "ran that part of the analysis"],
+    "hints": {"3": "dip"},
     "prompt": ["Jumping in here. The blue line is revenue.", "我来补充一下，蓝线是营收。"],
     "examples": [
       ["Thanks, Leo. One detail worth adding is that the chart excludes refunds.", "谢谢 Leo。补充一个细节，这张图没有算退款。"],
@@ -972,6 +1017,7 @@
       "Y013"
     ],
     "focus": ["pull the latest numbers", "take it from there", "don't have the bandwidth", "takes half a day"],
+    "hints": {"2": "bandwidth"},
     "prompt": ["Could you pull the latest numbers and update the tracker?", "能帮我拉最新数据，顺便更新进度表吗？"],
     "examples": [
       ["I can send the export. Can you take it from there?", "我能发导出的数据，后面你来处理可以吗？"],
@@ -1009,6 +1055,7 @@
       "Y322"
     ],
     "focus": ["Could you also add", "estimate the export work separately", "outside the agreed scope", "Which matters more"],
+    "hints": {"2": "outside the agreed scope"},
     "prompt": ["Could you also add a way to export the results?", "能顺便加个导出结果的功能吗？"],
     "examples": [
       ["We agreed to show results on screen. Should I estimate the export work separately?", "原先说好只在屏幕上展示。导出功能要单独估一下工时吗？"],
@@ -1059,6 +1106,7 @@
     "tip": "列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。",
     "refs": ["Y398", "Y487", "Y122"],
     "focus": ["I have a conflict", "work for you", "update the invite", "keep the same time"],
+    "hints": {"0": "check-in"},
     "prompt": ["Can we move our check-in? I have a conflict.", "能把碰头会改个时间吗？我时间冲突了。"],
     "examples": [
       ["Sure. Would Tuesday at 3 pm Singapore time work for you?", "可以。新加坡时间周二下午三点方便吗？"],
@@ -1075,6 +1123,7 @@
     "tip": "确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。",
     "refs": ["Y429", "Y037", "Y236", "Y226", "Y071"],
     "focus": ["need me to cover", "keep an eye on", "handle urgent requests only", "Would you mind running"],
+    "hints": {"1": "keep an eye on"},
     "prompt": ["What do you need me to cover while you're away?", "你不在时要我代管哪些工作？"],
     "examples": [
       ["Could you keep an eye on the shared inbox on Friday? I'll leave a handover note.", "周五能帮忙看一下公共邮箱吗？我会留交接说明。"],
@@ -1091,6 +1140,7 @@
     "tip": "catch up 在这里指补上错过的进展。先看记录，再问缺口，节省代班人重复讲述的时间。",
     "refs": ["Y388", "Y233", "Y070", "Y108"],
     "focus": ["the launch thread", "catching up", "the two open questions", "while I was away"],
+    "hints": {"1": "catching up"},
     "prompt": ["Welcome back! Did you see the launch thread?", "欢迎回来！你看过上线那串消息了吗？"],
     "examples": [
       ["I'm catching up now. Was there a decision while I was out?", "我正在补看。我不在的时候定了什么事吗？"],
@@ -1111,6 +1161,7 @@
       "Y067"
     ],
     "focus": ["close the ticket", "still can't open", "keep the ticket open", "whether I can edit"],
+    "hints": {"0": "close the ticket"},
     "prompt": ["We've granted access. Can we close the ticket?", "权限已经开通。可以关闭工单了吗？"],
     "examples": [
       ["I can sign in now, but I still can't open the reports folder.", "我现在能登录了，但还是打不开报表文件夹。"],
@@ -1163,6 +1214,7 @@
     "tip": "touch base 是短暂联系。circle back 强调回到之前的话题，和第一次约谈的含义不同。",
     "refs": ["Y377", "Y251"],
     "focus": ["touch base", "Is this about", "I have ten minutes", "catch up tomorrow"],
+    "hints": {"0": "touch base"},
     "prompt": ["Can we touch base this afternoon?", "今天下午能碰一下吗？"],
     "examples": [
       ["Sure. Is this about the launch date or the design review?", "可以。要谈上线日期还是设计评审？"],
@@ -1179,6 +1231,7 @@
     "tip": "交接时说清从哪天开始、哪些问题找你、哪些仍要找原团队。对方最关心的是下一件事该发给谁。",
     "refs": ["Y351", "Y354", "Y270"],
     "focus": ["Who should we contact", "taking over from", "point of contact", "go over what's left"],
+    "hints": {"2": "point of contact"},
     "prompt": ["Who should we contact about the migration now that Alex has moved teams?", "Alex 转组后，迁移的事我们该联系谁？"],
     "examples": [
       ["I'm taking over from Alex on Monday. Please send any open questions my way.", "我周一接替 Alex。还有没解决的问题就发给我吧。"],
@@ -1195,6 +1248,7 @@
     "tip": "blocked 表示关键一步做不了。若还有能做的部分，补上当前并行推进的事项。",
     "refs": [],
     "focus": ["What's blocking", "waiting on", "a sample response", "access to the test environment"],
+    "hints": {"1": "API response", "3": "test environment"},
     "prompt": ["What's blocking the signup work?", "注册功能卡在哪儿了？"],
     "examples": [
       ["The form is ready. I'm waiting on the API response format before I wire it up.", "表单做好了。我在等接口返回格式，拿到后再接上。"],
@@ -1211,6 +1265,7 @@
     "tip": "先确认输入和预期输出，再给估算。estimate 是估计，commit to 是承诺。",
     "refs": [],
     "focus": ["get search done", "Does that include", "the expected behavior", "estimate the work"],
+    "hints": {"1": "exact matches", "2": "expected behavior"},
     "prompt": ["Can we get search done in two days?", "搜索两天能做完吗？"],
     "examples": [
       ["Does that include typo correction, or just exact matches?", "这包括纠错，还是只要求精确匹配？"],
@@ -1227,6 +1282,7 @@
     "tip": "说明破坏了谁依赖的约定。暂时兼容还需要明确旧字段何时可以移除。",
     "refs": [],
     "focus": ["rename this field", "Which clients still read", "would break older clients", "wait until all clients have switched"],
+    "hints": {"2": "migration"},
     "prompt": ["Can we rename this field in the next release?", "下个版本能把这个字段改名吗？"],
     "examples": [
       ["Which clients still read the old field? I'd like to check before we rename it.", "哪些客户端还在读旧字段？改名之前我想先查清楚。"],
@@ -1243,6 +1299,7 @@
     "tip": "把风险写成可复现的事件顺序，比只说 please review 更能帮评审者找到重点。",
     "refs": [],
     "focus": ["ready for review", "focus on the retry logic", "the request times out", "a test for the timeout case"],
+    "hints": {"0": "PR", "1": "retry logic", "2": "times out"},
     "prompt": ["Is this PR ready for review?", "这个 PR 可以开始审了吗？"],
     "examples": [
       ["Yes. Could you focus on the retry logic? The rest is mostly renaming.", "可以。能重点看一下重试逻辑吗？剩下的主要是改名。"],
@@ -1259,6 +1316,7 @@
     "tip": "nit 常指不影响结果的小意见。阻止合并时给出具体后果，不要只留下一个 blocking。",
     "refs": [],
     "focus": ["before merging", "leave it for a follow-up", "before we merge", "needs a code change"],
+    "hints": {"0": "merging", "2": "duplicate charge"},
     "prompt": ["Do I need to fix both comments before merging?", "合并之前两条意见都要改吗？"],
     "examples": [
       ["The naming suggestion is optional. I'm happy to leave it for a follow-up.", "命名只是建议，后面再处理也可以。"],
@@ -1275,6 +1333,7 @@
     "tip": "flaky 描述测试结果时好时坏。第一次失败的原因还没查清时，用 might 避免提前下结论。",
     "refs": [],
     "focus": ["passed on the second run", "might be flaky", "A passing rerun", "reproduce the failure locally"],
+    "hints": {"1": "flaky", "2": "rerun"},
     "prompt": ["It passed on the second run. Can we merge now?", "第二次跑通过了。现在能合了吗？"],
     "examples": [
       ["Has this test failed on the main branch too? It might be flaky.", "这个测试在主分支也失败过吗？它可能不稳定。"],
@@ -1291,6 +1350,7 @@
     "tip": "说 I haven't been able to reproduce it，保留自己的测试范围。不要把暂未复现说成问题不存在。",
     "refs": [],
     "focus": ["goes blank", "haven't been able to reproduce it", "list the steps", "if you refresh it"],
+    "hints": {"1": "reproduce"},
     "prompt": ["The page goes blank after I sign in.", "我登录后页面就白屏了。"],
     "examples": [
       ["I haven't been able to reproduce it yet. Which browser and app version are you using?", "我暂时没能复现。你用的是什么浏览器和应用版本？"],
@@ -1307,6 +1367,7 @@
     "tip": "target 是目标，go-ahead 才是放行。可以承诺下次同步的时间，不能把没跑完的测试说成会通过。",
     "refs": [],
     "focus": ["good to go", "still our target", "hold off on announcing", "the on-call engineer signs off"],
+    "hints": {"2": "hold off", "3": "on-call engineer"},
     "prompt": ["Can I tell the team we’re good to go for Monday?", "可以通知大家周一确定上线吗？"],
     "examples": [
       ["Monday is still our target. We have one more test to run.", "目标还是周一。还差一项测试要跑。"],
@@ -1323,6 +1384,7 @@
     "tip": "deploy 说的是部署，enable 说的是开放。部署完成后，功能也可能只对部分人可见。",
     "refs": [],
     "focus": ["the new checkout", "enabled it for 5% of users", "back to baseline", "rolling it out in stages"],
+    "hints": {"1": "error rate", "2": "baseline"},
     "prompt": ["Why can't everyone see the new checkout yet?", "为什么还不是所有人都能看到新结账页？"],
     "examples": [
       ["We've enabled it for 5% of users so we can check the error rate first.", "我们先给 5% 的用户开放，观察错误率。"],
@@ -1339,6 +1401,7 @@
     "tip": "先说已知影响，再说正在做什么。时间承诺给下一次更新，避免在没有依据时承诺修复时间。",
     "refs": [],
     "focus": ["payments are failing", "seeing timeouts", "rolling back the latest change", "what changed around that time"],
+    "hints": {"1": "timeouts", "2": "rolling back"},
     "prompt": ["Do we know why payments are failing?", "知道为什么支付失败了吗？"],
     "examples": [
       ["We're seeing timeouts on card payments. Bank transfers are still working.", "我们观察到银行卡支付超时。银行转账仍然正常。"],
@@ -1355,6 +1418,7 @@
     "tip": "mitigated 强调影响已缓解。不同团队的结案条件有差异，直接说明服务、数据和缺陷各自的状态。",
     "refs": [],
     "focus": ["incident resolved", "brought the error rate down", "Service has recovered", "went through twice"],
+    "hints": {"0": "incident", "1": "rollback"},
     "prompt": ["Is the incident resolved?", "故障解决了吗？"],
     "examples": [
       ["The rollback brought the error rate down. We're still checking for failed orders.", "回滚后错误率降下来了。我们还在排查失败订单。"],
@@ -1371,6 +1435,7 @@
     "tip": "描述漏掉的条件，给出负责人、动作和验收办法。归因还在调查时明确说这是待验证的假设。",
     "refs": [],
     "focus": ["catch this before release", "before the migration", "add a regression test", "staging environment"],
+    "hints": {"2": "regression test", "3": "staging environment"},
     "prompt": ["Why didn't we catch this before release?", "为什么发布之前没发现这个问题？"],
     "examples": [
       ["Our tests covered new accounts, but we missed accounts created before the migration.", "测试覆盖了新账号，但遗漏了迁移前创建的账号。"],

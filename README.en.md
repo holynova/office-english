@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Live demo](https://office-english.xiaosang.cc/) · [PDF](public/office-english.pdf) · [GitHub](https://github.com/holynova/office-english)
 
-A colleague asks if you have a minute. Would you rather arrange a call or ask for details in writing? This handbook for Chinese speakers puts three possible replies side by side, with the reusable English phrase in bold and a Chinese translation below.
+A colleague asks if you have a minute. Would you rather arrange a call or ask for details in writing? This handbook for Chinese speakers puts three possible replies side by side, each with a Chinese translation. Hover over a line to reveal a fine underline under selected expressions and technical terms. On touchscreens and in the PDF, these underlines stay visible.
 
 ![Three ways to respond to an interruption](assets/screenshot.png)
 
@@ -12,19 +12,19 @@ A colleague asks if you have a minute. Would you rather arrange a call or ask fo
 
 ## Try a reply
 
-> I'm **in the middle of** something. Can I call you back at three?
+> I'm in the middle of something. Can I call you back at three?
 >
 > 我手上正忙。三点给你回电话行吗？
 
-> Yes. Could you **focus on the retry logic**? The rest is mostly renaming.
+> Yes. Could you focus on the retry logic? The rest is mostly renaming.
 >
 > 可以。能重点看一下重试逻辑吗？剩下的主要是改名。
 
 The 226-page illustrated book covers 68 everyday situations and 12 engineering conversations, from code reviews to incidents. Each of the 52 abbreviations has three examples. In total there are 396 bilingual examples and 80 conversation starters.
 
-The [vocabulary list](https://office-english.xiaosang.cc/#vocab) groups 476 highlights into 359 entries. Filter by [engineering](https://office-english.xiaosang.cc/#vocab-T), hide the meanings and try explaining **flaky**. Expand a word for examples, bookmark it for later or [download the CSV](research/词汇表.csv).
+The [vocabulary list](https://office-english.xiaosang.cc/#vocab) links 359 entries to all 476 English lines. Filter by [engineering](https://office-english.xiaosang.cc/#vocab-T), hide the meanings and try explaining flaky. Expand a word for examples, bookmark it for later or [download the CSV](research/词汇表.csv).
 
-Tap the speaker to hear [how to arrange a callback](https://office-english.xiaosang.cc/#R01) or [ask for a PR review](https://office-english.xiaosang.cc/#T04). All 476 English lines have AI audio generated with OpenAI Sound, also available in expanded vocabulary entries. Written shorthand follows spoken usage, so **1:1** sounds like **one-on-one**. Save the entire `public` directory for offline playback.
+Tap the speaker to hear [how to arrange a callback](https://office-english.xiaosang.cc/#R01) or [ask for a PR review](https://office-english.xiaosang.cc/#T04). All 476 English lines have AI audio generated with OpenAI Sound, also available in expanded vocabulary entries. Written shorthand follows spoken usage, so 1:1 sounds like one-on-one. Save the entire `public` directory for offline playback.
 
 Press `/` to search for a Chinese phrase or a term like PR. Use the arrow keys to turn pages. Bookmarks stay in the current browser and are separate for each site and offline copy.
 
@@ -41,7 +41,7 @@ pnpm test
 pnpm start
 ```
 
-The local site runs on port 48761. Edit the [scenarios](book/scenes.json) and [glossary](book/terms.json). The [vocabulary file](book/vocabulary.json) maps highlighted phrases to meanings. Abbreviations reuse the glossary. Keep IDs and search aliases stable. The build updates the reader, CSV files and PDF.
+The local site runs on port 48761. In [scenarios](book/scenes.json), the optional `hints` field maps 0 to the prompt and 1–3 to the replies. Each [glossary](book/terms.json) entry marks only its first abbreviated use. The `focus` field links examples to the [vocabulary list](book/vocabulary.json) independently of hints. Keep IDs and search aliases stable. The build updates the reader, CSV files and PDF.
 
 ## Credits
 

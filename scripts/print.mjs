@@ -23,25 +23,28 @@ const vocabStart=appendix+Math.ceil(notes.length/per)
 const contents=(label,id,page)=>`<a class="toc" href="#${id}"><span>${label}</span><b>${page}</b></a>`
 add('cover','',`${art('R')}<h1>外企英语</h1><p>${scenes.length} 个工作场景　·　${terms.length} 条缩写</p><a href="#contents">目录 →</a>`,'cover')
 add('intro','同事沟通',`<h1>“说过”和“定了”</h1>
-<h2>第一次听说</h2><i>This is <strong>the first I've heard of</strong> the change.</i><p>我第一次听说这项变动。</p>
-<h2>谈过，还没定</h2><i>We discussed the option, but we <strong>didn't agree to</strong> it.</i><p>我们讨论过这个选项，但没有同意。</p>
-<h2>双方同意了，还差批准</h2><i>Both teams agree. We're waiting for Finance to <strong>sign off</strong>.</i><p>两个团队都同意了，还在等财务批准。</p>`,'intro')
+<h2>第一次听说</h2><i>This is the first I've heard of the change.</i><p>我第一次听说这项变动。</p>
+<h2>谈过，还没定</h2><i>We discussed the option, but we didn't agree to it.</i><p>我们讨论过这个选项，但没有同意。</p>
+<h2>双方同意了，还差批准</h2><i>Both teams agree. We're waiting for Finance to <span class="hint">sign off</span>.</i><p>两个团队都同意了，还在等财务批准。</p>`,'intro')
 for (const [j,keys] of sections.entries()){
  const next=j+1===sections.length?0:j+1
  const links=sections.map((_,i)=>i===j?'':`<a href="#contents${i?i+1:''}">${['忙与开会','邮件与协作','日常与技术'][i]} ↗</a>`).join('　')
  add(j?'contents'+(j+1):'contents',`目录　0${j+1} / 0${sections.length}`,`<div class="indexhead"><h1>目 录</h1><div>${links}　<a href="#vocab">词汇表 ↗</a></div></div>`+keys.map(key=>`<h2>${key}　${chapters[key]}</h2>`+scenes.map((s,i)=>s.id[0]===key?contents(s.title,s.id,i+first):'').join('')).join('')+(next===0?contents('G　缩写速查','gloss',gloss)+contents('Y　圆乐 · 阅读笔记','appendix',appendix)+contents('词汇表','vocab',vocabStart):''),'index')
 }
-const line=([en,zh],focus)=>`<div class="pair"><p class="english">${esc(en).replace(esc(focus),'<strong>$&</strong>')}</p><p>${esc(zh)}</p></div>`
+const line=([en,zh],hint)=>{
+ const english=hint ? esc(en).replace(esc(hint),'<span class="hint">$&</span>') : esc(en)
+ return `<div class="pair"><p class="english">${english}</p><p>${esc(zh)}</p></div>`
+}
 for(const s of scenes){
  add(s.id,chapters[s.id[0]],`<h1>${esc(s.title)}${s.id.endsWith("01")?art(s.id[0]):""}</h1>
- <blockquote>${line(s.prompt,s.focus[0])}</blockquote>
- ${s.examples.map((pair,i)=>line(pair,s.focus[i+1])).join('')}
+ <blockquote>${line(s.prompt,s.hints[0])}</blockquote>
+ ${s.examples.map((pair,i)=>line(pair,s.hints[i+1])).join('')}
  <aside>${esc(s.tip)}</aside><div class="source">${origin(s)}</div>`,'lesson')
 }
 for(let i=0;i<terms.length;i+=2){
  add(i?'gloss'+i:'gloss','缩写',terms.slice(i,i+2).map(t=>`<div class="word">
  <h2>${t.id==="G01"?art("G"):""}${esc(t.term)}　<span>${esc(t.zh)}</span></h2><i>${esc(t.full)}</i>
- ${t.examples.map((pair,i)=>line(pair,t.focus[i])).join('')}<small>${esc(t.tip)}　${origin(t)}</small></div>`).join(''),'words')
+ ${t.examples.map((pair,i)=>line(pair,t.hints[i])).join('')}<small>${esc(t.tip)}　${origin(t)}</small></div>`).join(''),'words')
 }
 for(let i=0;i<notes.length;i+=per){
  add(i?'notes'+i:'appendix','圆乐 · 原帖摘记',notes.slice(i,i+per).map(s=>`<div class="entry" id="${s.no}"><b>${s.no}　·　约 ${s.at}　·　${s.likes} 赞</b>　<a href="${s.url}">${esc(s.title)} ↗</a><p>${s.summary}</p><i>${esc(s.keys)}</i></div>`).join(''),'notes')
@@ -81,11 +84,14 @@ try{
  const p=await browser.newPage()
  await p.goto(new URL('../.work/book.html',import.meta.url).href)
  if(!await p.evaluate(()=>[...document.images].every(img=>img.naturalWidth>0))) throw Error('Missing illustration')
- const expected=[...scenes,...terms].flatMap(item=>item.focus)
- const emphasized=await p.$$eval('.english strong',els=>els.map(el=>
-   +getComputedStyle(el).fontWeight>+getComputedStyle(el.parentElement).fontWeight ? el.textContent : null))
- if(emphasized.length!==expected.length || expected.some((phrase,i)=>phrase!==emphasized[i])) throw Error('Incorrect PDF emphasis')
- console.log(emphasized.length,'emphasized phrases in print layout')
+ const expected=[...scenes,...terms].flatMap(item=>Object.values(item.hints))
+ const hints=await p.$$eval('.english .hint',els=>els.map(el=>{
+   const style=getComputedStyle(el)
+   return style.fontWeight===getComputedStyle(el.parentElement).fontWeight &&
+     style.textDecorationLine==='underline' ? el.textContent : null
+ }))
+ if(hints.length!==expected.length || expected.some((phrase,i)=>phrase!==hints[i])) throw Error('Incorrect PDF hints')
+ console.log(hints.length,'underlined phrases in print exercises')
  const errors=await p.evaluate(()=>[...document.querySelectorAll('main,.word,.vocab-row')].filter(el=>
    el.scrollHeight>el.clientHeight+1 || el.scrollWidth>el.clientWidth+1 ||
    el.lastElementChild.getBoundingClientRect().bottom>el.getBoundingClientRect().bottom+1

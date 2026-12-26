@@ -46,10 +46,25 @@ for item in entries:
     assert len(set(item['refs']))==len(item['refs']),item['id']
     assert set(item['refs'])<=read and len(item['examples'])==3,item['id']
     lines=([item['prompt']] if 'prompt' in item else [])+item['examples']
+    # 'focus' maps examples to the vocabulary index. Only optional hints affect typography.
     assert len(item['focus'])==len(lines),item['id']
-    for (en,_),phrase in zip(lines,item['focus']):
-        assert phrase and phrase==phrase.strip() and en.count(phrase)==1 and re.search(
-            r'(?<!\w)'+re.escape(phrase)+r'(?!\w)',en), (item['id'],phrase,en)
+    hints=item.setdefault('hints',{})
+    if 'term' in item:
+        # Some examples spell the term out. Mark just its first abbreviated use.
+        term=item['term']
+        for i,(en,_) in enumerate(lines):
+            if re.search(r'(?<!\w)'+re.escape(term)+r'(?!\w)',en):
+                hints[str(i)]=term
+                break
+    for i,phrase in hints.items():
+        assert i in map(str,range(len(lines))), (item['id'],i)
+    for i,(en,_) in enumerate(lines):
+        phrases=[item['focus'][i]]
+        if str(i) in hints:
+            phrases.append(hints[str(i)])
+        for phrase in phrases:
+            assert phrase and phrase==phrase.strip() and en.count(phrase)==1 and re.search(
+                r'(?<!\w)'+re.escape(phrase)+r'(?!\w)',en), (item['id'],phrase,en)
     for en,zh in item['examples']:
         assert en.strip() and zh.strip() and en[-1] in '.?!' and en not in examples,(item['id'],en)
         examples.add(en)
@@ -65,7 +80,7 @@ csvout('research/双语例句.csv',['编号','情境','角色','英文','中文'
 csvout('research/缩写.csv',['缩写','全称','含义','例句','译文','提示','关联选题'],
        [(t['term'],t['full'],t['zh'],en,zh,t['tip'],','.join(t['refs']) or '补充') for t in terms for en,zh in t['examples']])
 csvout('research/核读笔记.csv',['编号','标题','链接','主题','约在','要点','表达'],[(r['no'],r['title'],r['url'],r['topic'],r['at'],r['summary'],r['keys'])for r in catalog if r['no'] in read])
-# Index exact highlights so edits cannot silently attach an example to another word.
+# Index vocabulary separately so removing a hint never removes an example.
 vocabulary=[]
 by_focus={}
 for word in json.loads(Path('book/vocabulary.json').read_text()):
