@@ -20,7 +20,7 @@ A colleague asks if you have a minute. Would you rather arrange a call or ask fo
 >
 > 可以。能重点看一下重试逻辑吗？剩下的主要是改名。
 
-The 154-page illustrated book covers 62 everyday situations and 12 engineering conversations, from code reviews to incidents. Each of the 52 abbreviations has three examples. In total there are 378 bilingual examples and 74 conversation starters.
+The 174-page illustrated book covers 68 everyday situations and 12 engineering conversations, from code reviews to incidents. Each of the 52 abbreviations has three examples. In total there are 396 bilingual examples and 80 conversation starters.
 
 Press `/` to search for a Chinese phrase or a term like PR. Use the arrow keys to turn pages. Bookmarks stay in the current browser and are separate for each site and offline copy.
 
@@ -39,6 +39,6 @@ The local site runs on port 48761. Edit the [scenarios](book/scenes.json) and [g
 
 ## Credits
 
-The topic index draws on [圆乐 on Xiaohongshu](https://www.xiaohongshu.com/user/profile/572453e350c4b41cb36287a2). Of 535 indexed posts, 240 were reviewed using captions and sampled frames, including all 110 showing at least 500 likes. The remaining 295 were classified by title alone. The dialogues, translations and engineering chapter were written independently. Original posts belong to their authors. For personal study.
+The topic index draws on [圆乐 on Xiaohongshu](https://www.xiaohongshu.com/user/profile/572453e350c4b41cb36287a2). Of 535 indexed posts, 310 were reviewed using captions and sampled frames, including all 110 showing at least 500 likes. The remaining 225 were classified by title alone. The dialogues, translations and engineering chapter were written independently. Original posts belong to their authors. For personal study.
 
 [Research notes](research/圆乐内容分析.md) · [Method](research/方法与验收.md) · [Examples](research/双语例句.csv) · [Illustrations](design/illustrations.md) · [Terms of use](LICENSE)

@@ -12,6 +12,9 @@ if(url.startsWith('http')){
   console.log('HEAD',resource,r.status)
  }
 }
+const counts=fs.readFileSync('research/场景统计.csv','utf8').trim().split(/\r?\n/).slice(1).map(row=>row.split(','))
+const reviewed=counts.reduce((sum,row)=>sum+Number(row[2]),0)
+const mail=counts.find(row=>row[0]==='邮件与即时消息')
 const browser=await chromium.launch({channel:'chrome'})
 try{
  for(const width of [1440,980,768,390,320]){
@@ -68,6 +71,14 @@ try{
  assert.match(await body(),/半小时/)
  await click('main a.back')
  await page.waitForFunction(()=>document.querySelectorAll('main .result').length===535)
+ await search('字太小')
+ await click('.result[href="#B17"]')
+ await page.waitForSelector('[data-fav="B17"]')
+ assert.match(await body(),/zoom in a little/)
+ await click('details summary')
+ await click('details a[href="#Y352"]')
+ await page.waitForSelector('.source')
+ assert.match(await body(),/scroll up/)
  await search('忙不过来')
  assert.match(await body(),/这周已经排满/)
  await search('没听懂')
@@ -126,7 +137,7 @@ try{
  await page.waitForFunction(()=>document.querySelector('#term-G41')?.getBoundingClientRect().top<innerHeight)
  await go('sources')
  await page.waitForSelector('.source')
- assert.equal(await page.locator('.source').count(),240)
+ assert.equal(await page.locator('.source').count(),reviewed)
  await fits()
  await click('main [href="#sources-hot"]')
  await page.waitForFunction(()=>document.querySelectorAll('article.source').length===110)
@@ -146,10 +157,10 @@ try{
  await go('map')
  await page.waitForSelector('table')
  await click('table [href="#sources-read-2"]')
- await page.waitForFunction(()=>document.querySelectorAll('article.source').length===31)
+ await page.waitForFunction(n=>document.querySelectorAll('article.source').length===n,Number(mail[2]))
  await page.screenshot({path:'.work/notes-'+width+'.png'})
  await click('main [href="#sources-all-2"]')
- await page.waitForFunction(()=>document.querySelectorAll('main .result').length===44)
+ await page.waitForFunction(n=>document.querySelectorAll('main .result').length===n,Number(mail[1]))
  await page.selectOption('#filter','#sources-all')
 
  await page.waitForSelector('.result[href="#Y535"]')
@@ -172,7 +183,7 @@ try{
  assert.equal(await page.locator('#q').inputValue(),'')
 
  const total=await page.evaluate(()=>book.scenes.length)
- assert.equal(total,74)
+ assert.equal(total,80)
  for(let j=0;j<total;j++){
    const id=await page.evaluate(j=>book.scenes[j].id,j)
    await page.waitForSelector('main [data-fav="'+id+'"]')
@@ -184,6 +195,6 @@ try{
  await page.waitForSelector('[data-fav="T11"]')
  assert.deepEqual(errors,[])
  await page.close()
- console.log(width,'PASS: 452 bold phrases and intact bilingual pairs, copy payload (clipboard stub), favorites, search, reset, source, chapter, keys, all 74 lessons, glossary, scene counts, hot/read/all filters, no overflow')
+ console.log(width,'PASS: 476 bold phrases and intact bilingual pairs, copy payload (clipboard stub), favorites, search, reset, source, chapter, keys, all 80 lessons, glossary, scene counts, hot/read/all filters, no overflow')
  }
 }finally{await browser.close()}

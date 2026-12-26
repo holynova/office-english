@@ -72,7 +72,7 @@ function menu(id) {
       ${action('分享外企英语','share','id="share" aria-haspopup="dialog"')}
       <div class="links">
         <a href="https://github.com/holynova/office-english" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#guide" aria-label="关于外企英语 v0.3.2" title="关于">v0.3.2</a>
+        <a href="#guide" aria-label="关于外企英语 v0.3.3" title="关于">v0.3.3</a>
       </div>
     </footer>`
   $('#topics [aria-current]')?.scrollIntoView({block:'nearest'})
@@ -186,7 +186,7 @@ function indexView(id) {
 function guide() {
   return `<article class="about"><h1>关于外企英语</h1>
     <p>例句和翻译由编者独立编写。工作情境参考${external('https://www.xiaohongshu.com/user/profile/572453e350c4b41cb36287a2','圆乐的公开主页')}，程序员专题为原创。原帖可能需要登录。</p>
-    <p>2026 年 12 月 26 日收录 ${sources.length} 条题名，抽读 ${read.length} 条配文和画面字幕，包括 ${sets.hot.length} 条至少 500 赞的笔记。原帖时间点为估算，未听写音轨。平台提示访问限制后停止取材，其余仅按标题分类。</p>
+    <p>2026 年 12 月 26 日收录 ${sources.length} 条题名，抽读 ${read.length} 条配文和画面字幕，包括 ${sets.hot.length} 条至少 500 赞的笔记。原帖时间点为估算，未听写音轨。其余 ${sources.length-read.length} 条仅按标题分类。</p>
     <p>术语参考 ${external('https://dictionary.cambridge.org/dictionary/english/tbd?topic=schedules-and-agendas','Cambridge Dictionary')}、${external('https://docs.github.com/en/pull-requests/reference/pull-request-reviews','GitHub')} 和 ${external('https://sre.google/sre-book/service-level-objectives/','Google SRE')}。</p>
     <p>插图使用 OpenAI ImageGen 生成。本站用 Umami 统计访问和分享操作，搜索词与收藏只留在当前浏览器。按 / 搜索，Esc 退出，左右方向键翻页。</p></article>`
 }
@@ -304,7 +304,7 @@ library.addEventListener('click',async event => {
     native.hidden = false
     native.onclick = async () => {
       try {
-        await navigator.share({title:'外企英语',text:'74 个工作场景与 52 条缩写',url:shareUrl,files})
+        await navigator.share({title:'外企英语',text:scenes.length+' 个工作场景与 '+terms.length+' 条缩写',url:shareUrl,files})
         track('share_card_native')
         statusLine.textContent='已分享'
       } catch (error) {

@@ -19,10 +19,10 @@ R05,来不及，先交一部分,对方,Could you send the whole write-up by noon
 R05,来不及，先交一部分,回应一,I can send the outline by noon and the full draft by five.,中午前能给提纲，五点前给完整初稿。,如果对方只需要其中一页，先问用途。outline 是提纲，draft 已经有正文，final 才是定稿。,"Y323,Y201,Y091"
 R05,来不及，先交一部分,回应二,Noon is too soon for a full review. Which section do you need for the meeting?,中午前来不及全部审完。开会要用哪一节？,如果对方只需要其中一页，先问用途。outline 是提纲，draft 已经有正文，final 才是定稿。,"Y323,Y201,Y091"
 R05,来不及，先交一部分,回应三,I can have the numbers ready by noon. Could the written summary wait until tomorrow?,我中午前能把数字整理好。文字总结可以明天再给吗？,如果对方只需要其中一页，先问用途。outline 是提纲，draft 已经有正文，final 才是定稿。,"Y323,Y201,Y091"
-R06,婉拒临时会议,对方,We're jumping on a call in five. Can you join?,我们五分钟后开个会。你能来吗？,第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。,"Y257,Y509"
-R06,婉拒临时会议,回应一,I'm double-booked. Can I send my update in writing?,我这段时间有别的会。能把进展写下来发给你吗？,第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。,"Y257,Y509"
-R06,婉拒临时会议,回应二,"If you only need the latest numbers, I'll post them here and sit this one out.",如果只需要最新数字，我发在这里，这次会我就不参加了。,第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。,"Y257,Y509"
-R06,婉拒临时会议,回应三,I can't make this call. Could you send me the notes and flag anything that needs my input?,这次电话会我参加不了。能把纪要发给我，标出需要我给意见的地方吗？,第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。,"Y257,Y509"
+R06,婉拒临时会议,对方,We're jumping on a call in five. Can you join?,我们五分钟后开个会。你能来吗？,第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。,"Y257,Y509,Y427"
+R06,婉拒临时会议,回应一,I'm double-booked. Can I send my update in writing?,我这段时间有别的会。能把进展写下来发给你吗？,第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。,"Y257,Y509,Y427"
+R06,婉拒临时会议,回应二,"If you only need the latest numbers, I'll post them here and sit this one out.",如果只需要最新数字，我发在这里，这次会我就不参加了。,第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。,"Y257,Y509,Y427"
+R06,婉拒临时会议,回应三,I can't make this call. Could you send me the notes and flag anything that needs my input?,这次电话会我参加不了。能把纪要发给我，标出需要我给意见的地方吗？,第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。,"Y257,Y509,Y427"
 R07,不方便通话，先发文字,对方,It'll be easier if I call you now.,我现在直接打给你更方便。,keep this in chat 表明希望全程用文字。加上 if 就给通话设了一个具体条件。,"Y258,Y255"
 R07,不方便通话，先发文字,回应一,Could we keep this in chat? I'd like to have the steps in writing.,可以在聊天里说吗？我想把步骤留成文字。,keep this in chat 表明希望全程用文字。加上 if 就给通话设了一个具体条件。,"Y258,Y255"
 R07,不方便通话，先发文字,回应二,Can you paste the error here first? We can hop on a call if we're still stuck.,能先把报错贴在这里吗？如果还卡着，我们再通话。,keep this in chat 表明希望全程用文字。加上 if 就给通话设了一个具体条件。,"Y258,Y255"
@@ -47,6 +47,10 @@ R12,请同事抽空帮个忙,对方,What do you need a hand with?,你需要我�
 R12,请同事抽空帮个忙,回应一,Do you have ten minutes to check the last two steps with me?,你能抽十分钟，跟我一起核对最后两步吗？,具体说要检查哪部分、多久和截止日期。给出另一个人选，适合可以换人做的事。,"Y463,Y132"
 R12,请同事抽空帮个忙,回应二,"Could you check the dates by Thursday? If you're tied up, I'll ask Jo.",周四前能帮我核对日期吗？如果你忙，我就问问 Jo。,具体说要检查哪部分、多久和截止日期。给出另一个人选，适合可以换人做的事。,"Y463,Y132"
 R12,请同事抽空帮个忙,回应三,I'm stuck on the last step. Could you watch me try it once and tell me what I'm missing?,我卡在最后一步了。能看我操作一次，帮我找找漏了什么吗？,具体说要检查哪部分、多久和截止日期。给出另一个人选，适合可以换人做的事。,"Y463,Y132"
+R13,审批时间，我没法保证,对方,Can you guarantee we'll have approval by Friday?,你能保证周五前批下来吗？,说出你能控制的动作。提交申请、催一次、告知进展都可以承诺，批准时间由审批人决定。,"Y305,Y395"
+R13,审批时间，我没法保证,回应一,"I can submit the request today, but I can't guarantee a decision by Friday.",我今天可以提交申请，但没法保证周五前有结果。,说出你能控制的动作。提交申请、催一次、告知进展都可以承诺，批准时间由审批人决定。,"Y305,Y395"
+R13,审批时间，我没法保证,回应二,That's up to the review team. I'll check with them this afternoon.,这得由评审团队决定。我下午去问一下。,说出你能控制的动作。提交申请、催一次、告知进展都可以承诺，批准时间由审批人决定。,"Y305,Y395"
+R13,审批时间，我没法保证,回应三,"I'll let you know by noon tomorrow where things stand, even if we're still waiting.",明天中午前我会告诉你进展，哪怕那时还在等。,说出你能控制的动作。提交申请、催一次、告知进展都可以承诺，批准时间由审批人决定。,"Y305,Y395"
 B01,同事想快速通个电话,对方,Got a minute for a quick call?,有空快速通个电话吗？,第一句适合同事间。对客户可以换成 What would you like to cover? 先问议题，再决定是否通话。,Y020
 B01,同事想快速通个电话,回应一,What's up? I might be able to answer here.,什么事呀？也许我在这里就能答。,第一句适合同事间。对客户可以换成 What would you like to cover? 先问议题，再决定是否通话。,Y020
 B01,同事想快速通个电话,回应二,I'm in the middle of a review. Could you send the question here first?,我正在做评审。能先把问题发过来吗？,第一句适合同事间。对客户可以换成 What would you like to cover? 先问议题，再决定是否通话。,Y020
@@ -59,14 +63,14 @@ B03,没听清，还是没听懂,对方,Can we move the cutoff to the fifteenth?,
 B03,没听清，还是没听懂,回应一,"Sorry, I didn't catch the date. Did you say the fifth or the fifteenth?",抱歉，日期我没听清。你说的是五号还是十五号？,没听到具体词用 catch，没理解推理用 follow。复述时只问缺的那一小段。,"Y152,Y455,Y076"
 B03,没听清，还是没听懂,回应二,"I heard the date, but I'm not following the reasoning. What changes on the fifteenth?",日期听到了，但我没跟上思路。十五号有什么变化？,没听到具体词用 catch，没理解推理用 follow。复述时只问缺的那一小段。,"Y152,Y455,Y076"
 B03,没听清，还是没听懂,回应三,"Just to check, is the fifteenth the last day to submit changes or the first day they'll take effect?",我确认一下，十五号是提交改动的最后一天，还是改动开始生效的第一天？,没听到具体词用 catch，没理解推理用 follow。复述时只问缺的那一小段。,"Y152,Y455,Y076"
-B04,确认大家能看到屏幕,对方,Can you show us the latest figures?,能给我们看一下最新数字吗？,问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。,"Y217,Y404"
-B04,确认大家能看到屏幕,回应一,Let me share my screen. Can you see the chart on the right?,我来共享屏幕。大家看得到右边的图吗？,问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。,"Y217,Y404"
-B04,确认大家能看到屏幕,回应二,I think I'm sharing the wrong window. Give me a second to switch over.,我好像共享错窗口了，给我一秒切一下。,问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。,"Y217,Y404"
-B04,确认大家能看到屏幕,回应三,I'm sharing the spreadsheet now. Can everyone see the April tab at the bottom?,我正在共享表格。大家能看到底部四月份的标签页吗？,问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。,"Y217,Y404"
-B05,跑题了，留到会后谈,对方,Should we go through every exception now?,现在要把每个例外情况都过一遍吗？,offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。,"Y060,Y084"
-B05,跑题了，留到会后谈,回应一,Could we park that until we have the full list?,等清单齐了再谈这部分，行吗？,offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。,"Y060,Y084"
-B05,跑题了，留到会后谈,回应二,Let's take this offline. Ana and I will review the exceptions and post an update by four.,这部分会后单独聊。我和 Ana 会看完例外情况，四点前在群里更新。,offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。,"Y060,Y084"
-B05,跑题了，留到会后谈,回应三,Let's cover the most common case first and save the exceptions for the last ten minutes.,先讲最常见的情况，例外情况留到最后十分钟再谈。,offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。,"Y060,Y084"
+B04,确认大家能看到屏幕,对方,Can you show us the latest figures?,能给我们看一下最新数字吗？,问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。,"Y217,Y404,Y062"
+B04,确认大家能看到屏幕,回应一,Let me share my screen. Can you see the chart on the right?,我来共享屏幕。大家看得到右边的图吗？,问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。,"Y217,Y404,Y062"
+B04,确认大家能看到屏幕,回应二,I think I'm sharing the wrong window. Give me a second to switch over.,我好像共享错窗口了，给我一秒切一下。,问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。,"Y217,Y404,Y062"
+B04,确认大家能看到屏幕,回应三,I'm sharing the spreadsheet now. Can everyone see the April tab at the bottom?,我正在共享表格。大家能看到底部四月份的标签页吗？,问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。,"Y217,Y404,Y062"
+B05,跑题了，留到会后谈,对方,Should we go through every exception now?,现在要把每个例外情况都过一遍吗？,offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。,"Y060,Y084,Y110,Y204"
+B05,跑题了，留到会后谈,回应一,Could we park that until we have the full list?,等清单齐了再谈这部分，行吗？,offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。,"Y060,Y084,Y110,Y204"
+B05,跑题了，留到会后谈,回应二,Let's take this offline. Ana and I will review the exceptions and post an update by four.,这部分会后单独聊。我和 Ana 会看完例外情况，四点前在群里更新。,offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。,"Y060,Y084,Y110,Y204"
+B05,跑题了，留到会后谈,回应三,Let's cover the most common case first and save the exceptions for the last ten minutes.,先讲最常见的情况，例外情况留到最后十分钟再谈。,offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。,"Y060,Y084,Y110,Y204"
 B06,还没讲完就被打断,对方,Can I jump in for a second?,我能插一句吗？,先叫对方名字，再把话交还给他。连续被打断时不必反复说 sorry。,"Y431,Y109"
 B06,还没讲完就被打断,回应一,Of course. Let me finish this example first.,当然可以。我先把这个例子讲完。,先叫对方名字，再把话交还给他。连续被打断时不必反复说 sorry。,"Y431,Y109"
 B06,还没讲完就被打断,回应二,"I'd like to finish my point. I'll come straight back to you, Sam.",我想先把这个观点说完。Sam，接下来马上请你说。,先叫对方名字，再把话交还给他。连续被打断时不必反复说 sorry。,"Y431,Y109"
@@ -75,10 +79,10 @@ B07,撞会了，提前离席,对方,Can you stay for the discussion about next w
 B07,撞会了，提前离席,回应一,I have to drop off at three. Could we cover my part first?,我三点得下线。能先过一下我负责的部分吗？,drop off 偏线上口语。线下离场可以说 I need to head out. 留下怎么补上进度。,Y141
 B07,撞会了，提前离席,回应二,I need to leave for a client call. I'll read the notes and confirm my availability by five.,我要去接客户电话了。我会看纪要，五点前确认我能参加的时段。,drop off 偏线上口语。线下离场可以说 I need to head out. 留下怎么补上进度。,Y141
 B07,撞会了，提前离席,回应三,I can stay for the first five minutes. Could someone send me the decisions we make after that?,我能再留五分钟。之后定下来的事，能请人发给我吗？,drop off 偏线上口语。线下离场可以说 I need to head out. 留下怎么补上进度。,Y141
-B08,散会前确认分工和期限,对方,"Are we all set, then?",那我们都定好了吗？,纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。,"Y205,Y271"
-B08,散会前确认分工和期限,回应一,"Before we wrap up, could we confirm who owns the final check?",结束前能确认一下谁负责最后检查吗？,纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。,"Y205,Y271"
-B08,散会前确认分工和期限,回应二,Nina will check the links by noon on Tuesday. I'll publish the guide once she signs off.,Nina 会在周二中午前检查链接。她确认后我再发布指南。,纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。,"Y205,Y271"
-B08,散会前确认分工和期限,回应三,I'll send the notes this afternoon. Could everyone add a due date next to their name before we leave?,我今天下午发纪要。散会前大家能在自己的名字旁写上截止日期吗？,纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。,"Y205,Y271"
+B08,散会前确认分工和期限,对方,"Are we all set, then?",那我们都定好了吗？,纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。,"Y205,Y271,Y045"
+B08,散会前确认分工和期限,回应一,"Before we wrap up, could we confirm who owns the final check?",结束前能确认一下谁负责最后检查吗？,纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。,"Y205,Y271,Y045"
+B08,散会前确认分工和期限,回应二,Nina will check the links by noon on Tuesday. I'll publish the guide once she signs off.,Nina 会在周二中午前检查链接。她确认后我再发布指南。,纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。,"Y205,Y271,Y045"
+B08,散会前确认分工和期限,回应三,I'll send the notes this afternoon. Could everyone add a due date next to their name before we leave?,我今天下午发纪要。散会前大家能在自己的名字旁写上截止日期吗？,纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。,"Y205,Y271,Y045"
 B09,听到 a stretch，追问难点,对方,Moving five teams to the new system this month might be a stretch.,这个月把五个组迁到新系统可能有点勉强。,a stretch 表示有难度，未必是拒绝。先问限制，再把范围缩到对方敢确认的程度。,Y023
 B09,听到 a stretch，追问难点,回应一,"Which part worries you most, timing or staffing?",你最担心哪一块，时间还是人手？,a stretch 表示有难度，未必是拒绝。先问限制，再把范围缩到对方敢确认的程度。,Y023
 B09,听到 a stretch，追问难点,回应二,"If five is too ambitious, which two teams can we move this month?",如果五个太多，这个月能迁哪两个组？,a stretch 表示有难度，未必是拒绝。先问限制，再把范围缩到对方敢确认的程度。,Y023
@@ -103,14 +107,18 @@ B14,插一句，纠正数字,对方,So we have fifteen days left before launch.,
 B14,插一句，纠正数字,回应一,Sorry to jump in. Did you say fifteen or fifty?,抱歉插一句。你刚说的是十五还是五十？,先排除听错。如果数字会影响当场决定，及时纠正，讲完把话交还给发言人。,"Y392,Y460"
 B14,插一句，纠正数字,回应二,"Can I jump in for a second? We have fifteen calendar days, but only ten working days.",能插一句吗？还有十五个自然日，但只有十个工作日。,先排除听错。如果数字会影响当场决定，及时纠正，讲完把话交还给发言人。,"Y392,Y460"
 B14,插一句，纠正数字,回应三,Can we double-check that date? The schedule I have puts the launch a week later.,我们能再核对一下日期吗？按我手上的排期，上线还要晚一周。,先排除听错。如果数字会影响当场决定，及时纠正，讲完把话交还给发言人。,"Y392,Y460"
-B15,讲到一半突然忘词,对方,You were saying something about the second option?,你刚才是要讲第二个选项吗？,熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。,"Y157,Y450"
-B15,讲到一半突然忘词,回应一,"Yes, thanks. I lost my train of thought for a second. The second option is cheaper.",对，谢谢。我刚才一下忘了要说什么。第二个选项成本更低。,熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。,"Y157,Y450"
-B15,讲到一半突然忘词,回应二,"Let me check my notes. Right, we still need an estimate for option two.",我看一眼笔记。对了，第二个方案还需要一份估算。,熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。,"Y157,Y450"
-B15,讲到一半突然忘词,回应三,Could we go back one slide? I wanted to point out a difference between the two options.,能退回上一页吗？我想指出两个方案的一处区别。,熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。,"Y157,Y450"
+B15,讲到一半突然忘词,对方,You were saying something about the second option?,你刚才是要讲第二个选项吗？,熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。,"Y157,Y450,Y195"
+B15,讲到一半突然忘词,回应一,"Yes, thanks. I lost my train of thought for a second. The second option is cheaper.",对，谢谢。我刚才一下忘了要说什么。第二个选项成本更低。,熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。,"Y157,Y450,Y195"
+B15,讲到一半突然忘词,回应二,"Let me check my notes. Right, we still need an estimate for option two.",我看一眼笔记。对了，第二个方案还需要一份估算。,熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。,"Y157,Y450,Y195"
+B15,讲到一半突然忘词,回应三,Could we go back one slide? I wanted to point out a difference between the two options.,能退回上一页吗？我想指出两个方案的一处区别。,熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。,"Y157,Y450,Y195"
 B16,请同事接着回答,对方,Can you explain how the new process will work?,可以讲一下新流程怎么走吗？,先确认同事在场且有准备，再点名交接。否则由自己带回去问，别在现场替别人承诺。,"Y446,Y112,Y394"
 B16,请同事接着回答,回应一,"Lee designed the process. Lee, could you walk us through it?",流程是 Lee 设计的。Lee，能带我们过一下吗？,先确认同事在场且有准备，再点名交接。否则由自己带回去问，别在现场替别人承诺。,"Y446,Y112,Y394"
 B16,请同事接着回答,回应二,I don't have those details yet. I'll check with Lee and follow up after the meeting.,我还不掌握这些细节。我会找 Lee 核实，会后回复。,先确认同事在场且有准备，再点名交接。否则由自己带回去问，别在现场替别人承诺。,"Y446,Y112,Y394"
 B16,请同事接着回答,回应三,"I can explain the first step. Sam, could you take it from there?",第一步我可以讲。Sam，后面能请你接着讲吗？,先确认同事在场且有准备，再点名交接。否则由自己带回去问，别在现场替别人承诺。,"Y446,Y112,Y394"
+B17,屏幕看得见，字看不清,对方,Is the error message showing up on your screen?,你那边能看到报错信息吗？,先确认共享正常，再指出希望对方调整的位置。zoom 改大小，scroll 换位置。,"Y352,Y062"
+B17,屏幕看得见，字看不清,回应一,I can see it. Could you zoom in a little so I can read the last line?,看得到。能放大一点吗？我想看清最后一行。,先确认共享正常，再指出希望对方调整的位置。zoom 改大小，scroll 换位置。,"Y352,Y062"
+B17,屏幕看得见，字看不清,回应二,Could you scroll up to the first error? It's just above the warning.,能往上滚到第一条报错吗？就在那条警告上面。,先确认共享正常，再指出希望对方调整的位置。zoom 改大小，scroll 换位置。,"Y352,Y062"
+B17,屏幕看得见，字看不清,回应三,The right side is cut off. Could you paste the full message in the chat?,右边显示不全。能把完整报错贴到聊天框里吗？,先确认共享正常，再指出希望对方调整的位置。zoom 改大小，scroll 换位置。,"Y352,Y062"
 E01,收到了，还没来得及看,对方,Have you seen the revised plan I sent this morning?,今早发的新版计划你看了吗？,got it 可以表示收到或理解。如果对方在等审批，明确说你还没审，别只留一个 OK。,"Y265,Y027,Y120"
 E01,收到了，还没来得及看,回应一,"Thanks, I got it. I haven't had a chance to read it yet.",谢谢，收到了。我还没来得及看。,got it 可以表示收到或理解。如果对方在等审批，明确说你还没审，别只留一个 OK。,"Y265,Y027,Y120"
 E01,收到了，还没来得及看,回应二,I've got the file. I'll send my comments by noon tomorrow.,文件收到了。我会在明天中午前把意见发给你。,got it 可以表示收到或理解。如果对方在等审批，明确说你还没审，别只留一个 OK。,"Y265,Y027,Y120"
@@ -119,14 +127,14 @@ E02,没收到附件,对方,I've attached the notes from today's call.,今天的�
 E02,没收到附件,回应一,I don't see an attachment on my end. Could you resend it?,我这边没看到附件，能再发一次吗？,先描述你能看到什么。也可能是系统移除了附件，不必断定是对方忘了发。,"Y339,Y489"
 E02,没收到附件,回应二,"I can see the agenda, but not the notes. Could you share a link to the notes?",我看到了议程，但没看到记录。能发个会议记录的链接吗？,先描述你能看到什么。也可能是系统移除了附件，不必断定是对方忘了发。,"Y339,Y489"
 E02,没收到附件,回应三,The attachment won't open on my laptop. Could you send the notes as a PDF?,我在电脑上打不开附件。能把记录转成 PDF 发我吗？,先描述你能看到什么。也可能是系统移除了附件，不必断定是对方忘了发。,"Y339,Y489"
-E03,回信晚了,对方,Any news on the access request I sent last week?,我上周发的权限申请有消息吗？,漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。,"Y191,Y240,Y030"
-E03,回信晚了,回应一,Sorry I missed your email. Your access is active now.,抱歉漏看了你的邮件。权限已经开通了。,漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。,"Y191,Y240,Y030"
-E03,回信晚了,回应二,Thanks for your patience. I'm still waiting for approval and will update you by four.,谢谢你耐心等候。我还在等审批，四点前会同步进度。,漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。,"Y191,Y240,Y030"
-E03,回信晚了,回应三,I should have followed up sooner. I've just asked the support team to check your request.,我本该早点跟进。我刚刚请支持组去核查你的申请了。,漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。,"Y191,Y240,Y030"
-E04,更正上一封邮件,对方,Is the review on Tuesday or Thursday?,评审是周二还是周四？,只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。,"Y001,Y390,Y283"
-E04,更正上一封邮件,回应一,I got the day wrong in my last email. The review is on Thursday.,上一封邮件里我把日期写错了。评审在周四。,只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。,"Y001,Y390,Y283"
-E04,更正上一封邮件,回应二,Please disregard the earlier invite. I've sent a new one for Thursday.,请忽略原来的邀请。我已重新发了周四的邀请。,只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。,"Y001,Y390,Y283"
-E04,更正上一封邮件,回应三,Thursday is correct. I've updated the calendar invite to match the team schedule.,周四是对的。我已更新日历邀请，和团队排期保持一致。,只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。,"Y001,Y390,Y283"
+E03,回信晚了,对方,Any news on the access request I sent last week?,我上周发的权限申请有消息吗？,漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。,"Y191,Y240,Y030,Y329"
+E03,回信晚了,回应一,Sorry I missed your email. Your access is active now.,抱歉漏看了你的邮件。权限已经开通了。,漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。,"Y191,Y240,Y030,Y329"
+E03,回信晚了,回应二,Thanks for your patience. I'm still waiting for approval and will update you by four.,谢谢你耐心等候。我还在等审批，四点前会同步进度。,漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。,"Y191,Y240,Y030,Y329"
+E03,回信晚了,回应三,I should have followed up sooner. I've just asked the support team to check your request.,我本该早点跟进。我刚刚请支持组去核查你的申请了。,漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。,"Y191,Y240,Y030,Y329"
+E04,更正上一封邮件,对方,Is the review on Tuesday or Thursday?,评审是周二还是周四？,只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。,"Y001,Y390,Y283,Y440"
+E04,更正上一封邮件,回应一,I got the day wrong in my last email. The review is on Thursday.,上一封邮件里我把日期写错了。评审在周四。,只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。,"Y001,Y390,Y283,Y440"
+E04,更正上一封邮件,回应二,Please disregard the earlier invite. I've sent a new one for Thursday.,请忽略原来的邀请。我已重新发了周四的邀请。,只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。,"Y001,Y390,Y283,Y440"
+E04,更正上一封邮件,回应三,Thursday is correct. I've updated the calendar invite to match the team schedule.,周四是对的。我已更新日历邀请，和团队排期保持一致。,只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。,"Y001,Y390,Y283,Y440"
 E05,抄送给谁，谁来处理,对方,Should we include Priya on this thread?,这串邮件要加上 Priya 吗？,只需知会可用 for visibility。需要行动时，明确点名并写出动作，别指望对方从抄送名单猜到任务。,"Y430,Y227"
 E05,抄送给谁，谁来处理,回应一,I'm copying Priya for visibility. No action needed on her end.,我抄送给 Priya 让她了解一下。她不用做什么。,只需知会可用 for visibility。需要行动时，明确点名并写出动作，别指望对方从抄送名单猜到任务。,"Y430,Y227"
 E05,抄送给谁，谁来处理,回应二,"I'm looping in Priya from Support. Priya, could you confirm when the change takes effect?",我把支持组的 Priya 加进来。Priya，能确认一下变更何时生效吗？,只需知会可用 for visibility。需要行动时，明确点名并写出动作，别指望对方从抄送名单猜到任务。,"Y430,Y227"
@@ -151,10 +159,14 @@ E10,早就发过了,对方,We're still waiting for your comments.,我们还在�
 E10,早就发过了,回应一,I sent them on Tuesday. I'm attaching them again here for convenience.,我周二发过了。为了方便查看，这里再附一次。,给日期、链接或具体位置，既方便对方找到，也保留记录。怀疑双方理解不同，就问还缺哪一项。,"Y012,Y525,Y527"
 E10,早就发过了,回应二,My comments are in the shared document under Risks. Is there a specific point I missed?,我的意见在共享文档的风险一节。还有哪一点我没答到吗？,给日期、链接或具体位置，既方便对方找到，也保留记录。怀疑双方理解不同，就问还缺哪一项。,"Y012,Y525,Y527"
 E10,早就发过了,回应三,I replied in a separate thread yesterday. I'll forward it here so we have everything in one place.,我昨天在另一串邮件里回复了。我转到这里，方便大家在同一个地方查看。,给日期、链接或具体位置，既方便对方找到，也保留记录。怀疑双方理解不同，就问还缺哪一项。,"Y012,Y525,Y527"
-C01,催了一次，对方还没回,对方,I'll take a look when I get a chance.,我有空看一下。,第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。,"Y069,Y024,Y055"
-C01,催了一次，对方还没回,回应一,Have you had a chance to review the two options? I'm happy to clarify either one.,有空看过那两个方案了吗？哪个有疑问我都可以解释。,第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。,"Y069,Y024,Y055"
-C01,催了一次，对方还没回,回应二,We need your pick by 3 pm Shanghai time to book the slot. Can you confirm A or B by then?,我们要在上海时间下午三点前拿到选择才能锁定档期。能在那之前确认选 A 还是 B 吗？,第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。,"Y069,Y024,Y055"
-C01,催了一次，对方还没回,回应三,"Are you still the right person to review this, or should I check with someone else?",这个现在还是请你来审吗，还是我该找其他人？,第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。,"Y069,Y024,Y055"
+E11,文件太大，改发链接,对方,Could you send me the logs from yesterday's test run?,能把昨天那轮测试的日志发给我吗？,告诉对方文件在哪、该打开哪一份。分享工作文件前，先核对收件人和访问权限。,"Y296,Y218"
+E11,文件太大，改发链接,回应一,"The file is too large to attach, so I've put it in our shared folder.",文件太大，没法做附件。我放到咱们的共享文件夹里了。,告诉对方文件在哪、该打开哪一份。分享工作文件前，先核对收件人和访问权限。,"Y296,Y218"
+E11,文件太大，改发链接,回应二,Here's the download link. You'll need to sign in with your work account.,这是下载链接。要用公司账号登录才能下载。,告诉对方文件在哪、该打开哪一份。分享工作文件前，先核对收件人和访问权限。,"Y296,Y218"
+E11,文件太大，改发链接,回应三,I've attached the error summary. The full logs are in the folder linked below.,附件里是报错摘要，完整日志在下面链接指向的文件夹里。,告诉对方文件在哪、该打开哪一份。分享工作文件前，先核对收件人和访问权限。,"Y296,Y218"
+C01,催了一次，对方还没回,对方,I'll take a look when I get a chance.,我有空看一下。,第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。,"Y069,Y024,Y055,Y025"
+C01,催了一次，对方还没回,回应一,Have you had a chance to review the two options? I'm happy to clarify either one.,有空看过那两个方案了吗？哪个有疑问我都可以解释。,第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。,"Y069,Y024,Y055,Y025"
+C01,催了一次，对方还没回,回应二,We need your pick by 3 pm Shanghai time to book the slot. Can you confirm A or B by then?,我们要在上海时间下午三点前拿到选择才能锁定档期。能在那之前确认选 A 还是 B 吗？,第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。,"Y069,Y024,Y055,Y025"
+C01,催了一次，对方还没回,回应三,"Are you still the right person to review this, or should I check with someone else?",这个现在还是请你来审吗，还是我该找其他人？,第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。,"Y069,Y024,Y055,Y025"
 C02,老板追进度，还没开始,对方,How far along are we with the draft?,初稿进度怎么样？,把第二句的原因换成真实发生的事。不要用 almost there 掩盖尚未动工。,"Y059,Y095"
 C02,老板追进度，还没开始,回应一,I haven't started it yet. I can send an outline by lunch and a draft tomorrow.,还没开始。我能在午饭前发提纲，明天发初稿。,把第二句的原因换成真实发生的事。不要用 almost there 掩盖尚未动工。,"Y059,Y095"
 C02,老板追进度，还没开始,回应二,"I put the client fix first. If the draft takes priority now, I'll switch over and flag the delay to Sales.",我先处理了客户的问题。如果初稿现在更急，我会切过去，并告知销售原任务要延后。,把第二句的原因换成真实发生的事。不要用 almost there 掩盖尚未动工。,"Y059,Y095"
@@ -187,14 +199,18 @@ C09,问进度，想知道还差什么,对方,We're working on it.,我们在做�
 C09,问进度，想知道还差什么,回应一,Which milestone are we working toward now?,我们现在在推进哪个里程碑？,要判断上线日期，就问依赖和预计时间。只想知道谁负责时，没必要索要整份进度报告。,"Y241,Y311"
 C09,问进度，想知道还差什么,回应二,"Could you share what's done, what's blocked and when we can see the first draft?",能说一下哪些做完了、哪里卡住了、什么时候能看初稿吗？,要判断上线日期，就问依赖和预计时间。只想知道谁负责时，没必要索要整份进度报告。,"Y241,Y311"
 C09,问进度，想知道还差什么,回应三,What still needs to happen before we can send the first version out for review?,把第一版发出去评审之前，还有哪些工作要完成？,要判断上线日期，就问依赖和预计时间。只想知道谁负责时，没必要索要整份进度报告。,"Y241,Y311"
+C10,两天是估算，哪天能定,对方,You said two days. Can I put Wednesday on the schedule?,你说要两天。那我能把交付日期排在周三吗？,工时和交付日期是两个问题。说明估算包含什么，以及什么条件满足后才能给准确日期。,Y313
+C10,两天是估算，哪天能定,回应一,Two days is a rough estimate. I still need to check how much data we have to move.,两天是粗估。我还得确认要迁多少数据。,工时和交付日期是两个问题。说明估算包含什么，以及什么条件满足后才能给准确日期。,Y313
+C10,两天是估算，哪天能定,回应二,That's two days of development. It doesn't include testing or review.,那是两天的开发时间，还没算测试和评审。,工时和交付日期是两个问题。说明估算包含什么，以及什么条件满足后才能给准确日期。,Y313
+C10,两天是估算，哪天能定,回应三,I can confirm the date after tomorrow's trial run. Can we leave it open until then?,明天试跑后我能确认日期。之前能先不定吗？,工时和交付日期是两个问题。说明估算包含什么，以及什么条件满足后才能给准确日期。,Y313
 A01,没谈过，却被写成已同意,对方,"As discussed, we'll move the launch up to Monday.",按之前谈的，我们把上线日提前到周一。,"如果聊过但没定，改用 We discussed Monday, but we didn't agree on it. 讨论用 discuss，达成一致用 agree，正式批准用 approve。",Y006
 A01,没谈过，却被写成已同意,回应一,This is the first I've heard of a Monday launch. Is that a proposed date?,我第一次听说周一上线。这还是个提议吗？,"如果聊过但没定，改用 We discussed Monday, but we didn't agree on it. 讨论用 discuss，达成一致用 agree，正式批准用 approve。",Y006
 A01,没谈过，却被写成已同意,回应二,We haven't agreed on a new date. Please keep Friday on the calendar until both teams confirm.,我们还没定新日期。两个团队确认前，请保留原定的周五。,"如果聊过但没定，改用 We discussed Monday, but we didn't agree on it. 讨论用 discuss，达成一致用 agree，正式批准用 approve。",Y006
 A01,没谈过，却被写成已同意,回应三,We talked about Monday as an option. Has anyone confirmed the change since then?,我们谈过周一这个备选日期。之后有人确认过这项变动吗？,"如果聊过但没定，改用 We discussed Monday, but we didn't agree on it. 讨论用 discuss，达成一致用 agree，正式批准用 approve。",Y006
-A02,群发邮件里有人质疑方案,对方,I think the plan needs to be more strategic.,我觉得这份方案还得更有战略性。,先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。,Y011
-A02,群发邮件里有人质疑方案,回应一,"Which part would you like us to rethink, the scope or the timeline?",你希望我们重新考虑哪一块，工作范围还是时间安排？,先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。,Y011
-A02,群发邮件里有人质疑方案,回应二,Could you flag the slide and suggest a change by noon? Otherwise I'll send this version.,请在中午前标出页码并建议怎么改。没有具体修改的话，我就发这一版。,先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。,Y011
-A02,群发邮件里有人质疑方案,回应三,Could you give me one example of a decision this plan should help us make?,能举个例子，说说你希望这份计划帮我们做什么决定吗？,先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。,Y011
+A02,群发邮件里有人质疑方案,对方,I think the plan needs to be more strategic.,我觉得这份方案还得更有战略性。,先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。,"Y011,Y215"
+A02,群发邮件里有人质疑方案,回应一,"Which part would you like us to rethink, the scope or the timeline?",你希望我们重新考虑哪一块，工作范围还是时间安排？,先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。,"Y011,Y215"
+A02,群发邮件里有人质疑方案,回应二,Could you flag the slide and suggest a change by noon? Otherwise I'll send this version.,请在中午前标出页码并建议怎么改。没有具体修改的话，我就发这一版。,先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。,"Y011,Y215"
+A02,群发邮件里有人质疑方案,回应三,Could you give me one example of a decision this plan should help us make?,能举个例子，说说你希望这份计划帮我们做什么决定吗？,先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。,"Y011,Y215"
 A03,领导问你，同事先答了,对方,Jumping in here. The blue line is revenue.,我来补充一下，蓝线是营收。,当众回应时先补上对决策有用的信息。若经常被抢答，私下约定下次由谁主讲。,Y009
 A03,领导问你，同事先答了,回应一,"Thanks, Leo. One detail worth adding is that the chart excludes refunds.",谢谢 Leo。补充一个细节，这张图没有算退款。,当众回应时先补上对决策有用的信息。若经常被抢答，私下约定下次由谁主讲。,Y009
 A03,领导问你，同事先答了,回应二,I put this chart together. I'll walk you through the numbers at today's review.,这张图是我做的，今天评审时我会带大家看具体数字。,当众回应时先补上对决策有用的信息。若经常被抢答，私下约定下次由谁主讲。,Y009
@@ -215,18 +231,22 @@ A07,需求超出了约定范围,对方,Could you also add a way to export the re
 A07,需求超出了约定范围,回应一,We agreed to show results on screen. Should I estimate the export work separately?,原先说好只在屏幕上展示。导出功能要单独估一下工时吗？,对照原先的范围，再讨论怎么加。只答应估时和已经排进版本是两件不同的事。,Y322
 A07,需求超出了约定范围,回应二,Export is outside the agreed scope. We can plan it for the next release.,导出超出了约定范围。我们可以把它安排到下个版本。,对照原先的范围，再讨论怎么加。只答应估时和已经排进版本是两件不同的事。,Y322
 A07,需求超出了约定范围,回应三,We could include export in this release if we move the filters to the next one. Which matters more?,如果把筛选功能挪到下一版，这版就能加上导出。哪个更重要？,对照原先的范围，再讨论怎么加。只答应估时和已经排进版本是两件不同的事。,Y322
+A08,同事替我答应了任务,对方,I told Pat you'd take care of the slides today. Is that okay?,我跟 Pat 说你今天会负责那份幻灯片。可以吧？,公开回复先让大家知道谁在做什么。想提醒同事下次先问你，可以单独说，避免在群里争论谁有权派活。,Y004
+A08,同事替我答应了任务,回应一,"I can update the numbers, but I'll need you to handle the rest.",数字我可以更新，其余部分得请你来做。,公开回复先让大家知道谁在做什么。想提醒同事下次先问你，可以单独说，避免在群里争论谁有权派活。,Y004
+A08,同事替我答应了任务,回应二,I haven't agreed to that. Could you let Pat know I'm tied up with the release?,这件事我还没答应。能跟 Pat 说一下我正忙着发版吗？,公开回复先让大家知道谁在做什么。想提醒同事下次先问你，可以单独说，避免在群里争论谁有权派活。,Y004
+A08,同事替我答应了任务,回应三,"I can do it this time. Next time, please check with me first.",这次我可以做。下次请先问我一下。,公开回复先让大家知道谁在做什么。想提醒同事下次先问你，可以单独说，避免在群里争论谁有权派活。,Y004
 D01,茶水间碰上不熟的同事,对方,Have you tried the new place downstairs?,你去过楼下新开的店吗？,用共同地点打开话题。if you'd like to join 给对方拒绝的余地，不需要询问私人安排。,Y209
 D01,茶水间碰上不熟的同事,回应一,Not yet. What's good there?,还没。那儿什么好吃？,用共同地点打开话题。if you'd like to join 给对方拒绝的余地，不需要询问私人安排。,Y209
 D01,茶水间碰上不熟的同事,回应二,I liked the noodles. I'm heading down at noon if you'd like to join.,我挺喜欢那里的面。我十二点下去，想一起的话可以来。,用共同地点打开话题。if you'd like to join 给对方拒绝的余地，不需要询问私人安排。,Y209
 D01,茶水间碰上不熟的同事,回应三,I walked past it this morning. Do you know if they serve breakfast?,我早上从那里经过。你知道他们供应早餐吗？,用共同地点打开话题。if you'd like to join 给对方拒绝的余地，不需要询问私人安排。,Y209
-D02,跨时区改会,对方,Can we move our check-in? I have a conflict.,能把碰头会改个时间吗？我时间冲突了。,列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。,"Y398,Y487"
-D02,跨时区改会,回应一,Sure. Would Tuesday at 3 pm Singapore time work for you?,可以。新加坡时间周二下午三点方便吗？,列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。,"Y398,Y487"
-D02,跨时区改会,回应二,I can do 3 or 5 pm Singapore time on Tuesday. I'll update the invite once you confirm.,新加坡时间周二下午三点或五点我都行。你确认后我来更新邀请。,列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。,"Y398,Y487"
-D02,跨时区改会,回应三,Could we keep the same time and move it to Wednesday? That would still be Tuesday evening for you.,能保持同一时间，改到周三吗？换算到你那里还是周二晚上。,列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。,"Y398,Y487"
-D03,休假前请同事代班,对方,What do you need me to cover while you're away?,你不在时要我代管哪些工作？,确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。,"Y429,Y037,Y236"
-D03,休假前请同事代班,回应一,Could you keep an eye on the shared inbox on Friday? I'll leave a handover note.,周五能帮忙看一下公共邮箱吗？我会留交接说明。,确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。,"Y429,Y037,Y236"
-D03,休假前请同事代班,回应二,Please handle urgent requests only. I'll take care of everything else when I'm back on Monday.,只需要处理紧急请求。其余的等我周一回来处理。,确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。,"Y429,Y037,Y236"
-D03,休假前请同事代班,回应三,Would you mind running Monday's check-in for me? I've shared the agenda with you.,周一的例会能请你替我主持吗？我已经把议程分享给你了。,确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。,"Y429,Y037,Y236"
+D02,跨时区改会,对方,Can we move our check-in? I have a conflict.,能把碰头会改个时间吗？我时间冲突了。,列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。,"Y398,Y487,Y122"
+D02,跨时区改会,回应一,Sure. Would Tuesday at 3 pm Singapore time work for you?,可以。新加坡时间周二下午三点方便吗？,列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。,"Y398,Y487,Y122"
+D02,跨时区改会,回应二,I can do 3 or 5 pm Singapore time on Tuesday. I'll update the invite once you confirm.,新加坡时间周二下午三点或五点我都行。你确认后我来更新邀请。,列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。,"Y398,Y487,Y122"
+D02,跨时区改会,回应三,Could we keep the same time and move it to Wednesday? That would still be Tuesday evening for you.,能保持同一时间，改到周三吗？换算到你那里还是周二晚上。,列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。,"Y398,Y487,Y122"
+D03,休假前请同事代班,对方,What do you need me to cover while you're away?,你不在时要我代管哪些工作？,确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。,"Y429,Y037,Y236,Y226"
+D03,休假前请同事代班,回应一,Could you keep an eye on the shared inbox on Friday? I'll leave a handover note.,周五能帮忙看一下公共邮箱吗？我会留交接说明。,确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。,"Y429,Y037,Y236,Y226"
+D03,休假前请同事代班,回应二,Please handle urgent requests only. I'll take care of everything else when I'm back on Monday.,只需要处理紧急请求。其余的等我周一回来处理。,确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。,"Y429,Y037,Y236,Y226"
+D03,休假前请同事代班,回应三,Would you mind running Monday's check-in for me? I've shared the agenda with you.,周一的例会能请你替我主持吗？我已经把议程分享给你了。,确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。,"Y429,Y037,Y236,Y226"
 D04,假期回来，快速补上进展,对方,Welcome back! Did you see the launch thread?,欢迎回来！你看过上线那串消息了吗？,catch up 在这里指补上错过的进展。先看记录，再问缺口，节省代班人重复讲述的时间。,"Y388,Y233"
 D04,假期回来，快速补上进展,回应一,I'm catching up now. Was there a decision while I was out?,我正在补看。我不在的时候定了什么事吗？,catch up 在这里指补上错过的进展。先看记录，再问缺口，节省代班人重复讲述的时间。,"Y388,Y233"
 D04,假期回来，快速补上进展,回应二,I've read the thread. Could we spend ten minutes on the two open questions?,消息我看过了。能花十分钟谈一下那两个待定问题吗？,catch up 在这里指补上错过的进展。先看记录，再问缺口，节省代班人重复讲述的时间。,"Y388,Y233"
@@ -247,6 +267,10 @@ D08,散会后再约短聊,对方,Can we touch base this afternoon?,今天下午�
 D08,散会后再约短聊,回应一,Sure. Is this about the launch date or the design review?,可以。要谈上线日期还是设计评审？,touch base 是短暂联系。circle back 强调回到之前的话题，和第一次约谈的含义不同。,"Y377,Y251"
 D08,散会后再约短聊,回应二,I have ten minutes at four. Send me the two options and we can pick one then.,我四点有十分钟。把两个方案发我，到时可以定一个。,touch base 是短暂联系。circle back 强调回到之前的话题，和第一次约谈的含义不同。,"Y377,Y251"
 D08,散会后再约短聊,回应三,I'm out this afternoon. Could we catch up tomorrow morning instead?,今天下午我不在。能改到明天早上聊吗？,touch base 是短暂联系。circle back 强调回到之前的话题，和第一次约谈的含义不同。,"Y377,Y251"
+D09,刚接手，介绍自己负责什么,对方,Who should we contact about the migration now that Alex has moved teams?,Alex 转组后，迁移的事我们该联系谁？,交接时说清从哪天开始、哪些问题找你、哪些仍要找原团队。对方最关心的是下一件事该发给谁。,"Y351,Y354"
+D09,刚接手，介绍自己负责什么,回应一,I'm taking over from Alex on Monday. Please send any open questions my way.,我周一接替 Alex。还有没解决的问题就发给我吧。,交接时说清从哪天开始、哪些问题找你、哪些仍要找原团队。对方最关心的是下一件事该发给谁。,"Y351,Y354"
+D09,刚接手，介绍自己负责什么,回应二,I'm your point of contact for scheduling. Sam still handles access requests.,排期可以找我，权限申请还是由 Sam 处理。,交接时说清从哪天开始、哪些问题找你、哪些仍要找原团队。对方最关心的是下一件事该发给谁。,"Y351,Y354"
+D09,刚接手，介绍自己负责什么,回应三,I'll be coordinating the migration. Could we set aside fifteen minutes to go over what's left?,接下来我负责协调迁移。能留十五分钟一起过一下剩下的事吗？,交接时说清从哪天开始、哪些问题找你、哪些仍要找原团队。对方最关心的是下一件事该发给谁。,"Y351,Y354"
 T01,站会说进展和阻塞,对方,What's blocking the signup work?,注册功能卡在哪儿了？,blocked 表示关键一步做不了。若还有能做的部分，补上当前并行推进的事项。,原创
 T01,站会说进展和阻塞,回应一,The form is ready. I'm waiting on the API response format before I wire it up.,表单做好了。我在等接口返回格式，拿到后再接上。,blocked 表示关键一步做不了。若还有能做的部分，补上当前并行推进的事项。,原创
 T01,站会说进展和阻塞,回应二,I need a sample response from the API team by noon to finish integration today.,要今天完成联调，我需要接口团队在中午前给一份示例响应。,blocked 表示关键一步做不了。若还有能做的部分，补上当前并行推进的事项。,原创

@@ -102,7 +102,7 @@
     "channel": "会议邀请",
     "key": "sit this one out",
     "tip": "第一句说明撞会，第二句适合可选会议。如果你是拍板的人，要另约时间或明确谁能代你决定。",
-    "refs": ["Y257", "Y509"],
+    "refs": ["Y257", "Y509", "Y427"],
     "focus": ["jumping on a call", "double-booked", "sit this one out", "can't make this call"],
     "prompt": ["We're jumping on a call in five. Can you join?", "我们五分钟后开个会。你能来吗？"],
     "examples": [
@@ -216,6 +216,22 @@
     ]
   },
   {
+    "id": "R13",
+    "title": "审批时间，我没法保证",
+    "aliases": "不能保证 过审 批下来 签字 不受控制 不敢承诺 approval 保证时间",
+    "channel": "即时消息",
+    "key": "can't guarantee",
+    "tip": "说出你能控制的动作。提交申请、催一次、告知进展都可以承诺，批准时间由审批人决定。",
+    "refs": ["Y305", "Y395"],
+    "focus": ["have approval by Friday", "can't guarantee", "up to the review team", "where things stand"],
+    "prompt": ["Can you guarantee we'll have approval by Friday?", "你能保证周五前批下来吗？"],
+    "examples": [
+      ["I can submit the request today, but I can't guarantee a decision by Friday.", "我今天可以提交申请，但没法保证周五前有结果。"],
+      ["That's up to the review team. I'll check with them this afternoon.", "这得由评审团队决定。我下午去问一下。"],
+      ["I'll let you know by noon tomorrow where things stand, even if we're still waiting.", "明天中午前我会告诉你进展，哪怕那时还在等。"]
+    ]
+  },
+  {
     "id": "B01",
     "title": "同事想快速通个电话",
     "aliases": "约电话 临时通话 不开会 拒绝开会 别人发来一句「方便聊两句吗」",
@@ -276,7 +292,7 @@
     "channel": "线上会议",
     "key": "share my screen",
     "tip": "问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。",
-    "refs": ["Y217", "Y404"],
+    "refs": ["Y217", "Y404", "Y062"],
     "focus": ["the latest figures", "share my screen", "sharing the wrong window", "Can everyone see"],
     "prompt": ["Can you show us the latest figures?", "能给我们看一下最新数字吗？"],
     "examples": [
@@ -292,7 +308,7 @@
     "channel": "主持会议",
     "key": "take this offline",
     "tip": "offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。",
-    "refs": ["Y060", "Y084"],
+    "refs": ["Y060", "Y084", "Y110", "Y204"],
     "focus": ["go through", "park that", "take this offline", "save the exceptions for"],
     "prompt": ["Should we go through every exception now?", "现在要把每个例外情况都过一遍吗？"],
     "examples": [
@@ -342,7 +358,7 @@
     "channel": "会议纪要",
     "key": "action items",
     "tip": "纪要用人名开头，后面接动词、时间和依赖。仍有争议的事项放在 Open questions 下。",
-    "refs": ["Y205", "Y271"],
+    "refs": ["Y205", "Y271", "Y045"],
     "focus": ["all set", "Before we wrap up", "once she signs off", "add a due date"],
     "prompt": ["Are we all set, then?", "那我们都定好了吗？"],
     "examples": [
@@ -466,7 +482,7 @@
     "channel": "演示汇报",
     "key": "train of thought",
     "tip": "熟悉的团队里可以直接承认忘词。正式演示时就停一下、看笔记，从最后一个确认过的点继续。",
-    "refs": ["Y157", "Y450"],
+    "refs": ["Y157", "Y450", "Y195"],
     "focus": ["You were saying", "lost my train of thought", "Let me check my notes", "go back one slide"],
     "prompt": ["You were saying something about the second option?", "你刚才是要讲第二个选项吗？"],
     "examples": [
@@ -493,6 +509,22 @@
       ["Lee designed the process. Lee, could you walk us through it?", "流程是 Lee 设计的。Lee，能带我们过一下吗？"],
       ["I don't have those details yet. I'll check with Lee and follow up after the meeting.", "我还不掌握这些细节。我会找 Lee 核实，会后回复。"],
       ["I can explain the first step. Sam, could you take it from there?", "第一步我可以讲。Sam，后面能请你接着讲吗？"]
+    ]
+  },
+  {
+    "id": "B17",
+    "title": "屏幕看得见，字看不清",
+    "aliases": "投屏 共享屏幕 字太小 放大 缩小 滚动 看不清代码 zoom scroll",
+    "channel": "线上会议",
+    "key": "zoom in",
+    "tip": "先确认共享正常，再指出希望对方调整的位置。zoom 改大小，scroll 换位置。",
+    "refs": ["Y352", "Y062"],
+    "focus": ["showing up", "zoom in a little", "scroll up to", "is cut off"],
+    "prompt": ["Is the error message showing up on your screen?", "你那边能看到报错信息吗？"],
+    "examples": [
+      ["I can see it. Could you zoom in a little so I can read the last line?", "看得到。能放大一点吗？我想看清最后一行。"],
+      ["Could you scroll up to the first error? It's just above the warning.", "能往上滚到第一条报错吗？就在那条警告上面。"],
+      ["The right side is cut off. Could you paste the full message in the chat?", "右边显示不全。能把完整报错贴到聊天框里吗？"]
     ]
   },
   {
@@ -538,11 +570,7 @@
     "channel": "邮件开头",
     "key": "thanks for waiting",
     "tip": "漏看是自己的疏忽就承认。如果已经在跟进，直接给当前状态。答应更新不代表四点前一定批完。",
-    "refs": [
-      "Y191",
-      "Y240",
-      "Y030"
-    ],
+    "refs": ["Y191", "Y240", "Y030", "Y329"],
     "focus": ["Any news on", "Sorry I missed your email", "Thanks for your patience", "should have followed up sooner"],
     "prompt": ["Any news on the access request I sent last week?", "我上周发的权限申请有消息吗？"],
     "examples": [
@@ -558,11 +586,7 @@
     "channel": "邮件更正",
     "key": "correction",
     "tip": "只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。",
-    "refs": [
-      "Y001",
-      "Y390",
-      "Y283"
-    ],
+    "refs": ["Y001", "Y390", "Y283", "Y440"],
     "focus": ["on Tuesday or Thursday", "got the day wrong", "Please disregard", "updated the calendar invite"],
     "prompt": ["Is the review on Tuesday or Thursday?", "评审是周二还是周四？"],
     "examples": [
@@ -680,17 +704,29 @@
     ]
   },
   {
+    "id": "E11",
+    "title": "文件太大，改发链接",
+    "aliases": "大附件 日志 文件超限 重发 下载链接 共享文件夹 链接权限",
+    "channel": "邮件",
+    "key": "too large to attach",
+    "tip": "告诉对方文件在哪、该打开哪一份。分享工作文件前，先核对收件人和访问权限。",
+    "refs": ["Y296", "Y218"],
+    "focus": ["yesterday's test run", "too large to attach", "sign in with your work account", "linked below"],
+    "prompt": ["Could you send me the logs from yesterday's test run?", "能把昨天那轮测试的日志发给我吗？"],
+    "examples": [
+      ["The file is too large to attach, so I've put it in our shared folder.", "文件太大，没法做附件。我放到咱们的共享文件夹里了。"],
+      ["Here's the download link. You'll need to sign in with your work account.", "这是下载链接。要用公司账号登录才能下载。"],
+      ["I've attached the error summary. The full logs are in the folder linked below.", "附件里是报错摘要，完整日志在下面链接指向的文件夹里。"]
+    ]
+  },
+  {
     "id": "C01",
     "title": "催了一次，对方还没回",
     "aliases": "催进度 催人 跟进 催邮件 已读不回 催回复 催反馈",
     "channel": "邮件",
     "key": "follow up",
     "tip": "第一封提醒给上下文，第二封说明依赖，把回复压缩到一个选项。别让对方重新翻整串邮件。",
-    "refs": [
-      "Y069",
-      "Y024",
-      "Y055"
-    ],
+    "refs": ["Y069", "Y024", "Y055", "Y025"],
     "focus": ["when I get a chance", "Have you had a chance to", "by then", "still the right person"],
     "prompt": ["I'll take a look when I get a chance.", "我有空看一下。"],
     "examples": [
@@ -830,6 +866,22 @@
     ]
   },
   {
+    "id": "C10",
+    "title": "两天是估算，哪天能定",
+    "aliases": "估时 排期 预估 仅供参考 时间承诺 粗估 几天 工期 estimate",
+    "channel": "进度会",
+    "key": "rough estimate",
+    "tip": "工时和交付日期是两个问题。说明估算包含什么，以及什么条件满足后才能给准确日期。",
+    "refs": ["Y313"],
+    "focus": ["put Wednesday on the schedule", "a rough estimate", "doesn't include", "leave it open"],
+    "prompt": ["You said two days. Can I put Wednesday on the schedule?", "你说要两天。那我能把交付日期排在周三吗？"],
+    "examples": [
+      ["Two days is a rough estimate. I still need to check how much data we have to move.", "两天是粗估。我还得确认要迁多少数据。"],
+      ["That's two days of development. It doesn't include testing or review.", "那是两天的开发时间，还没算测试和评审。"],
+      ["I can confirm the date after tomorrow's trial run. Can we leave it open until then?", "明天试跑后我能确认日期。之前能先不定吗？"]
+    ]
+  },
+  {
     "id": "A01",
     "title": "没谈过，却被写成已同意",
     "aliases": "澄清 误会 没讨论过 甩锅 对齐 反驳 书面记录 没谈过，却被写成已经同意",
@@ -854,9 +906,7 @@
     "channel": "邮件",
     "key": "specific feedback",
     "tip": "先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。",
-    "refs": [
-      "Y011"
-    ],
+    "refs": ["Y011", "Y215"],
     "focus": ["more strategic", "Which part would you like us to rethink", "suggest a change", "give me one example"],
     "prompt": ["I think the plan needs to be more strategic.", "我觉得这份方案还得更有战略性。"],
     "examples": [
@@ -954,6 +1004,22 @@
     ]
   },
   {
+    "id": "A08",
+    "title": "同事替我答应了任务",
+    "aliases": "替我答应 擅自派活 分派 甩锅 平级同事 代替我 接活",
+    "channel": "群聊",
+    "key": "check with me first",
+    "tip": "公开回复先让大家知道谁在做什么。想提醒同事下次先问你，可以单独说，避免在群里争论谁有权派活。",
+    "refs": ["Y004"],
+    "focus": ["take care of", "handle the rest", "I haven't agreed to that", "check with me first"],
+    "prompt": ["I told Pat you'd take care of the slides today. Is that okay?", "我跟 Pat 说你今天会负责那份幻灯片。可以吧？"],
+    "examples": [
+      ["I can update the numbers, but I'll need you to handle the rest.", "数字我可以更新，其余部分得请你来做。"],
+      ["I haven't agreed to that. Could you let Pat know I'm tied up with the release?", "这件事我还没答应。能跟 Pat 说一下我正忙着发版吗？"],
+      ["I can do it this time. Next time, please check with me first.", "这次我可以做。下次请先问我一下。"]
+    ]
+  },
+  {
     "id": "D01",
     "title": "茶水间碰上不熟的同事",
     "aliases": "尬聊 寒暄 午饭 午餐",
@@ -978,7 +1044,7 @@
     "channel": "日历邀请",
     "key": "reschedule",
     "tip": "列出两个可选时间就够了。旧邀请由组织者更新，跨区安排最好写全日期。",
-    "refs": ["Y398", "Y487"],
+    "refs": ["Y398", "Y487", "Y122"],
     "focus": ["I have a conflict", "work for you", "update the invite", "keep the same time"],
     "prompt": ["Can we move our check-in? I have a conflict.", "能把碰头会改个时间吗？我时间冲突了。"],
     "examples": [
@@ -994,11 +1060,7 @@
     "channel": "即时消息",
     "key": "cover for",
     "tip": "确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。",
-    "refs": [
-      "Y429",
-      "Y037",
-      "Y236"
-    ],
+    "refs": ["Y429", "Y037", "Y236", "Y226"],
     "focus": ["need me to cover", "keep an eye on", "handle urgent requests only", "Would you mind running"],
     "prompt": ["What do you need me to cover while you're away?", "你不在时要我代管哪些工作？"],
     "examples": [
@@ -1091,6 +1153,22 @@
       ["Sure. Is this about the launch date or the design review?", "可以。要谈上线日期还是设计评审？"],
       ["I have ten minutes at four. Send me the two options and we can pick one then.", "我四点有十分钟。把两个方案发我，到时可以定一个。"],
       ["I'm out this afternoon. Could we catch up tomorrow morning instead?", "今天下午我不在。能改到明天早上聊吗？"]
+    ]
+  },
+  {
+    "id": "D09",
+    "title": "刚接手，介绍自己负责什么",
+    "aliases": "自我介绍 新联系人 对接人 接班 交接 新项目 介绍自己 point of contact",
+    "channel": "项目群",
+    "key": "point of contact",
+    "tip": "交接时说清从哪天开始、哪些问题找你、哪些仍要找原团队。对方最关心的是下一件事该发给谁。",
+    "refs": ["Y351", "Y354"],
+    "focus": ["Who should we contact", "taking over from", "point of contact", "go over what's left"],
+    "prompt": ["Who should we contact about the migration now that Alex has moved teams?", "Alex 转组后，迁移的事我们该联系谁？"],
+    "examples": [
+      ["I'm taking over from Alex on Monday. Please send any open questions my way.", "我周一接替 Alex。还有没解决的问题就发给我吧。"],
+      ["I'm your point of contact for scheduling. Sam still handles access requests.", "排期可以找我，权限申请还是由 Sam 处理。"],
+      ["I'll be coordinating the migration. Could we set aside fifteen minutes to go over what's left?", "接下来我负责协调迁移。能留十五分钟一起过一下剩下的事吗？"]
     ]
   },
   {

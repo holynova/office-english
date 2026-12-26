@@ -2,7 +2,7 @@
 Y001,1.3万,5,出错、道歉与补救,配文与画面抽读,重生之我在工位大出糗,00:30,把漏附件、写错称呼、误发和漏写内容放在一起。更正时先写出差错，再说以哪一封为准。,incorrectly / disregard,https://www.xiaohongshu.com/explore/666e896e000000001c022776
 Y002,366,156,生活、校园与职场短剧,仅题名,Round Happy一直爱喝点儿,,,,https://www.xiaohongshu.com/explore/633c30ba000000001d0188b9
 Y003,102,495,寒暄、感谢与关系,仅题名,圣诞快乐,,,,https://www.xiaohongshu.com/explore/6b2c8ee6000000001203c0b1
-Y004,266,225,分歧、边界与归责,仅题名,平级同事在VP面前表现得像我老板,,,,https://www.xiaohongshu.com/explore/6b27e884000000001203d6c1
+Y004,266,225,分歧、边界与归责,配文与画面抽读,平级同事在VP面前表现得像我老板,01:23,领导把一项小改动交给两个人，同级同事替别人接下，还要审核。最后直接向原请求人确认完成，避开多余的审批。,review / reply all,https://www.xiaohongshu.com/explore/6b27e884000000001203d6c1
 Y005,222,264,分歧、边界与归责,配文与画面抽读,VP夸我，同事跳出来认领了功劳,01:09,听到团队领功后，角色把分析工作与某一页的排版帮助分开。实际发信可说清贡献，避免讽刺。,team effort / formatting,https://www.xiaohongshu.com/explore/6b278d44000000001203ceed
 Y006,854,65,分歧、边界与归责,配文与画面抽读,同事说as discussed但根本没讨论过,00:55,先试写成自己不记得，随后把重点改为首次讨论，最后给出自己看到的事实。对照 00:29 和 01:22。,as discussed / from what I can see,https://www.xiaohongshu.com/explore/6b1df6d7000000001203f993
 Y007,312,187,邮件与即时消息,配文与画面抽读,我同事瞎了,00:09,标题和正文都给了截止时间仍被追问。答复时直接重复日期、时刻和文件位置，把讽刺留在草稿里。,deadline / submission,https://www.xiaohongshu.com/explore/6b1903da000000000e002876
@@ -23,8 +23,8 @@ Y021,276,215,请假、下班与交接,仅题名,不会只有我一个人请假�
 Y022,386,144,生活、校园与职场短剧,仅题名,被分手,,,,https://www.xiaohongshu.com/explore/6aec5a0f000000000e00fda9
 Y023,189,317,缩写与职场口语,配文与画面抽读,外企开会听不懂黑话,00:25,用字面误会解释目标勉强、待拆的问题和需要敲定的细节。听不懂时可追问具体卡点。,a stretch / unpack / iron out,https://www.xiaohongshu.com/explore/6ae9a73c0000000003001cb8
 Y024,9724,7,邮件与即时消息,配文与画面抽读,给讨厌的同事发邮件我就这样,00:22,同一封跟进邮件不断删改。删掉过量客套后，还得留下待办项、想要的进展和回复时点。,outstanding items / by EOD,https://www.xiaohongshu.com/explore/6ae6e77c000000001200902c
-Y025,471,115,进度、催办与延期,仅题名,每次盯进度压力都好大,,,,https://www.xiaohongshu.com/explore/6ae1c31700000000220386c0
-Y026,321,184,邮件与即时消息,仅题名,如果outlook是个人,,,,https://www.xiaohongshu.com/explore/6ae064dd0000000003020373
+Y025,471,115,进度、催办与延期,配文与画面抽读,每次盯进度压力都好大,00:43,催交之前反复改写开头，最后直接问进度。临近截止时，还可以明确问何时能交或是否需要帮忙。,any updates / due today,https://www.xiaohongshu.com/explore/6ae1c31700000000220386c0
+Y026,321,184,邮件与即时消息,配文与画面抽读,如果outlook是个人,00:07,把邮箱拟人化，调侃接受、拒绝、暂定和未回复几种邀请状态，以及回复后找不到原邀请的困惑。,meeting invite / tentative,https://www.xiaohongshu.com/explore/6ae064dd0000000003020373
 Y027,478,113,邮件与即时消息,配文与画面抽读,外企内耗人发“ok”,00:43,给简短确认消息反复改表情的短剧。比起纠结一个 OK 的口气，说清下次更新时间更省心。,noted / update,https://www.xiaohongshu.com/explore/6adca74d00000000240348e7
 Y028,188,320,出错、道歉与补救,仅题名,今天搞砸了三个项目,,,,https://www.xiaohongshu.com/explore/6ad9b48b0000000024039265
 Y029,95,506,确认需求与协作,仅题名,一找客户确认TA就消失,,,,https://www.xiaohongshu.com/explore/6ad73657000000002701cd0a
@@ -43,12 +43,12 @@ Y041,203,301,分歧、边界与归责,仅题名,有时候真挺想骂人的,,,,h
 Y042,146,399,面试、入职与离职,仅题名,通用公式解决大部分tricky面试问题！,,,,https://www.xiaohongshu.com/explore/6a9d3ae1000000001103444e
 Y043,124,446,分歧、边界与归责,配文与画面抽读,看到这句话我就坐不住了｜外企全英,00:22,收到引用上封邮件的质疑，回查原记录，把自己理解的旧安排和新日期放在一起请对方确认。,last email / understanding,https://www.xiaohongshu.com/explore/6a993c320000000011035353
 Y044,204,297,分歧、边界与归责,仅题名,外企真实故事｜同事悄悄把他的责任给我,,,,https://www.xiaohongshu.com/explore/6a969cd20000000026017b67
-Y045,127,444,开会与发言,仅题名,你是哪种外企开会人｜外企全英,,,,https://www.xiaohongshu.com/explore/6a93ef820000000021030396
+Y045,127,444,开会与发言,配文与画面抽读,你是哪种外企开会人｜外企全英,00:53,铺垫和寒暄过长时，主持人可以把话题带回议程。快到散会时间时，逐项问负责人和下一步行动。,stick to the agenda / action item,https://www.xiaohongshu.com/explore/6a93ef820000000021030396
 Y046,137,417,邮件与即时消息,配文与画面抽读,明明有群，为什么还要一直私聊我😂,00:05,私聊里出现影响全组的变更，移到群里说清上下文，再用一句话留下最终选择。,in the group / same context,https://www.xiaohongshu.com/explore/6a9000d5000000001803d24c
 Y047,60,533,老板沟通与绩效,仅题名,呵呵，老板告诉我area to improve on了,,,,https://www.xiaohongshu.com/explore/6a8d5ea9000000002802d760
 Y048,53,535,老板沟通与绩效,配文与画面抽读,别和老板说i dont know,00:11,不知道准确数字时说明自己会查哪一项，什么时候回。对未经证实的个人信息不要猜。,look into / get back to,https://www.xiaohongshu.com/explore/6a8ac67500000000160084f6
 Y049,102,495,生活、校园与职场短剧,仅题名,外企职场奥德赛,,,,https://www.xiaohongshu.com/explore/6a85886c00000000080105c2
-Y050,142,409,开会与发言,仅题名,外企开会常见人设,,,,https://www.xiaohongshu.com/explore/6a81a070000000002403c888
+Y050,142,409,开会与发言,配文与画面抽读,外企开会常见人设,00:35,用夸张角色展示赶场、反复确认和提出假设。需要决策时，问清截止日比笼统表态同意更有用。,aligned / what if,https://www.xiaohongshu.com/explore/6a81a070000000002403c888
 Y051,148,396,寒暄、感谢与关系,仅题名,臣谢主隆恩｜外企全英,,,,https://www.xiaohongshu.com/explore/6a8176840000000008011a2b
 Y052,120,457,生活、校园与职场短剧,仅题名,外企抓小三,,,,https://www.xiaohongshu.com/explore/6a7be473000000000503223c
 Y053,130,437,老板沟通与绩效,仅题名,没有老板喜欢惊喜,,,,https://www.xiaohongshu.com/explore/6a798fcb00000000080101ba
@@ -60,7 +60,7 @@ Y058,124,446,分歧、边界与归责,仅题名,“翻脸”是一种策略 ｜ 
 Y059,123,449,进度、催办与延期,配文与画面抽读,老板问进度但我还没做,00:05,还没开工时不要以模糊措辞暗示已经在做。承认当前状态，再给一份能兑现的首稿计划。,draft / aiming for,https://www.xiaohongshu.com/explore/6a53899a000000001700b278
 Y060,175,339,缩写与职场口语,配文与画面抽读,我司最近流行apples to apples,00:13,不同预算下的活动不能直接比总数。后面还通过关电脑的误会，解释转到会外谈。,apples to apples / take this offline,https://www.xiaohongshu.com/explore/6a4a49900000000017009514
 Y061,239,245,寒暄、感谢与关系,仅题名,这些英语名字好难念,,,,https://www.xiaohongshu.com/explore/6a410d76000000001c027a3c
-Y062,232,251,线上会议与听不清,仅题名,外企开会事故,,,,https://www.xiaohongshu.com/explore/6a37d75d00000000170298b6
+Y062,232,251,线上会议与听不清,配文与画面抽读,外企开会事故,00:43,投屏失败可以发链接或请同事代放。音频中断时先打字说明准备重进会议，网络持续不稳再改电话拨入。,rejoin / dial in,https://www.xiaohongshu.com/explore/6a37d75d00000000170298b6
 Y063,125,445,老板沟通与绩效,仅题名,被老板否了,,,,https://www.xiaohongshu.com/explore/6a2e9bd6000000001603c4c6
 Y064,320,185,分歧、边界与归责,仅题名,来甩锅（陈述事实）,,,,https://www.xiaohongshu.com/explore/6a256229000000001503ffb2
 Y065,115,469,分歧、边界与归责,仅题名,甩锅者 踢皮球者 抢功者,,,,https://www.xiaohongshu.com/explore/6a1c23c3000000003601fe26
@@ -75,7 +75,7 @@ Y073,223,262,进度、催办与延期,配文与画面抽读,当delay发生时...
 Y074,136,420,确认需求与协作,仅题名,ok 这事儿搞定了,,,,https://www.xiaohongshu.com/explore/69d2555a000000002103b7c8
 Y075,167,358,忙碌、拒绝与求助,配文与画面抽读,你那个一直很‘忙’的同事,00:54,反复约不到空闲的配合者时，确认最早能看到结果的时间，也可先请对方自己试一版。,earliest / take a stab,https://www.xiaohongshu.com/explore/69c920dd000000001a024650
 Y076,1033,52,线上会议与听不清,配文与画面抽读,开会听不懂最烦,00:21,分清没听到、没听懂逻辑和没听懂自己要做什么。复述一遍理解，比让对方重讲整段更有效。,go over / from my side,https://www.xiaohongshu.com/explore/69bfe2e4000000001a02a344
-Y077,135,421,进度、催办与延期,仅题名,乙方催甲方或者被催都是噩梦来的,,,,https://www.xiaohongshu.com/explore/69b6a5d3000000002103b0e6
+Y077,135,421,进度、催办与延期,配文与画面抽读,乙方催甲方或者被催都是噩梦来的,00:05,催定稿时说明为什么今天需要它、后续哪一步依赖它，再问有没有能帮忙的地方。与只问进度形成对照。,stay on track / speed things up,https://www.xiaohongshu.com/explore/69b6a5d3000000002103b0e6
 Y078,1215,45,寒暄、感谢与关系,配文与画面抽读,为什么这些名字长得和念的不一样,00:08,遇到拼写和发音对不上的同事名，简短纠正或接受纠正，念一遍确认后继续工作。,pronounced / my bad,https://www.xiaohongshu.com/explore/69ad6b6b0000000015031f5b
 Y079,283,209,忙碌、拒绝与求助,配文与画面抽读,-有空吗？ -没,00:48,先问要谈什么。若只是暂时忙，另约时间。如果已经满负荷，明确无法接新任务，并讨论现有工作的取舍。,capacity / on my plate,https://www.xiaohongshu.com/explore/69a43407000000001b01e72e
 Y080,443,124,生活、校园与职场短剧,仅题名,你不是一个人在焦虑，我陪你！,,,,https://www.xiaohongshu.com/explore/699c5075000000001b01c4f7
@@ -100,27 +100,27 @@ Y098,110,479,分歧、边界与归责,仅题名,很讨厌被重复，我刚刚�
 Y099,467,117,忙碌、拒绝与求助,配文与画面抽读,外企全英｜老板问“忙吗“,00:21,领导先问忙不忙，简述手里项目与当前状态，留出了解新需求和调整先后的空间。,busy / on track,https://www.xiaohongshu.com/explore/68f4e1d6000000000300c417
 Y100,324,180,进度、催办与延期,配文与画面抽读,甲方说出这句话能吓死乙方 - 外企全英,00:21,催问今天能不能交时，可以解释自己在安排下一步，问对方已完成还是需要再等。,update / next steps,https://www.xiaohongshu.com/explore/68eba6a20000000003038aea
 Y101,264,227,生活、校园与职场短剧,仅题名,别担心，你不是唯一一个痛苦的,,,,https://www.xiaohongshu.com/explore/68e660ff000000000301aefb
-Y102,222,264,邮件与即时消息,仅题名,明天去设国庆邮箱自动回复,,,,https://www.xiaohongshu.com/explore/68d92a2b000000001300d565
-Y103,116,467,确认需求与协作,仅题名,全英糊弄学｜别把话说死！,,,,https://www.xiaohongshu.com/explore/68cfee260000000013036abd
+Y102,222,264,请假、下班与交接,配文与画面抽读,明天去设国庆邮箱自动回复,00:15,自动回复按读信频率、返回日期和急事联系人组织。能否偶尔读信和会不会立即答复要区分开。,limited access / urgent,https://www.xiaohongshu.com/explore/68d92a2b000000001300d565
+Y103,116,467,确认需求与协作,配文与画面抽读,全英糊弄学｜别把话说死！,00:05,计划暂定、预计完成和仍待批准表达不同程度的确定性。给时间时说明还在等什么，更不容易被当成承诺。,tentatively / pending approval,https://www.xiaohongshu.com/explore/68cfee260000000013036abd
 Y104,370,153,邮件与即时消息,配文与画面抽读,外企英语表达｜请知悉...,00:11,活动简报更新后指出改动位置，并说明收件人是否需要采取行动。,FYI / no action required,https://www.xiaohongshu.com/explore/68c6b9e6000000001d029ebf
-Y105,78,524,进度、催办与延期,仅题名,全英演绎 ｜对付你那个永远拖延的同事,,,,https://www.xiaohongshu.com/explore/68bd8133000000001d02f717
+Y105,78,524,进度、催办与延期,配文与画面抽读,全英演绎 ｜对付你那个永远拖延的同事,00:27,演示稿受阻，原因是还在等一组数字。把能提供数据的同事拉进同一封邮件，重申截止点并请他确认缺口。,loop in / finalize,https://www.xiaohongshu.com/explore/68bd8133000000001d02f717
 Y106,105,488,确认需求与协作,仅题名,伪人沟通：“yes or no” - “or”,,,,https://www.xiaohongshu.com/explore/68b4444c000000001d02c0cb
 Y107,130,437,缩写与职场口语,仅题名,一句职场废话文学😌,,,,https://www.xiaohongshu.com/explore/68ab0b2b000000001d0362a5
 Y108,122,452,出错、道歉与补救,仅题名,啊？？？我不知道这事儿,,,,https://www.xiaohongshu.com/explore/68a1cece000000001d0240eb
 Y109,163,365,开会与发言,配文与画面抽读,能不能先让我说完啊！😡,00:09,先讲完当前一页，再转给提问人。具体的返回节点比含糊说稍后聊更有用。,wrap up / dive into,https://www.xiaohongshu.com/explore/68984280000000000400227c
-Y110,346,165,忙碌、拒绝与求助,仅题名,乙方不敢说“等下再说”,,,,https://www.xiaohongshu.com/explore/688f59f900000000050042ef
+Y110,346,165,开会与发言,配文与画面抽读,乙方不敢说“等下再说”,00:11,暂缓一个议题有几种力度。主持人可以直接先搁置，参与者也可以提议先处理能推进的部分，再约定回到原问题的时间。,park this / circle back,https://www.xiaohongshu.com/explore/688f59f900000000050042ef
 Y111,233,250,分歧、边界与归责,仅题名,外企全英｜年轻和老牛马指出同事的错误,,,,https://www.xiaohongshu.com/explore/68862493000000001703137e
 Y112,462,119,开会与发言,配文与画面抽读,外企会议糊弄学,00:15,现场答不上来时，区分会后补摘要、回去核实数字和需要再解释推理过程，给明确的回应时点。,takeaway / double-check,https://www.xiaohongshu.com/explore/687ce5150000000017031939
-Y113,422,130,进度、催办与延期,仅题名,乙方的“立刻处理”就是服务意识强哈,,,,https://www.xiaohongshu.com/explore/6873aed1000000001203026e
+Y113,422,130,进度、催办与延期,配文与画面抽读,乙方的“立刻处理”就是服务意识强哈,00:19,被提醒后可以先致谢，再区分马上去查、调整优先级和查清后同步。说会跟进不代表已经解决。,follow up / prioritize,https://www.xiaohongshu.com/explore/6873aed1000000001203026e
 Y114,142,409,缩写与职场口语,仅题名,用外企英语表达互联网黑话,,,,https://www.xiaohongshu.com/explore/686a7069000000001203f878
 Y115,258,231,进度、催办与延期,配文与画面抽读,我只想问一下做好了吗🥲,00:17,催人之前附上前次发的文件和日期。几次提醒仍没回应，再考虑是否需要请更多人协助。,reminder / loop in,https://www.xiaohongshu.com/explore/686136ee00000000120203d7
 Y116,468,116,分歧、边界与归责,仅题名,外企职场表达：Told you🙄,,,,https://www.xiaohongshu.com/explore/6857fc43000000001202224a
 Y117,106,485,线上会议与听不清,配文与画面抽读,我吃够不懂装懂的苦了！,00:18,听到模糊说法就当场要背景、请对方举例或复述自己的理解让对方纠正。,context / elaborate,https://www.xiaohongshu.com/explore/684ec0ff000000000f032bb5
 Y118,68,529,生活、校园与职场短剧,仅题名,状态差到像Excel卡住还不存档,,,,https://www.xiaohongshu.com/explore/68414bb7000000000303eaab
-Y119,90,515,开会与发言,仅题名,老员工会议迟到：如何呢 又能怎,,,,https://www.xiaohongshu.com/explore/68458611000000001101e6ac
+Y119,90,515,开会与发言,配文与画面抽读,老员工会议迟到：如何呢 又能怎,00:03,前一场超时、临时来电和电脑故障都可能耽误下一场。简单说明原因，感谢等候，随后进入议题。,ran over / holding things up,https://www.xiaohongshu.com/explore/68458611000000001101e6ac
 Y120,368,154,确认需求与协作,配文与画面抽读,ok，明白了 ｜超全外企场面话,00:08,听懂反馈后，区分单纯确认、准备调整和承诺发新版。说出下一步更容易避免误会。,got it / adjustments,https://www.xiaohongshu.com/explore/683c4944000000001101fd50
 Y121,390,141,忙碌、拒绝与求助,配文与画面抽读,外企新人vs老油条表达：俺没空,00:23,有人临时打断时，可以约半小时后回复，也可以请对方先发详情。两种答复给出的承诺不同。,in the middle of / details,https://www.xiaohongshu.com/explore/683314270000000012002b7f
-Y122,165,361,开会与发言,仅题名,会议改期吧，谢谢,,,,https://www.xiaohongshu.com/explore/6829d35d000000000c0387ea
+Y122,165,361,开会与发言,配文与画面抽读,会议改期吧，谢谢,00:17,有日程冲突时，区分宣布新时间和征求意见。临时改会要给具体时刻，并确认对方是否方便。,reschedule / push back,https://www.xiaohongshu.com/explore/6829d35d000000000c0387ea
 Y123,190,316,老板沟通与绩效,仅题名,你不是唯一一个讨厌接老板电话的,,,,https://www.xiaohongshu.com/explore/68209ddb000000001101ed8b
 Y124,2341,22,确认需求与协作,配文与画面抽读,外企全英表达：我这边没问题,00:01,表达自己这边认可，和代表整个团队批准是两种权限。写清自己检查过的部分。,looks good to me / on my end,https://www.xiaohongshu.com/explore/68175f120000000003039e60
 Y125,154,387,寒暄、感谢与关系,仅题名,在外企对下属/同级表示感谢,,,,https://www.xiaohongshu.com/explore/680e26ec0000000007037f1d
@@ -131,12 +131,12 @@ Y129,607,89,确认需求与协作,配文与画面抽读,外企工作1年 vs.10�
 Y130,215,273,进度、催办与延期,配文与画面抽读,请优先处理这部分😠,00:17,催某一部分优先处理时给出其他团队正在等待的原因。同步询问会挤掉什么工作。,prioritize / on track,https://www.xiaohongshu.com/explore/67e000fe000000000e004d59
 Y131,212,278,面试、入职与离职,仅题名,不常见，但真可能会问的外企面试问题,,,,https://www.xiaohongshu.com/explore/67d69c2c000000000d016f46
 Y132,269,219,忙碌、拒绝与求助,配文与画面抽读,请求同事帮助？拒绝午餐邀请？,00:29,把求助、婉拒邀请、认错和重新排序放在同事互动里，练习如何适度表达歉意和感谢。,help / reprioritize,https://www.xiaohongshu.com/explore/67c83f5200000000090173c8
-Y133,159,378,进度、催办与延期,仅题名,那个总是要拖进度的同事遭殃了,,,,https://www.xiaohongshu.com/explore/67c0609400000000090380ba
+Y133,159,378,进度、催办与延期,配文与画面抽读,那个总是要拖进度的同事遭殃了,00:05,从提醒截止时间到确认能否按期做完，中间可以主动问还需要什么支持。不要把升级给上级当作第一句话。,wrap this up / support,https://www.xiaohongshu.com/explore/67c0609400000000090380ba
 Y134,230,252,邮件与即时消息,配文与画面抽读,已修改～请查看🙏,00:15,发修订版时点明已按哪些反馈改过，附上新文件，并说清是否还要再审。,updated / attached,https://www.xiaohongshu.com/explore/67b1dc21000000001801936d
 Y135,665,79,忙碌、拒绝与求助,配文与画面抽读,资格越老话越少,00:30,用不同资历的口吻演示怎样接反馈或婉拒要求。实用部分是用排期和人手解释限制。,I'm afraid not / timeline,https://www.xiaohongshu.com/explore/67a8a520000000001701c6c4
 Y136,1635,29,请假、下班与交接,配文与画面抽读,别担心，你不是唯一一个,00:33,节后记不起上次会的决定时，先复述自己能确认的部分，其余承诺核对后更新。,last action / verify / double-check,https://www.xiaohongshu.com/explore/67a0b450000000001800811d
-Y137,99,499,邮件与即时消息,仅题名,已读乱回,,,,https://www.xiaohongshu.com/explore/679b74fb000000001800e9a1
-Y138,135,421,邮件与即时消息,仅题名,假期给我发邮件的请加这句话！,,,,https://www.xiaohongshu.com/explore/67962b770000000018006eca
+Y137,99,499,生活、校园与职场短剧,配文与画面抽读,已读乱回,00:05,把工作语气带到亲戚追问薪水、买房和婚期的饭桌上。适合辨认转移话题的方式，不作为邮件模板。,company policy / exploring options,https://www.xiaohongshu.com/explore/679b74fb000000001800e9a1
+Y138,135,421,邮件与即时消息,配文与画面抽读,假期给我发邮件的请加这句话！,00:01,在假期发信时把不需要立刻回复写明白。可以说明何时方便再看，减少对方猜测紧急程度的负担。,no immediate action / no need to rush,https://www.xiaohongshu.com/explore/67962b770000000018006eca
 Y139,158,380,缩写与职场口语,仅题名,中文里的“一下” ee-syah 也太好用了,,,,https://www.xiaohongshu.com/explore/6791d3a1000000001800b72c
 Y140,156,385,请假、下班与交接,配文与画面抽读,希望这条视频被外国同事刷到,00:27,春节前后的日期差一个介词就能改变工作安排。最好把节前、节后具体写成日期。,before / after the holiday,https://www.xiaohongshu.com/explore/678cbdbc000000001d012eb8
 Y141,106,485,开会与发言,配文与画面抽读,外企提前离开会议指南,00:15,提前离席有两层信息，什么时候离开，以及会后怎样补齐。用客户会议说明时间冲突就够了。,step out / follow up,https://www.xiaohongshu.com/explore/6783a5570000000001009285
@@ -146,19 +146,19 @@ Y144,218,268,老板沟通与绩效,仅题名,外企牛马今年都干了啥,,,,h
 Y145,453,121,请假、下班与交接,仅题名,外企牛马年终to do：休假！,,,,https://www.xiaohongshu.com/explore/6767f11d000000000b0167b6
 Y146,208,287,忙碌、拒绝与求助,配文与画面抽读,稍等，我待会儿回复蛤,00:20,让对方等一下时，区分稍等片刻、要核对后回复和今天下班前更新。,confirm details / circle back,https://www.xiaohongshu.com/explore/675ea0fa0000000002024374
 Y147,118,462,生活、校园与职场短剧,仅题名,外企职场版自己吓自己,,,,https://www.xiaohongshu.com/explore/675591400000000002025933
-Y148,113,473,开会与发言,仅题名,我取消会议了，我装的,,,,https://www.xiaohongshu.com/explore/67504ea9000000000202e56c
+Y148,113,473,开会与发言,配文与画面抽读,我取消会议了，我装的,00:43,临时有事不能参会，取消本次邀请和另约时间是两个动作。给出替代日期并问对方是否方便。,reschedule / something urgent,https://www.xiaohongshu.com/explore/67504ea9000000000202e56c
 Y149,128,440,老板沟通与绩效,仅题名,祝大家工作都被夸,,,,https://www.xiaohongshu.com/explore/674c3f690000000002028495
 Y150,183,328,线上会议与听不清,配文与画面抽读,报一丝，我网络比较差,00:34,网不稳时提醒大家自己可能掉线，严重时明确需要片刻处理，让主持人决定是否先继续。,connection issues / on my end,https://www.xiaohongshu.com/explore/674323e0000000000203a808
 Y151,261,230,分歧、边界与归责,仅题名,外企防背锅指南,,,,https://www.xiaohongshu.com/explore/673c728400000000020282d3
 Y152,133,431,线上会议与听不清,配文与画面抽读,会上没听见 说错话 被challenge,00:13,说错可以当场重述，没听清可请对方重说，没听懂则要说明哪一步没跟上。三种情况不必混用一句道歉。,catch / rephrase / follow,https://www.xiaohongshu.com/explore/6735dfd4000000001d039a78
 Y153,162,370,确认需求与协作,仅题名,外企英语表达：这事儿已经搞定了,,,,https://www.xiaohongshu.com/explore/67308443000000001a037c7b
 Y154,234,248,确认需求与协作,配文与画面抽读,当项目负责人不是我，但被老板问进度...,00:17,被问到自己未负责的项目时，先说明参与程度，再介绍负责人或主动帮忙取回更新。,managing / latest update,https://www.xiaohongshu.com/explore/67275e26000000001a036f2d
-Y155,322,183,开会与发言,仅题名,当我在会上把所有人的名字念错了,,,,https://www.xiaohongshu.com/explore/671e21cf000000001b012b71
+Y155,322,183,开会与发言,配文与画面抽读,当我在会上把所有人的名字念错了,00:51,主持人把多位同事的名字念错，收到纠正后致谢。没把握时直接请本人示范读音，比猜测稳妥。,pronounce / correction,https://www.xiaohongshu.com/explore/671e21cf000000001b012b71
 Y156,135,421,忙碌、拒绝与求助,配文与画面抽读,mission impossible,00:32,遇到显然无法完成的时限，先直说以现有条件做不到，再拆开看能完成多少。,feasible / a stretch,https://www.xiaohongshu.com/explore/6714d6d6000000001b02d576
 Y157,289,204,开会与发言,配文与画面抽读,全英｜会上发言卡壳处理话术,00:24,发言突然忘词可以承认思路断了，稍停或先跳过这点，之后再回来补充。,train of thought / come back,https://www.xiaohongshu.com/explore/670fb901000000001b02d43a
 Y158,788,69,进度、催办与延期,配文与画面抽读,这个问题我在跟进中了,00:05,跟进问题时交代已联系的团队、预计下一步，以及何时会有新消息。注意跟进不代表已经解决。,address / keep informed,https://www.xiaohongshu.com/explore/670bcf9000000000160233d1
-Y159,114,472,进度、催办与延期,仅题名,项目进度忘了，怎么在会上糊弄？,,,,https://www.xiaohongshu.com/explore/6705282f000000002c0178bd
-Y160,74,527,开会与发言,仅题名,外企开会干货英语（甄嬛传版）,,,,https://www.xiaohongshu.com/explore/670284a6000000002c02c188
+Y159,114,472,进度、催办与延期,配文与画面抽读,项目进度忘了，怎么在会上糊弄？,00:45,会上被问进度却记不清时，交代要向谁核实和何时补充详情。最后的含糊回应是反例。,confirm / detailed update,https://www.xiaohongshu.com/explore/6705282f000000002c0178bd
+Y160,74,527,开会与发言,配文与画面抽读,外企开会干货英语（甄嬛传版）,00:25,把戏剧情境换成英文会议，依次欢迎参会者、开场、请人概述，再说明进度是否符合原计划。,kick things off / rundown / on track,https://www.xiaohongshu.com/explore/670284a6000000002c02c188
 Y161,124,446,请假、下班与交接,配文与画面抽读,全英｜外企请假干货,00:15,临时请假先说明当天不能工作，提前请假则给出日期和事先安排，方便接手的人准备。,take the day off / arrange,https://www.xiaohongshu.com/explore/66fcb8bf000000002c02ceab
 Y162,303,191,寒暄、感谢与关系,仅题名,职场干货｜“这都是我应该做的”,,,,https://www.xiaohongshu.com/explore/66f2b2b6000000002a031c08
 Y163,340,169,面试、入职与离职,仅题名,秋招有路子｜为什么选择我们公司,,,,https://www.xiaohongshu.com/explore/66efdf920000000026032012
@@ -171,14 +171,14 @@ Y169,106,485,忙碌、拒绝与求助,配文与画面抽读,超干货｜积极�
 Y170,214,274,进度、催办与延期,配文与画面抽读,外企礼貌催人的五种方法,00:09,从直接问何时做完到请对方给预计时间。催进度时先想清需要的是估计还是承诺。,projected timeline / completion date,https://www.xiaohongshu.com/explore/66cdbb3c000000001f019bc5
 Y171,120,457,进度、催办与延期,配文与画面抽读,嘴上：我会加快进度,00:34,被要求加速时，优先安排和真正提前完成是两个承诺。给出调整后的计划更清楚。,prioritize / fast-track,https://www.xiaohongshu.com/explore/66cb14b8000000001f0146f0
 Y172,191,313,进度、催办与延期,配文与画面抽读,但凡我有正当理由，我都不至于这么说,00:25,被问进度时，含糊地承诺很快回复不如明确当前阶段和下次更新时间。只有真正收尾时才说正在收尾。,finalizing / update,https://www.xiaohongshu.com/explore/66c720b2000000001f03eb1c
-Y173,129,439,缩写与职场口语,仅题名,外国同事常说的tackle it 什么意思,,,,https://www.xiaohongshu.com/explore/66c4786a000000001f0386a7
+Y173,129,439,缩写与职场口语,配文与画面抽读,外国同事常说的tackle it 什么意思,00:15,接下某个棘手问题、共同处理和各自分工，都可用 tackle。说清负责哪部分，避免别人以为你接下了整个项目。,tackle / follow-up actions,https://www.xiaohongshu.com/explore/66c4786a000000001f0386a7
 Y174,103,493,确认需求与协作,仅题名,甲乙双方各自内部讨论下吧,,,,https://www.xiaohongshu.com/explore/66c1d2210000000005039411
-Y175,175,339,邮件与即时消息,仅题名,我：不读不回,,,,https://www.xiaohongshu.com/explore/66bddc69000000000503824f
+Y175,175,339,邮件与即时消息,配文与画面抽读,我：不读不回,00:09,只收到一个转发文件，不确定接下来做什么。先问背景，再确认自己是否需要采取行动。,provide some context / action required,https://www.xiaohongshu.com/explore/66bddc69000000000503824f
 Y176,111,476,忙碌、拒绝与求助,配文与画面抽读,活儿是不可能多做一点的,00:19,别人问能否代办时，说明在手任务，再问谁能接或有没有不同做法。,take this on / on my plate,https://www.xiaohongshu.com/explore/66b9dd210000000005022ad7
 Y177,229,253,出错、道歉与补救,仅题名,我这个破脑袋,,,,https://www.xiaohongshu.com/explore/66b4998b0000000009016dd5
 Y178,226,259,分歧、边界与归责,仅题名,想甩锅给我？,,,,https://www.xiaohongshu.com/explore/66b1c06b000000000503394e
 Y179,634,86,邮件与即时消息,配文与画面抽读,外企工人去乙味指南,00:22,缩短过度客气的工作消息，留下已收到、会发什么和大致什么时候发三个信息。,update / shortly,https://www.xiaohongshu.com/explore/66af78530000000009015a46
-Y180,109,482,进度、催办与延期,仅题名,【紧急】‼️,,,,https://www.xiaohongshu.com/explore/66ab70b9000000000d0330fb
+Y180,109,482,进度、催办与延期,配文与画面抽读,【紧急】‼️,00:15,用几组语气不同的角色处理紧急问题。先把需要立即采取的动作说清，再安抚对方，避免只说别担心。,immediate action / right away,https://www.xiaohongshu.com/explore/66ab70b9000000000d0330fb
 Y181,117,465,缩写与职场口语,仅题名,so？then？what？,,,,https://www.xiaohongshu.com/explore/66a8c8af0000000009014df6
 Y182,122,452,生活、校园与职场短剧,仅题名,这公司没我得散,,,,https://www.xiaohongshu.com/explore/66a629ba0000000005023342
 Y183,99,499,请假、下班与交接,仅题名,上班迟到借口大全（上海外企版）,,,,https://www.xiaohongshu.com/explore/66a0bfcf0000000003026fc6
@@ -187,22 +187,22 @@ Y185,115,469,分歧、边界与归责,仅题名,对对对，您说得都对！,,
 Y186,252,233,开会与发言,配文与画面抽读,我的职场记录｜开会走神被cue,00:28,临时被点名时，如果确实没有补充，确认重点已覆盖即可。没听清时应另行追问。,anything to add / key points,https://www.xiaohongshu.com/explore/6698d2f9000000000d00e1ff
 Y187,128,440,确认需求与协作,仅题名,你就说怎么办吧,,,,https://www.xiaohongshu.com/explore/6694e875000000000a006ee5
 Y188,203,301,进度、催办与延期,配文与画面抽读,别催了，我不是在做了吗！？,00:13,快完成时区分已经发出、还在最后检查、预计一小时内能发，免得对方空等。,on its way / last review,https://www.xiaohongshu.com/explore/668d4a1c000000000a0253b1
-Y189,146,399,进度、催办与延期,仅题名,快点儿的吧你！,,,,https://www.xiaohongshu.com/explore/668b9931000000000a007869
+Y189,146,399,进度、催办与延期,配文与画面抽读,快点儿的吧你！,00:05,与其反复说快一点，可以直接要预计完成时间。对方已在做时也可以问还需要多久。,estimated completion time / how much longer,https://www.xiaohongshu.com/explore/668b9931000000000a007869
 Y190,310,188,寒暄、感谢与关系,仅题名,听我说谢谢你,,,,https://www.xiaohongshu.com/explore/66867bb30000000003025b73
 Y191,244,242,邮件与即时消息,配文与画面抽读,不好意思回晚了,00:10,漏看邮件后，能答就把所需信息放在回复里，不能答就说明何时回。,missed / overlooked,https://www.xiaohongshu.com/explore/66828d5f0000000005005da5
 Y192,269,219,老板沟通与绩效,仅题名,我这种天才有需要改进的地方？,,,,https://www.xiaohongshu.com/explore/667ba072000000001d01438c
-Y193,98,502,开会与发言,仅题名,开个会真刺激,,,,https://www.xiaohongshu.com/explore/6677d706000000001d01a5da
+Y193,98,502,开会与发言,配文与画面抽读,开个会真刺激,00:37,发言频繁被问题打断时，先承认问题值得讨论，再明确留到问答环节还是会后另聊。,discussion time / after the meeting,https://www.xiaohongshu.com/explore/6677d706000000001d01a5da
 Y194,227,256,行业案例与数据汇报,仅题名,重生之我总比甲方多说几个字,,,,https://www.xiaohongshu.com/explore/6670534e000000001c021b52
-Y195,151,392,开会与发言,仅题名,线下会议尴尬时刻...,,,,https://www.xiaohongshu.com/explore/6667c115000000001c02a0a7
+Y195,151,392,开会与发言,配文与画面抽读,线下会议尴尬时刻...,00:45,线下会议迟到、手机响或突然忘词时，简短说明后继续。听者给发言人一点时间，比替他说完更体贴。,lost my train of thought / take your time,https://www.xiaohongshu.com/explore/6667c115000000001c02a0a7
 Y196,152,391,开会与发言,配文与画面抽读,重生之我在外企会议当卷王,00:17,主持项目会议时从开场转到里程碑，再把具体任务分给相关人。后段是会议工具演示。,milestones / assign,https://www.xiaohongshu.com/explore/665ff8fd000000001303e601
-Y197,209,285,开会与发言,仅题名,臣有句话不知当讲不当讲,,,,https://www.xiaohongshu.com/explore/665c1c44000000000f00dc01
-Y198,287,206,缩写与职场口语,仅题名,外企常用黑话大赏,,,,https://www.xiaohongshu.com/explore/66582568000000001303dded
+Y197,209,285,开会与发言,配文与画面抽读,臣有句话不知当讲不当讲,00:11,会议尾声征求意见时，把顾虑落到交付物、时间、风险或人手上，再问一个具体问题。也可以说明何时重新讨论。,raise a concern / deliverables,https://www.xiaohongshu.com/explore/665c1c44000000000f00dc01
+Y198,287,206,缩写与职场口语,配文与画面抽读,外企常用黑话大赏,00:03,把工作口语里的球类比喻照字面理解来制造笑点。听到开个头、继续关注等表达时，先确定具体要启动或跟进的事。,get the ball rolling / keep your eye on the ball,https://www.xiaohongshu.com/explore/66582568000000001303dded
 Y199,178,334,分歧、边界与归责,配文与画面抽读,在外企如何应对同事的“变卦”,00:21,交付从下周变成明天。先复述手头的旧日期，确认变动后再重新排工作。,deadline / move up,https://www.xiaohongshu.com/explore/6656ffad000000001303d29a
 Y200,3854,11,线上会议与听不清,配文与画面抽读,外企线上会议尴尬时刻话术,00:04,没开麦先提醒，当事人开麦后重说。连接持续出问题时把材料发给大家，让会议继续。,muted / reconnect,https://www.xiaohongshu.com/explore/6653568500000000150107ee
 Y201,2839,17,进度、催办与延期,配文与画面抽读,DDL impossible,00:14,工作量和明天截止冲突。说明约束后提出可实现的日期，别把不现实的工期默默接下。,extend / achievable timeline,https://www.xiaohongshu.com/explore/664c9b1a000000000c019de8
 Y202,413,132,忙碌、拒绝与求助,配文与画面抽读,没空，很忙，晚点说。,00:19,对照直接拒绝和商量时间的口吻。想继续谈就给出下午或明天等可选时段。,discuss later / occupied,https://www.xiaohongshu.com/explore/6649d924000000001500b0cc
 Y203,195,308,开会与发言,配文与画面抽读,会上怎么challenge我都行,00:17,会上被质疑计算或方案，能核实的就答应核实，需要背景的就先补充背景。后半段为广告情节。,calculations / context,https://www.xiaohongshu.com/explore/664310c9000000001e024e74
-Y204,296,201,开会与发言,仅题名,会议脱身好物,,,,https://www.xiaohongshu.com/explore/66433080000000001e01a63b
+Y204,296,201,开会与发言,配文与画面抽读,会议脱身好物,00:11,问题不紧急、材料没齐和会议快结束，都可以先搁置。若仍需要决定，补上回到这个问题的条件或时间。,put a pin in this / postpone,https://www.xiaohongshu.com/explore/66433080000000001e01a63b
 Y205,353,159,开会与发言,配文与画面抽读,外企会议纪要模版,00:09,纪要把议题、结论、负责人和截止时间放在一起。把已定事项和待决问题另列，会更易追踪。,minutes / agenda / deadline,https://www.xiaohongshu.com/explore/663f2a79000000001e025465
 Y206,94,511,分歧、边界与归责,仅题名,终于轮到我来指出别人错误了,,,,https://www.xiaohongshu.com/explore/663c9567000000001e02e047
 Y207,123,449,进度、催办与延期,配文与画面抽读,不问DDL的牛马不是好牛马,00:15,交付物没有硬期限时先确认。紧急程度和确切截止时间分开问，外部邮件把 deadline 写全。,deadline / deliverable,https://www.xiaohongshu.com/explore/6639f213000000001e01c32c
@@ -213,22 +213,22 @@ Y211,269,219,寒暄、感谢与关系,仅题名,念错的人，会... 念错也�
 Y212,308,190,生活、校园与职场短剧,仅题名,打工人抽空看世界,,,,https://www.xiaohongshu.com/explore/6620c8ca000000001c00b4e7
 Y213,410,134,忙碌、拒绝与求助,配文与画面抽读,满负荷工作？紫吨吨教你,00:26,老板又加一个项目时，解释资源缺口和交付风险，请对方帮忙重新分配。中段为产品内容。,resources / redistribute,https://www.xiaohongshu.com/explore/661e6b97000000000d030a73
 Y214,303,191,确认需求与协作,仅题名,我们过下我交的这坨东西吧！,,,,https://www.xiaohongshu.com/explore/661b8ddf000000000401b602
-Y215,395,139,分歧、边界与归责,仅题名,在外企如何回应他人错误的指控,,,,https://www.xiaohongshu.com/explore/66164201000000001b00cf20
+Y215,395,139,分歧、边界与归责,配文与画面抽读,在外企如何回应他人错误的指控,00:19,对方认为数字不对。先复核，再请他指出具体差异，或主动带他走一遍计算过程，给双方留出核对空间。,double-check / walk through,https://www.xiaohongshu.com/explore/66164201000000001b00cf20
 Y216,176,338,出错、道歉与补救,配文与画面抽读,睡过头忘记参加会议了，事后怎么找补🥹,00:28,错过会议后先道歉，若大家已开完就索要决定和待办，确需双方讨论时再另约。,missed / reschedule,https://www.xiaohongshu.com/explore/66123c4a000000001b010482
 Y217,391,140,线上会议与听不清,配文与画面抽读,外企会议“投屏”怎么说,00:27,先用一串夸张比喻描述投屏，收尾回到直接说明共享屏幕，并确认对方能否看清。,share my screen,https://www.xiaohongshu.com/explore/660a62a6000000001b00be9b
-Y218,141,412,邮件与即时消息,仅题名,我要是能找到，也不会请你再发一遍了！,,,,https://www.xiaohongshu.com/explore/6603943f0000000012037198
+Y218,141,412,邮件与即时消息,配文与画面抽读,我要是能找到，也不会请你再发一遍了！,00:03,原文件找不到了，要请对方重发。可以直接说明缺哪份资料，不必为了显得正式而虚构索要文件的原因。,resend / documents,https://www.xiaohongshu.com/explore/6603943f0000000012037198
 Y219,162,370,面试、入职与离职,配文与画面抽读,好像什么都说了又好像什么都没说,00:03,面试问为什么选择公司，片中把泛泛夸奖和具体项目放在一起。准备时挑自己真正关心的项目。,attracted / growth,https://www.xiaohongshu.com/explore/66010fb90000000014004684
-Y220,211,281,开会与发言,仅题名,来，看我把空白PPT召唤出来！,,,,https://www.xiaohongshu.com/explore/65fd0a130000000012037296
+Y220,211,281,生活、校园与职场短剧,配文与画面抽读,来，看我把空白PPT召唤出来！,00:27,用电影式夸张表演串起超量演示稿、同事异议和上司追进度，最后画面还是空白。适合辨认催问，不适合照搬回答。,progress / still blank,https://www.xiaohongshu.com/explore/65fd0a130000000012037296
 Y221,177,336,确认需求与协作,仅题名,可怜的乙方/下属不能直接问怎么办,,,,https://www.xiaohongshu.com/explore/65fa4f210000000013027c6c
 Y222,347,164,面试、入职与离职,仅题名,金三银四专属｜本期又名外企面试高频词,,,,https://www.xiaohongshu.com/explore/65f7d69d0000000012035782
 Y223,1268,42,进度、催办与延期,配文与画面抽读,一天天的，好多需要立刻处理的急事！,00:32,承诺立刻处理和告知已经在做表达不同状态。先确认能不能把其他工作放下，再表态。,immediately / working on it,https://www.xiaohongshu.com/explore/65f291b70000000013025974
 Y224,561,96,面试、入职与离职,配文与画面抽读,金三银四专属第一集｜沟通面试时间,00:17,收到约面邀请，先给一组可用日期和时间段。若安排冲突，再确认下一轮选择。,schedule / availability,https://www.xiaohongshu.com/explore/65efec2d0000000014007303
 Y225,249,236,邮件与即时消息,配文与画面抽读,很喜欢转发，很方便很轻松,00:17,转发长邮件时指出下方邮件链，注明只是提供详情还是希望收件人决定下一步。,email thread / next steps,https://www.xiaohongshu.com/explore/65ed618f0000000014004641
-Y226,128,440,请假、下班与交接,仅题名,假期批了，交接交了，自动回复设了,,,,https://www.xiaohongshu.com/explore/65e6dd30000000000b00f1be
+Y226,128,440,请假、下班与交接,配文与画面抽读,假期批了，交接交了，自动回复设了,00:33,休假期间被临时找来改文件，说明返岗日与代班人。区分由同事先处理的急事和自己回来再做的事。,cover / in my absence,https://www.xiaohongshu.com/explore/65e6dd30000000000b00f1be
 Y227,3710,12,邮件与即时消息,配文与画面抽读,请查收一份请查收攻略！,00:18,同是发资料，供参考、等反馈、请核对要求的动作不同。把真正想让对方做的事写出来。,for your reference / feedback,https://www.xiaohongshu.com/explore/65e072ba000000000b019a3f
 Y228,1618,30,面试、入职与离职,配文与画面抽读,外企面试葵花宝典,00:33,解释短期任职或职业空档时承认经历，补充这期间做了什么以及现在为什么想来。,career break / opportunity,https://www.xiaohongshu.com/explore/65dc46c7000000000b00cfc8
 Y229,1273,41,邮件与即时消息,配文与画面抽读,别私聊我sing吗！,00:22,把私聊转到项目频道，解释是为了让其他参与者同步上下文。先排除不宜公开的信息。,group chat / channel,https://www.xiaohongshu.com/explore/65db0d98000000000b00d42b
-Y230,161,374,确认需求与协作,仅题名,年后有好多不确定和不知道的事情,,,,https://www.xiaohongshu.com/explore/65d58284000000000b016227
+Y230,161,374,确认需求与协作,配文与画面抽读,年后有好多不确定和不知道的事情,00:23,面对不确定的问题，可以先说明目前缺少信息，接着承诺去核实并给出回信时间。没有把握时避免给假答案。,find out / get back to you,https://www.xiaohongshu.com/explore/65d58284000000000b016227
 Y231,594,90,寒暄、感谢与关系,配文与画面抽读,开工大吉！,00:30,节后碰到合作人祝福，简短接受并回祝，再自然转回工作话题。,best wishes / thank you,https://www.xiaohongshu.com/explore/65d32eae000000000b020672
 Y232,1018,53,请假、下班与交接,配文与画面抽读,好恐怖！明天要上班了！,00:17,假期回来积压了大量邮件，先感谢等待，再给出最迟更新进度的时间。,holiday period / progress,https://www.xiaohongshu.com/explore/65d05e01000000000b00ce57
 Y233,638,85,请假、下班与交接,配文与画面抽读,好恐怖 假期余额不足,00:58,假期回来重新接上进度，先同步各自变化，再确认目标，接着上次停下的地方做。,sync up / pick up,https://www.xiaohongshu.com/explore/65cf3030000000000b023c17
@@ -242,8 +242,8 @@ Y240,1159,48,邮件与即时消息,配文与画面抽读,有时候不回不回�
 Y241,449,122,进度、催办与延期,配文与画面抽读,外企场面话之询问对方进度,00:23,从笼统问进度到问时间表和里程碑，按需要的决策选择问题粒度。,status / milestones,https://www.xiaohongshu.com/explore/65a3ad390000000010013e10
 Y242,111,476,请假、下班与交接,仅题名,想从现在PTO到春节,,,,https://www.xiaohongshu.com/explore/659e2e6d00000000120089bd
 Y243,246,240,生活、校园与职场短剧,仅题名,明天又是周一了,,,,https://www.xiaohongshu.com/explore/659a6f5c000000000f01c795
-Y244,327,178,邮件与即时消息,仅题名,2024第一封给客户的邮件记得加上,,,,https://www.xiaohongshu.com/explore/65954d550000000011019811
-Y245,159,378,开会与发言,仅题名,是谁今年第一次开会就迟到？,,,,https://www.xiaohongshu.com/explore/659409ba00000000120047ad
+Y244,327,178,邮件与即时消息,配文与画面抽读,2024第一封给客户的邮件记得加上,00:05,节后第一次写信时，用一句新年问候开场。熟悉程度会影响用词，问候之后仍要让人看清正事。,Happy New Year,https://www.xiaohongshu.com/explore/65954d550000000011019811
+Y245,159,378,开会与发言,配文与画面抽读,是谁今年第一次开会就迟到？,00:33,迟到者可以简短致歉并感谢等待。主持人接一句后直接回到议程，避免继续拿迟到开玩笑。,sorry I'm late / proceed with the agenda,https://www.xiaohongshu.com/explore/659409ba00000000120047ad
 Y246,235,247,请假、下班与交接,仅题名,It's a wrap! Bye 2023,,,,https://www.xiaohongshu.com/explore/65916872000000000f0323e6
 Y247,643,84,寒暄、感谢与关系,配文与画面抽读,违心，虚伪，但好用的新年祝福来啦！,00:18,给合作方拜年时，先回顾过去一年的配合，再表达对下一段合作的期待。,collaborate / partnership,https://www.xiaohongshu.com/explore/658d75120000000013035eff
 Y248,179,333,缩写与职场口语,仅题名,嗯...啊... 怎么讲呢...,,,,https://www.xiaohongshu.com/explore/658576b20000000006029782
@@ -261,7 +261,7 @@ Y259,171,350,确认需求与协作,仅题名,听懂了没？小笨蛋,,,,https:/
 Y260,121,455,线上会议与听不清,配文与画面抽读,安？安？你在说啥？,00:16,没听到一句话时，短促反问和完整请求重说的语气不同。对不熟的人可以说明自己没听清。,catch / repeat,https://www.xiaohongshu.com/explore/655a07640000000032038b51
 Y261,208,287,确认需求与协作,仅题名,给我这些信息，NOW！,,,,https://www.xiaohongshu.com/explore/6554c61800000000320359a9
 Y262,202,303,缩写与职场口语,仅题名,那... 那我先绕着桌子转一圈哈,,,,https://www.xiaohongshu.com/explore/6550cbbd000000003300589b
-Y263,164,362,进度、催办与延期,仅题名,友情提醒，温馨提示,,,,https://www.xiaohongshu.com/explore/654b869c0000000032037943
+Y263,164,362,进度、催办与延期,配文与画面抽读,友情提醒，温馨提示,00:09,待确认事项到了截止日，提醒时列清对象和延迟会影响的后续步骤。已经过期时再问一次实际状态。,gentle reminder / deadline,https://www.xiaohongshu.com/explore/654b869c0000000032037943
 Y264,191,313,线上会议与听不清,配文与画面抽读,隔着屏幕都感到尴尬了...,00:07,投屏时临时发现没权限，先请求片刻处理，必要时把文件交给有权限的人代为演示。,bear with me / share screen,https://www.xiaohongshu.com/explore/65479367000000002201fe92
 Y265,7070,9,邮件与即时消息,配文与画面抽读,收到了收到了，你给我等下ok？,00:17,区分收到消息、需要一点时间和已经开始处理。只确认收到时别让人误以为已经在做。,noted / get back to / working on,https://www.xiaohongshu.com/explore/65424c310000000025009074
 Y266,557,97,寒暄、感谢与关系,配文与画面抽读,客户难得夸我一次诶！,00:15,被合作方表扬，除了道谢，还能提到具体的合作体验和对后续的期待。,appreciate / feedback,https://www.xiaohongshu.com/explore/653a647300000000250094fa
@@ -277,24 +277,24 @@ Y275,880,62,进度、催办与延期,配文与画面抽读,有消息再同步，
 Y276,294,203,分歧、边界与归责,仅题名,拒绝内耗，有话直说,,,,https://www.xiaohongshu.com/explore/64f5d61b000000001f03a14e
 Y277,319,186,开会与发言,配文与画面抽读,今天这个会就开到这儿吧,00:24,会议时间用完时，主持人可以明确说时间到了，把剩余讨论另行安排，避免无声拖堂。,run out of time,https://www.xiaohongshu.com/explore/64edeca9000000001d0158d8
 Y278,133,431,出错、道歉与补救,仅题名,每天都在为自己的拖延道歉,,,,https://www.xiaohongshu.com/explore/64e8a749000000000301e445
-Y279,135,421,进度、催办与延期,仅题名,急急急，急得我长了三颗痘,,,,https://www.xiaohongshu.com/explore/64e60730000000000301c8b4
+Y279,135,421,进度、催办与延期,配文与画面抽读,急急急，急得我长了三颗痘,00:15,紧急邮件先把要对方确认的事项放进主题，正文补充时限和错过后必须顺延的安排。,confirmation / postpone,https://www.xiaohongshu.com/explore/64e60730000000000301c8b4
 Y280,240,243,缩写与职场口语,仅题名,It's a wrap!,,,,https://www.xiaohongshu.com/explore/64e36095000000000800ccee
 Y281,158,380,生活、校园与职场短剧,仅题名,殷商员工，踏平公司！,,,,https://www.xiaohongshu.com/explore/64de1c17000000000800d2fc
 Y282,161,374,缩写与职场口语,配文与画面抽读,WIP，又叫味普，指在进度中的事项,00:19,用空白文件开玩笑，点出进行中至少要能展示已完成部分。后段把它用于进度会。,WIP / WIP meeting,https://www.xiaohongshu.com/explore/64dcc878000000001700d494
 Y283,664,80,出错、道歉与补救,配文与画面抽读,错就错了呗,00:23,会议地点写错后，简短道歉、标出旧通知无效，再次写明正确地点和时间。,disregard / meeting,https://www.xiaohongshu.com/explore/64d38f450000000010032d6e
-Y284,234,248,忙碌、拒绝与求助,仅题名,这种小事谁爱干谁干,,,,https://www.xiaohongshu.com/explore/64cf9d01000000001003140d
+Y284,234,248,开会与发言,配文与画面抽读,这种小事谁爱干谁干,00:21,代订会议室先确认人数、时间和时长，再确认是否还要发邀请。订好后把地点和起止时间一起发回。,reserve / book a room,https://www.xiaohongshu.com/explore/64cf9d01000000001003140d
 Y285,135,421,生活、校园与职场短剧,仅题名,8月第一天第一秒！我要努力充实自己！,,,,https://www.xiaohongshu.com/explore/64c90392000000000b0297b6
 Y286,720,77,进度、催办与延期,配文与画面抽读,核心宗旨：尽量但不保证,00:09,把预估与承诺分开。依赖外部进度时，说明当前估计和准备如何跟踪，避免保证不可控的日期。,estimate / for reference,https://www.xiaohongshu.com/explore/64c6600000000000100315de
 Y287,160,376,标题信息不足,仅题名,警惕！问这个问题的人给你挖了个大陷阱,,,,https://www.xiaohongshu.com/explore/64c119b400000000100327a4
 Y288,145,403,确认需求与协作,仅题名,客户真的很忙,,,,https://www.xiaohongshu.com/explore/64be78100000000012018829
-Y289,83,521,开会与发言,仅题名,一场极其混乱的会议,,,,https://www.xiaohongshu.com/explore/64ba85090000000010031ddb
+Y289,83,521,开会与发言,配文与画面抽读,一场极其混乱的会议,00:27,多人抢着发言时，主持人先定发言次序。有人插嘴，再请他让当前发言人说完，避免讨论变成争论顺序。,take turns / let him finish,https://www.xiaohongshu.com/explore/64ba85090000000010031ddb
 Y290,358,158,标题信息不足,仅题名,可别被我抓到🙂,,,,https://www.xiaohongshu.com/explore/64b68dfc0000000034015f8b
 Y291,170,353,标题信息不足,仅题名,为什么不能是我呢,,,,https://www.xiaohongshu.com/explore/64b3eb42000000001c01807d
 Y292,101,497,缩写与职场口语,仅题名,第一期｜这些小词要用的时候你记得多少？,,,,https://www.xiaohongshu.com/explore/64b14831000000001e018cb0
 Y293,227,256,确认需求与协作,配文与画面抽读,我不知道耶，等下回,00:12,没有答案时，说清正在查哪项信息和后续如何回复，避免让对方一直等。,checking / get back,https://www.xiaohongshu.com/explore/64aea41600000000350097be
 Y294,162,370,开会与发言,配文与画面抽读,求求了，开会时别cue我！,00:18,被问还有没有问题时，可以说明目前没有、稍后再补问，或者立即请对方分享材料。,for now / questions,https://www.xiaohongshu.com/explore/64aab007000000002303582e
 Y295,280,214,出错、道歉与补救,仅题名,告诉我，你们是怎么检查，避免犯错的？,,,,https://www.xiaohongshu.com/explore/64a56a81000000003102e8cb
-Y296,68,529,邮件与即时消息,仅题名,发超大附件给下载链接比较好哦！,,,,https://www.xiaohongshu.com/explore/64a177cc0000000013014d53
+Y296,68,529,邮件与即时消息,配文与画面抽读,发超大附件给下载链接比较好哦！,00:15,附件太大时用链接。交代能下载什么，把操作写进链接文字，收件人就不必猜裸网址指向哪里。,download / link,https://www.xiaohongshu.com/explore/64a177cc0000000013014d53
 Y297,104,491,缩写与职场口语,仅题名,嗯～这个要case by case来看呢！,,,,https://www.xiaohongshu.com/explore/649c3390000000001402685e
 Y298,251,234,标题信息不足,仅题名,退退退！,,,,https://www.xiaohongshu.com/explore/64998d9200000000130077c2
 Y299,323,182,标题信息不足,仅题名,家人们谁懂啊,,,,https://www.xiaohongshu.com/explore/6496eaa3000000001303c1a2
@@ -303,32 +303,32 @@ Y301,99,499,生活、校园与职场短剧,仅题名,小小一个贝斯,,,,https
 Y302,109,482,缩写与职场口语,配文与画面抽读,每天都要听到FYI,00:11,把信息同步和发送参考材料放在相邻邮件里。若希望对方审批，单写 FYI 容易漏掉动作。,FYI / FYR,https://www.xiaohongshu.com/explore/648b0f830000000014027729
 Y303,121,455,标题信息不足,仅题名,这可不能告诉你,,,,https://www.xiaohongshu.com/explore/6488690f000000002702b9c6
 Y304,789,68,缩写与职场口语,配文与画面抽读,所以是啥意思？,00:14,遇到陌生缩写，问它全称是什么，或进一步解释在这里的意思。片中的戏说不当作释义。,stand for / elaborate,https://www.xiaohongshu.com/explore/6485c5720000000007039b2f
-Y305,104,491,忙碌、拒绝与求助,仅题名,那不可能！,,,,https://www.xiaohongshu.com/explore/6481daa900000000130134b8
-Y306,134,427,开会与发言,仅题名,这期视频也叫：开了个寂寞的会,,,,https://www.xiaohongshu.com/explore/647f2f550000000013036548
-Y307,147,398,进度、催办与延期,仅题名,别催了别催了啊啊啊！,,,,https://www.xiaohongshu.com/explore/647c8be20000000013006edd
-Y308,112,474,请假、下班与交接,仅题名,当你知道你快迟到时...,,,,https://www.xiaohongshu.com/explore/647748d6000000002701045a
+Y305,104,491,忙碌、拒绝与求助,配文与画面抽读,那不可能！,00:17,对方要一个不受自己控制的审批结果。把能保证的提交动作、跟进安排和无法保证的批准时间分开。,cannot guarantee / approval,https://www.xiaohongshu.com/explore/6481daa900000000130134b8
+Y306,134,427,开会与发言,配文与画面抽读,这期视频也叫：开了个寂寞的会,00:23,现场没有信息，先承认还不清楚，再说明需要找谁问、评估哪一点。约定反馈时间能避免会后继续等。,at the moment / keep you posted,https://www.xiaohongshu.com/explore/647f2f550000000013036548
+Y307,147,398,进度、催办与延期,配文与画面抽读,别催了别催了啊啊啊！,00:09,被反复追问时，先说还在等哪项信息，再给能交的范围和时间。把今天拖到午夜是玩笑。,still waiting for / by Friday,https://www.xiaohongshu.com/explore/647c8be20000000013006edd
+Y308,112,474,开会与发言,配文与画面抽读,当你知道你快迟到时...,00:21,前一场会议拖延，预计会迟到几分钟。除了通知时间，也要明确请大家先开始还是整体顺延。,running late / start without us,https://www.xiaohongshu.com/explore/647748d6000000002701045a
 Y309,90,515,寒暄、感谢与关系,仅题名,来，让我介绍你们认识,,,,https://www.xiaohongshu.com/explore/6473538f0000000013011645
 Y310,123,449,进度、催办与延期,配文与画面抽读,你好，你的进度请查收,00:09,邮件附上项目进度，告诉收件人有疑问可以追问。需要对方采取行动时还要点明请求。,project status / attached,https://www.xiaohongshu.com/explore/646f6e6500000000130101cb
 Y311,507,108,进度、催办与延期,配文与画面抽读,怎么样了？做到哪了？什么时候给我！,00:13,催项目状态时，说明后续哪一步在等，问还差什么并提出能否协助。,status / assistance,https://www.xiaohongshu.com/explore/646cbbe200000000130043e1
 Y312,142,409,开会与发言,配文与画面抽读,别聊了，赶紧进入正题吧,00:21,寒暄拖长时，请大家开始议程。直接要求直奔主题语气更重，陌生团队用邀请式开场更稳妥。,get started / cut to the chase,https://www.xiaohongshu.com/explore/646a16e8000000000703b9a7
-Y313,200,305,进度、催办与延期,仅题名,这是我估的，仅供参考！,,,,https://www.xiaohongshu.com/explore/6464d5ad000000001301107d
+Y313,200,305,进度、催办与延期,配文与画面抽读,这是我估的，仅供参考！,00:07,给出预估费用时提醒对方数字供参考，实际结果还会变。换成估工期时，也可以把假设和重新确认的时间写清。,estimated / for reference only,https://www.xiaohongshu.com/explore/6464d5ad000000001301107d
 Y314,229,253,标题信息不足,仅题名,真的是个很好的习惯！,,,,https://www.xiaohongshu.com/explore/64622f440000000013037931
-Y315,208,287,缩写与职场口语,仅题名,嗨子啊普！,,,,https://www.xiaohongshu.com/explore/645ceabd0000000013014889
+Y315,208,287,缩写与职场口语,配文与画面抽读,嗨子啊普！,00:29,提前提醒可以用于提示风险，也能在截止前让对方留出决策时间。提醒之后还要说清希望对方何时确认。,give someone a heads-up,https://www.xiaohongshu.com/explore/645ceabd0000000013014889
 Y316,908,60,进度、催办与延期,配文与画面抽读,大忌是我夸张了啦,00:26,接活前先估工作量。已经答应却发现做不到时，尽早告知困难并提出能交的时间。,meet the deadline / by two,https://www.xiaohongshu.com/explore/645a44980000000027002822
-Y317,208,287,缩写与职场口语,仅题名,RECAP 蕊开普！,,,,https://www.xiaohongshu.com/explore/6457a46d000000001300cc1c
+Y317,208,287,缩写与职场口语,配文与画面抽读,RECAP 蕊开普！,00:13,把一段讨论概括成几件事，或在邮件主题、周报标题里标明这是简要回顾。实际写作可补上日期与决定。,recap / meeting recap,https://www.xiaohongshu.com/explore/6457a46d000000001300cc1c
 Y318,166,360,面试、入职与离职,仅题名,啊 说我没经验 不会是要,,,,https://www.xiaohongshu.com/explore/6453ae25000000001300de25
 Y319,168,356,请假、下班与交接,仅题名,五一加班这是不可能的,,,,https://www.xiaohongshu.com/explore/644fb806000000001203f594
 Y320,153,389,出错、道歉与补救,仅题名,我错了？,,,,https://www.xiaohongshu.com/explore/6449222300000000130118ee
 Y321,188,320,分歧、边界与归责,仅题名,这时候不硬气,,,,https://www.xiaohongshu.com/explore/64467f1b0000000013009217
 Y322,514,105,缩写与职场口语,配文与画面抽读,scope 丝够普,00:15,区分工作范围和范围外的要求，后者可能带来额外费用。先确认边界再谈报价。,scope of work / out of scope,https://www.xiaohongshu.com/explore/64428e0e00000000130043ca
 Y323,524,103,忙碌、拒绝与求助,配文与画面抽读,太急了，给不到,00:16,任务太急，先请求延长截止时间，也可提出先交粗稿，给对方留出反馈时间。,extend / rough draft,https://www.xiaohongshu.com/explore/643e9623000000000800c887
-Y324,112,474,进度、催办与延期,仅题名,急急急急URGENT,,,,https://www.xiaohongshu.com/explore/643bf28e0000000013015b01
+Y324,112,474,进度、催办与延期,配文与画面抽读,急急急急URGENT,00:11,当天急需对方填写或签署文件，写出动作、截止时间和原因。单独加一个紧急标签并不能让对方知道要做什么。,urgent / by today,https://www.xiaohongshu.com/explore/643bf28e0000000013015b01
 Y325,283,209,标题信息不足,仅题名,先码住，40年之后就能用了,,,,https://www.xiaohongshu.com/explore/6438076c000000001303361e
 Y326,211,281,标题信息不足,仅题名,今天就是一整个发疯,,,,https://www.xiaohongshu.com/explore/64355a8c000000002702a5d6
 Y327,214,274,标题信息不足,仅题名,多了好多个字数啊,,,,https://www.xiaohongshu.com/explore/643166cc000000001300fb61
 Y328,189,317,寒暄、感谢与关系,仅题名,恭喜你哦,,,,https://www.xiaohongshu.com/explore/642d720e000000001203cc06
-Y329,163,365,邮件与即时消息,仅题名,啊！我忘回了,,,,https://www.xiaohongshu.com/explore/64297c74000000001300dcae
-Y330,269,219,进度、催办与延期,仅题名,怎么还没回我呀～～,,,,https://www.xiaohongshu.com/explore/642588a1000000002702bff8
+Y329,163,365,邮件与即时消息,配文与画面抽读,啊！我忘回了,00:13,忘回邮件时，已有结果就补上进度。还在收集信息则告诉对方何时会再回信，避免只剩一句道歉。,late response / get back to you,https://www.xiaohongshu.com/explore/64297c74000000001300dcae
+Y330,269,219,进度、催办与延期,配文与画面抽读,怎么还没回我呀～～,00:15,上一封信没有收到回复，可以问对方是否缺信息。若有真实截止日，说明日期和在等的决定。,following up / further information,https://www.xiaohongshu.com/explore/642588a1000000002702bff8
 Y331,134,427,请假、下班与交接,仅题名,我先走了，88,,,,https://www.xiaohongshu.com/explore/6422e58f0000000013035655
 Y332,536,100,老板沟通与绩效,配文与画面抽读,嗯，升职了，我应得的。,00:17,得知升职后，感谢对贡献的认可，并具体提到上级给过的支持。,recognition / support,https://www.xiaohongshu.com/explore/64204302000000001203d9c2
 Y333,135,421,标题信息不足,仅题名,我那时候好像真的不正常,,,,https://www.xiaohongshu.com/explore/641c54d20000000011011a36
@@ -349,10 +349,10 @@ Y347,184,326,生活、校园与职场短剧,仅题名,当我以为终于抓到Ab
 Y348,945,59,缩写与职场口语,配文与画面抽读,holistic 一个比较假大空但常用的词,00:26,别人要一个整体视角时，追问需要哪些比较维度和基准，免得一直扩展材料。,holistic view / benchmarks,https://www.xiaohongshu.com/explore/63ecd8cb000000000703842c
 Y349,435,126,标题信息不足,仅题名,只要学会这三个词,,,,https://www.xiaohongshu.com/explore/63e79375000000001203ca20
 Y350,171,350,确认需求与协作,仅题名,求求你了，答应我吧,,,,https://www.xiaohongshu.com/explore/63e39f040000000008026ca8
-Y351,408,135,忙碌、拒绝与求助,仅题名,圆乐工作不饱和被发现了,,,,https://www.xiaohongshu.com/explore/63e0fcea000000000d016464
-Y352,186,324,线上会议与听不清,仅题名,一场由投屏引发的办公室内斗,,,,https://www.xiaohongshu.com/explore/63dd0a7c000000001b01edc5
+Y351,408,135,确认需求与协作,配文与画面抽读,圆乐工作不饱和被发现了,00:09,标题说工作不饱和，正文是新联系人第一次写信。先说明负责范围，再约时间了解进行中的事项。,direct contact / ongoing,https://www.xiaohongshu.com/explore/63e0fcea000000000d016464
+Y352,186,324,线上会议与听不清,配文与画面抽读,一场由投屏引发的办公室内斗,00:23,有人看不清小字，有人看不到页面边缘。放大缩小改比例，上下滚动改位置，最好说出要看哪一行。,zoom in / scroll up,https://www.xiaohongshu.com/explore/63dd0a7c000000001b01edc5
 Y353,1143,49,确认需求与协作,配文与画面抽读,帮我开个权限有这么麻烦吗,00:19,权限被标记为开好，用户仍然无法进入。回复时把目标系统和失败动作说清楚。,access / log in,https://www.xiaohongshu.com/explore/63da63b800000000020016f3
-Y354,217,271,确认需求与协作,仅题名,“过一下” “碰一下”的几种表达,,,,https://www.xiaohongshu.com/explore/63d7c1ff000000001b007311
+Y354,217,271,确认需求与协作,配文与画面抽读,“过一下” “碰一下”的几种表达,00:15,节后「碰一下」可能指一起逐项查看，也可能指短暂交流近况或重新召集团队。用动词和对象说明要做什么。,go through / touch base / regroup,https://www.xiaohongshu.com/explore/63d7c1ff000000001b007311
 Y355,122,452,缩写与职场口语,仅题名,no offense 无意冒犯,,,,https://www.xiaohongshu.com/explore/63d51d23000000001a02567a
 Y356,116,467,寒暄、感谢与关系,仅题名,新年新气象,,,,https://www.xiaohongshu.com/explore/63cd342800000000220356f8
 Y357,367,155,生活、校园与职场短剧,仅题名,不会有人现在还在认真工作吧？,,,,https://www.xiaohongshu.com/explore/63c94286000000002202a870
@@ -383,17 +383,17 @@ Y381,131,436,面试、入职与离职,仅题名,遇到不想去的OFFER，如何
 Y382,2138,25,邮件与即时消息,配文与画面抽读,邮件尴尬事：忘记发附件了！,00:09,漏发附件时补发一封短邮件，说明附了什么，发送前检查文件。,attachment / follow-up email,https://www.xiaohongshu.com/explore/6373931b000000000c0207d4
 Y383,440,125,面试、入职与离职,仅题名,英语面试难题之：谈一次失败经历,,,,https://www.xiaohongshu.com/explore/6370eb780000000022038e87
 Y384,149,395,老板沟通与绩效,仅题名,完了！答不上老板的问题咋办！,,,,https://www.xiaohongshu.com/explore/636e4aa3000000001f02479c
-Y385,189,317,出错、道歉与补救,仅题名,完了，出大事了！怎么告诉客户坏消息,,,,https://www.xiaohongshu.com/explore/636ba9fe0000000009012293
+Y385,189,317,出错、道歉与补救,配文与画面抽读,完了，出大事了！怎么告诉客户坏消息,00:17,无法按原计划进行时，先说哪件事受到影响，再给备选方案。模糊原因如果可以具体说明，接收方更容易判断下一步。,as planned / plan B,https://www.xiaohongshu.com/explore/636ba9fe0000000009012293
 Y386,531,102,出错、道歉与补救,配文与画面抽读,邮件发错人了怎么办！！,00:09,邮件误发时，给错收件人简短说明，请其删除并不要传播，再核对正确收件人。,delete / recipient,https://www.xiaohongshu.com/explore/6369033a0000000009013b9f
 Y387,472,114,开会与发言,配文与画面抽读,有什么比会上轮流自我介绍更恐怖的事？！,00:15,首次开会轮流介绍，先报姓名和专长，再表达愿意配合，没必要复述整份简历。,introduction / expertise,https://www.xiaohongshu.com/explore/6363c4f900000000090107c7
 Y388,139,415,请假、下班与交接,配文与画面抽读,超长假期结束后，如何告知自己回来了,00:11,长假结束通知返岗日期和补进度计划。写给代班人可以再加一句致谢。,return / catch up,https://www.xiaohongshu.com/explore/63626ef2000000000a00b29f
-Y389,402,137,缩写与职场口语,仅题名,fair enough=雀实,,,,https://www.xiaohongshu.com/explore/635e79700000000014026dae
+Y389,402,137,缩写与职场口语,配文与画面抽读,fair enough=雀实,00:13,同事解释手上还有两个项目，听者接受这个理由并表示会去找人协调。认可理由和答应具体行动可以分两句。,fair enough,https://www.xiaohongshu.com/explore/635e79700000000014026dae
 Y390,3401,14,出错、道歉与补救,配文与画面抽读,工作尴尬事：邮件内容有错，要重发！,00:04,正文有误重发时，表明上一封作废，明确哪一封有效。若只错一处，直接写出更正项更好找。,disregard / instead,https://www.xiaohongshu.com/explore/635a85bb000000001403533e
 Y391,1016,54,分歧、边界与归责,配文与画面抽读,英语邮件甩锅必备短句,00:21,先列出先前约定的日期，再写实际发生的时间，并请对方说明变动原因。回顾约定的英文建议用 as discussed。,agreement / noticed,https://www.xiaohongshu.com/explore/63569134000000001502d7c4
 Y392,212,278,开会与发言,配文与画面抽读,不是吧，不会真的有人敢在会议中插嘴吧,00:04,必须当场纠正数字时，可以先短暂打断，直接给更正信息，再把话交还。,jump in / correct,https://www.xiaohongshu.com/explore/6352a000000000001502d46f
 Y393,1175,47,面试、入职与离职,配文与画面抽读,Farewell Letter：这是一封离别信,00:13,离职告别信先给出最后工作日，再交代接下来的安排，最后感谢曾经的合作。,last day / farewell,https://www.xiaohongshu.com/explore/634ffa0e0000000007038cc0
 Y394,193,310,开会与发言,配文与画面抽读,会议Q&A环节必备短句,00:14,面对复杂问题，先确认提问中的关键词再回答。既能争取思考时间，也能避免答偏。,question / clarify,https://www.xiaohongshu.com/explore/634d54dc000000000603c1f0
-Y395,134,427,忙碌、拒绝与求助,仅题名,这事儿我真办不到，鲨了RPG我也办不到,,,,https://www.xiaohongshu.com/explore/63480f0c000000000601d638
+Y395,134,427,忙碌、拒绝与求助,配文与画面抽读,这事儿我真办不到，鲨了RPG我也办不到,00:23,当天无法交付和五分钟内做不到是不同的限制。拒绝过短的时限后，可以给出最早能发出的时间。,short notice / by EOD,https://www.xiaohongshu.com/explore/63480f0c000000000601d638
 Y396,146,399,面试、入职与离职,仅题名,面试难题之领导和同事是如何评价你,,,,https://www.xiaohongshu.com/explore/63456e8e000000001c00c62d
 Y397,388,142,缩写与职场口语,仅题名,一人一句，用consecutive造句,,,,https://www.xiaohongshu.com/explore/6342cbe5000000001c00c8e7
 Y398,895,61,开会与发言,配文与画面抽读,会议临时改期怎么说,00:11,临时改期要说明原会议取消或推迟，列可选时间并让对方确认。手册的跨区版本补上时区。,late notice / time slot,https://www.xiaohongshu.com/explore/63402675000000001d0188b0
@@ -406,7 +406,7 @@ Y404,218,268,线上会议与听不清,配文与画面抽读,投屏投不上我�
 Y405,378,148,标题信息不足,仅题名,他逃，我追，他插翅难飞,,,,https://www.xiaohongshu.com/explore/632b0de90000000011016926
 Y406,110,479,标题信息不足,仅题名,我过不去好难受啊啊啊,,,,https://www.xiaohongshu.com/explore/63286e30000000000900891f
 Y407,341,168,分歧、边界与归责,仅题名,当有人当面challenge你时,,,,https://www.xiaohongshu.com/explore/6325caf4000000001801936c
-Y408,170,353,进度、催办与延期,仅题名,如何催客户进款,,,,https://www.xiaohongshu.com/explore/632328df00000000180168c6
+Y408,170,353,进度、催办与延期,配文与画面抽读,如何催客户进款,00:13,催款信提到发票发出时间、原约定和期望完成日期，再请对方告知困难。只保留跟进结构，未编入行业专题。,invoice / payment terms,https://www.xiaohongshu.com/explore/632328df00000000180168c6
 Y409,229,253,请假、下班与交接,仅题名,学废了就赶紧休假去吧,,,,https://www.xiaohongshu.com/explore/63208302000000000802a2b7
 Y410,163,365,请假、下班与交接,仅题名,又想休假了，这次休什么假呢,,,,https://www.xiaohongshu.com/explore/631de2e00000000018015842
 Y411,148,396,寒暄、感谢与关系,仅题名,四人同框，教你怎么打哈啦,,,,https://www.xiaohongshu.com/explore/631b3a9c000000001200b486
@@ -414,7 +414,7 @@ Y412,180,331,行业案例与数据汇报,配文与画面抽读,数据下降用�
 Y413,329,177,行业案例与数据汇报,仅题名,干干干或之英语演讲讲数据,,,,https://www.xiaohongshu.com/explore/6315fa56000000001303a6a5
 Y414,175,339,老板沟通与绩效,仅题名,当老板画饼时不同人的反应,,,,https://www.xiaohongshu.com/explore/63135b83000000001101188c
 Y415,97,503,确认需求与协作,配文与画面抽读,如何让他人补充更多细节,00:23,给资料页码能定位缺口，给具体问题能补齐活动简报里的目标人群信息。,brief / target audience,https://www.xiaohongshu.com/explore/6310b7980000000011038e5b
-Y416,153,389,确认需求与协作,仅题名,如何向他人问询必要信息,,,,https://www.xiaohongshu.com/explore/630e132a0000000011013cd4
+Y416,153,389,确认需求与协作,配文与画面抽读,如何向他人问询必要信息,00:21,索要信息时能直接问要求，也能把范围缩到当前流程必须提交的文件。问具体缺项更容易得到可用的清单。,requirements / required documents,https://www.xiaohongshu.com/explore/630e132a0000000011013cd4
 Y417,1036,51,邮件与即时消息,配文与画面抽读,外企人刚需英语邮件结束语大全,00:15,邮件结尾按想得到的结果选。批准、确认可行性、征求意见和仅供知悉各有写法。,approve / doable / feedback,https://www.xiaohongshu.com/explore/630b6c80000000001b023935
 Y418,134,427,老板沟通与绩效,仅题名,当老板告诉你好消息时，不同人的反应,,,,https://www.xiaohongshu.com/explore/6308c8b6000000001800c871
 Y419,269,219,邮件与即时消息,配文与画面抽读,英语邮件开头语大全1,00:08,邮件开头按来意选择感谢回复、感谢反馈、解释迟回或普通问候，避免把所有寒暄都堆在一起。,prompt reply / feedback,https://www.xiaohongshu.com/explore/63062853000000001800e83e
@@ -424,8 +424,8 @@ Y422,506,109,面试、入职与离职,配文与画面抽读,面试大难题之�
 Y423,266,225,开会与发言,配文与画面抽读,外企人必备会议结束语,00:09,会议完成、今天先收工、余下改天继续的收尾语略有差别，未完事项记得约下次。,call it a day / leave it,https://www.xiaohongshu.com/explore/62fb9c940000000008011138
 Y424,107,484,开会与发言,配文与画面抽读,英语会议常用短句之换话题,00:11,进入下一议题前先确认大家没疑问，或者直接点名接下来讨论的部分。,proceed / move on,https://www.xiaohongshu.com/explore/62f8f90d0000000012009940
 Y425,301,196,生活、校园与职场短剧,仅题名,一条日常：圆乐（休假版）,,,,https://www.xiaohongshu.com/explore/62f76eb4000000000f017911
-Y426,118,462,忙碌、拒绝与求助,仅题名,老板需要帮忙时，不同人的反应,,,,https://www.xiaohongshu.com/explore/62f653b900000000120279e0
-Y427,337,175,缩写与职场口语,仅题名,AD HOC 临时的,,,,https://www.xiaohongshu.com/explore/62f3b238000000000900cdd8
+Y426,118,462,忙碌、拒绝与求助,配文与画面抽读,老板需要帮忙时，不同人的反应,00:09,上级临时请人扫描或上传文件。能接下时，先问清数量或给出完成时间，结尾的反问适合当笑点。,how many copies / in five minutes,https://www.xiaohongshu.com/explore/62f653b900000000120279e0
+Y427,337,175,缩写与职场口语,配文与画面抽读,AD HOC 临时的,00:15,临时召集几个人解决特定问题，用 ad hoc 描述这种安排。临时开会未必是紧急会议。,ad hoc meeting,https://www.xiaohongshu.com/explore/62f3b238000000000900cdd8
 Y428,653,83,老板沟通与绩效,配文与画面抽读,老板质疑你时，怎么回,00:21,上级质疑数字或计划时，分清明显错误与需要回看会议纪要的分歧，分别承诺修正或查证。,corrected version / minutes,https://www.xiaohongshu.com/explore/62f1112b000000000900fa1e
 Y429,119,461,请假、下班与交接,配文与画面抽读,休假前，如何请同事帮你顶上,00:15,休假前先征求代班人同意。能否代班和具体要接哪些工作是两个问题。,cover for / backup,https://www.xiaohongshu.com/explore/62ee6bb200000000160339d7
 Y430,877,63,邮件与即时消息,配文与画面抽读,抄送单里要加人，怎么说,00:08,把技术同事加入邮件时，写清只是让他们知道进展，还是需要他们回应。,loop in / for visibility,https://www.xiaohongshu.com/explore/62ebc8bd000000001603864b
@@ -437,15 +437,15 @@ Y435,299,199,老板沟通与绩效,仅题名,你不会的问题，如何打哈�
 Y436,214,274,行业案例与数据汇报,配文与画面抽读,如何进行一些数据汇报？,00:33,先说同比，再按天气分组看差异，最后提预算建议。现实汇报还要核对样本，不能把相关性直接说成原因。,sales volume / YoY / budget,https://www.xiaohongshu.com/explore/62dbf7a1000000001b01f08b
 Y437,416,131,面试、入职与离职,仅题名,上班第一天的自我介绍,,,,https://www.xiaohongshu.com/explore/62d954c9000000001200b0c2
 Y438,187,322,线上会议与听不清,配文与画面抽读,没听懂，如何让他人解释,00:18,没明白某一部分，可以只请对方解释最后那段，或给出更具体的细节，避免从头开始。,explain / details,https://www.xiaohongshu.com/explore/62d6b27a000000001200d8d4
-Y439,128,440,开会与发言,仅题名,会议常用小短句2,,,,https://www.xiaohongshu.com/explore/62d40eee000000000102b884
-Y440,225,260,出错、道歉与补救,仅题名,做错事情，如何道歉更正,,,,https://www.xiaohongshu.com/explore/62d1696a00000000210363f0
+Y439,128,440,开会与发言,配文与画面抽读,会议常用小短句2,00:09,主持人先自我介绍，再安排轮流发言并点第一位发言人。讨论偏题时带回原议题。,take turns / back on track,https://www.xiaohongshu.com/explore/62d40eee000000000102b884
+Y440,225,260,出错、道歉与补救,配文与画面抽读,做错事情，如何道歉更正,00:23,发现错误后简短道歉，交代更正了什么，并指出应使用的版本。说已附上之前先确认文件确实在信里。,corrected version / refer to,https://www.xiaohongshu.com/explore/62d1696a00000000210363f0
 Y441,177,336,缩写与职场口语,仅题名,如何强调一些事情,,,,https://www.xiaohongshu.com/explore/62cec8b9000000000b026b59
 Y442,170,353,开会与发言,配文与画面抽读,会议常用控场小短句,00:14,主持人分三步把会议带起来。先开场，换议题前让大家提问，再说下一个话题。,get started / move on,https://www.xiaohongshu.com/explore/62cc26920000000021036f29
 Y443,426,129,确认需求与协作,配文与画面抽读,如何告诉他人，自己听明白了,00:23,确认理解后可说明将怎样据此改计划，或接下来准备提供哪份材料。,all clear / revise,https://www.xiaohongshu.com/explore/62c9818b0000000021035759
 Y444,210,284,确认需求与协作,配文与画面抽读,如何询问他人是否理解你的意思,00:11,确认双方理解一致时，先问自己是否讲清楚，再邀请对方追问，减轻被考问的感觉。,being clear / same page,https://www.xiaohongshu.com/explore/62c6e446000000000e004c7a
 Y445,160,376,寒暄、感谢与关系,仅题名,如何感谢他人！,,,,https://www.xiaohongshu.com/explore/62c43b5800000000010271c6
 Y446,343,167,开会与发言,配文与画面抽读,会议中如何把话头给下一个同事,00:14,介绍下一段主题并点名主讲人。遇到更适合别人回答的问题，也可先复述再交出去。,next presenter / hand over,https://www.xiaohongshu.com/explore/62c199090000000001029c49
-Y447,140,414,确认需求与协作,仅题名,无效沟通 vs 有效沟通,,,,https://www.xiaohongshu.com/explore/62bf026b000000002103c873
+Y447,140,414,确认需求与协作,配文与画面抽读,无效沟通 vs 有效沟通,00:43,别人问有没有文档，往往是想拿到文档。知道就顺手发，没有需要的格式则提出能否转换或何时补齐。,send it over / Excel version,https://www.xiaohongshu.com/explore/62bf026b000000002103c873
 Y448,103,493,缩写与职场口语,配文与画面抽读,哪些英语缩写5,00:15,从顺带一提转到当面谈，再用短消息撤回想法。熟人聊天的短写放在正式邮件里会显得生硬。,BTW / F2F / NP / NVM,https://www.xiaohongshu.com/explore/62bc541d0000000002003a0c
 Y449,192,311,开会与发言,配文与画面抽读,如何询问他人意见？,00:17,向全组征求看法和向某个人要建议，问法不同。需要具体判断时，把问题范围缩小。,input / thoughts,https://www.xiaohongshu.com/explore/62b9af5f000000000f00383e
 Y450,105,488,开会与发言,配文与画面抽读,开会突然卡住，怎么办,00:16,卡壳后回顾已讨论的内容，再看议程和笔记，接回下一步。短暂停顿也比一直填充语气词自然。,agenda / move on,https://www.xiaohongshu.com/explore/62b70d430000000004002377
@@ -464,7 +464,7 @@ Y462,212,278,生活、校园与职场短剧,仅题名,分享一条日常,,,,http
 Y463,184,326,忙碌、拒绝与求助,配文与画面抽读,如何寻求他人的帮助,00:06,向上级求助先问能否抽几分钟，再把需要帮忙的部分指明，减少对方判断工作量的成本。,spare a few minutes / help,https://www.xiaohongshu.com/explore/6298b768000000002103eee3
 Y464,340,169,分歧、边界与归责,配文与画面抽读,如何告诉别人，他错了,00:26,发现两人说的对象不同，先用准确名称消除误解，再确认是否还需要解释，不评价对方能力。,misunderstanding / clarification,https://www.xiaohongshu.com/explore/629768650000000021035cc0
 Y465,183,328,开会与发言,配文与画面抽读,会议中的起承转合,00:15,从欢迎到预告两个议题，再转入第一项并给理由。议题是夸张剧情，主持顺序可以借鉴。,agenda / first things first,https://www.xiaohongshu.com/explore/6296199b000000002103f30f
-Y466,310,188,请假、下班与交接,仅题名,如何提前告知你不上班,,,,https://www.xiaohongshu.com/explore/6294c77b000000000102833f
+Y466,310,188,请假、下班与交接,配文与画面抽读,如何提前告知你不上班,00:11,发送进展时顺带提前通知团队放假的具体日期。把假前能给的材料和假期中可能延迟的回复分开说明。,out of office / late reply,https://www.xiaohongshu.com/explore/6294c77b000000000102833f
 Y467,211,281,确认需求与协作,配文与画面抽读,信息缺失，如何让他人补充,00:31,泛问有没有资料，和指明发布日期、受众画像相比，会得到不同颗粒度的回复。,launch date / audience profile,https://www.xiaohongshu.com/explore/62937603000000000102bc94
 Y468,346,165,老板沟通与绩效,仅题名,场面话合集1｜老板感谢你,,,,https://www.xiaohongshu.com/explore/6292241b0000000001028ee3
 Y469,302,193,生活、校园与职场短剧,仅题名,最近很火的毕业变装,,,,https://www.xiaohongshu.com/explore/6290d3f9000000000102e16b
@@ -477,8 +477,8 @@ Y475,205,295,生活、校园与职场短剧,仅题名,关于Jimmy,,,,https://www
 Y476,186,324,生活、校园与职场短剧,仅题名,关于Pretty那些事,,,,https://www.xiaohongshu.com/explore/628798550000000021036a59
 Y477,496,111,生活、校园与职场短剧,仅题名,关于圆乐那些事,,,,https://www.xiaohongshu.com/explore/628646690000000001025dd6
 Y478,622,87,忙碌、拒绝与求助,配文与画面抽读,狠人第五集,00:12,连环推活的讽刺短剧，展示几种直接拒绝。工作中要补上限制或替代时间，单用反话很容易冒犯。,rather not / wish I could,https://www.xiaohongshu.com/explore/6284f40300000000010260f5
-Y479,246,240,邮件与即时消息,仅题名,超正式版邮件,,,,https://www.xiaohongshu.com/explore/6283a6e40000000021034840
-Y480,281,213,邮件与即时消息,仅题名,邮件潜台词8,,,,https://www.xiaohongshu.com/explore/628259c40000000021037465
+Y479,246,240,邮件与即时消息,配文与画面抽读,超正式版邮件,00:11,首次联系陌生同事要模板，先说明来意和介绍人。再次催办时，即使措辞很正式也未必能得到答复。,template / previous email,https://www.xiaohongshu.com/explore/6283a6e40000000021034840
+Y480,281,213,邮件与即时消息,配文与画面抽读,邮件潜台词8,00:31,周报已经做完却忘记发送，被问起后先补发。后续讨论数字变化的原因，和文件有没有送达分开处理。,weekly report / quick turnaround,https://www.xiaohongshu.com/explore/628259c40000000021037465
 Y481,747,73,面试、入职与离职,配文与画面抽读,英语面试第六集,00:28,解释为什么离开上一份工作时，重点交代想承担的职责和想发展的能力。,leave / take charge,https://www.xiaohongshu.com/explore/6281005a0000000021038fc7
 Y482,324,180,确认需求与协作,仅题名,外企甄嬛传之无效沟通,,,,https://www.xiaohongshu.com/explore/627faf58000000002103de76
 Y483,372,152,寒暄、感谢与关系,仅题名,真诚感谢,,,,https://www.xiaohongshu.com/explore/627e5d1400000000210376dc
@@ -510,8 +510,8 @@ Y508,3389,15,进度、催办与延期,配文与画面抽读,一起把心里话�
 Y509,592,91,忙碌、拒绝与求助,配文与画面抽读,如何优雅拒绝别人的要求？,00:31,临时要大份材料或五分钟后开会时，拒绝不可行的时点，同时告诉对方什么时候能提供帮助。,urgent / still need help,https://www.xiaohongshu.com/explore/625c19460000000001028b29
 Y510,7199,8,开会与发言,配文与画面抽读,外企开会场面话,00:36,主持线上会的顺序很实用。简单寒暄，确认是否等人，共享屏幕，交代议程和提问方式。,waiting for / share my screen / agenda,https://www.xiaohongshu.com/explore/625ac739000000002103d6d1
 Y511,1376,36,面试、入职与离职,配文与画面抽读,又来教大家面试了啦！,01:03,用过往职责、跨团队协作和看重的工作条件回答面试问题。夸张数字属于表演。,challenge / cross-functional,https://www.xiaohongshu.com/explore/625976630000000021039415
-Y512,183,328,邮件与即时消息,仅题名,英语邮件之网友奔现,,,,https://www.xiaohongshu.com/explore/625820db000000000102c9ea
-Y513,340,169,邮件与即时消息,仅题名,外企邮件潜台词6,,,,https://www.xiaohongshu.com/explore/6256d208000000002103822b
+Y512,183,328,邮件与即时消息,配文与画面抽读,英语邮件之网友奔现,00:21,线上聊过后用邮件约面谈。说明需要当面谈的范围和时间表，再给几个候选时段供对方选择。,face-to-face meeting / time slots,https://www.xiaohongshu.com/explore/625820db000000000102c9ea
+Y513,340,169,邮件与即时消息,配文与画面抽读,外企邮件潜台词6,00:03,短剧给感谢提醒、说明不确定性、邀请提问等邮件套话配上心声。礼貌收尾本身无法证明对方会执行。,thanks for the reminder / queries,https://www.xiaohongshu.com/explore/6256d208000000002103822b
 Y514,151,392,寒暄、感谢与关系,仅题名,今天拍个日常对话吧,,,,https://www.xiaohongshu.com/explore/62557fa6000000000c032b17
 Y515,958,58,面试、入职与离职,配文与画面抽读,英语面试怎么糊弄2？,00:15,面试谈优势时，把抽象能力落到一次有结果的工作经历。后段讨论自己看重的工作条件。,strength / value,https://www.xiaohongshu.com/explore/62542dac000000000c03396e
 Y516,744,74,分歧、边界与归责,配文与画面抽读,你有被人踢皮球过吗？,00:40,多人互相转交问题，回到谁掌握资料、谁能复核和还缺哪些信息，才能结束来回推诿。,double-check / informed,https://www.xiaohongshu.com/explore/6252dabc0000000001024648
