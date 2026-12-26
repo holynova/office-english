@@ -45,7 +45,7 @@ for i,p in enumerate(doc):
     if app<=i<vocab_start:
         urls=set(l['uri']for l in page_links if 'uri' in l)
         for s in notes[(i-app)*5:(i-app+1)*5]:
-            assert s['url']in urls and s['no']in words,(i,s['no'])
+            assert s['url']in urls and s['no']in words and compact(s['at']) in compact(words),(i,s['no'])
     if vocab_start<=i<len(doc)-1:
         assert '词汇表' in words
         expected={2}

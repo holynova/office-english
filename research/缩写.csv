@@ -8,12 +8,12 @@ FYR,for your reference,供参考,"For your reference, I've included a link to th
 ASAP,as soon as possible,尽快,Could you check this ASAP? We go live at noon.,能尽快帮忙核对吗？我们中午就上线。,最好给出最晚时间。,Y498
 ASAP,as soon as possible,尽快,Please let me know ASAP if the new date doesn't work.,新日期不合适的话请尽快告诉我。,最好给出最晚时间。,Y498
 ASAP,as soon as possible,尽快,"When you say ASAP, do you need it before lunch?",你说尽快，是希望午饭前拿到吗？,最好给出最晚时间。,Y498
-EOD,end of day,今天或指定日下班前,"Could you reply by EOD Thursday, London time?",能在伦敦时间周四下班前回复吗？,重要交付用具体钟点。,"Y498,Y069"
-EOD,end of day,今天或指定日下班前,I can get you the final numbers by EOD.,我能在今天下班前把最终数字发给你。,重要交付用具体钟点。,"Y498,Y069"
-EOD,end of day,今天或指定日下班前,Does EOD mean five in your time zone or mine?,下班前是按你那边的五点，还是我这边的五点？,重要交付用具体钟点。,"Y498,Y069"
-OOO,out of office,不在岗,I'm OOO on Friday. Jo will cover urgent requests.,我周五不在，紧急事项由 Jo 代管。,说明何时回来和找谁。,"Y498,Y037"
-OOO,out of office,不在岗,Sam is OOO until Wednesday. Can I help in the meantime?,Sam 周三才回来。这期间我能帮什么忙吗？,说明何时回来和找谁。,"Y498,Y037"
-OOO,out of office,不在岗,I've set an OOO reply with your contact details.,我设置了外出自动回复，写上了你的联系方式。,说明何时回来和找谁。,"Y498,Y037"
+EOD,end of day,今天或指定日下班前,"Could you reply by EOD Thursday, London time?",能在伦敦时间周四下班前回复吗？,重要交付用具体钟点。,"Y498,Y069,Y174,Y326"
+EOD,end of day,今天或指定日下班前,I can get you the final numbers by EOD.,我能在今天下班前把最终数字发给你。,重要交付用具体钟点。,"Y498,Y069,Y174,Y326"
+EOD,end of day,今天或指定日下班前,Does EOD mean five in your time zone or mine?,下班前是按你那边的五点，还是我这边的五点？,重要交付用具体钟点。,"Y498,Y069,Y174,Y326"
+OOO,out of office,不在岗,I'm OOO on Friday. Jo will cover urgent requests.,我周五不在，紧急事项由 Jo 代管。,说明何时回来和找谁。,"Y498,Y037,Y145,Y081,Y208"
+OOO,out of office,不在岗,Sam is OOO until Wednesday. Can I help in the meantime?,Sam 周三才回来。这期间我能帮什么忙吗？,说明何时回来和找谁。,"Y498,Y037,Y145,Y081,Y208"
+OOO,out of office,不在岗,I've set an OOO reply with your contact details.,我设置了外出自动回复，写上了你的联系方式。,说明何时回来和找谁。,"Y498,Y037,Y145,Y081,Y208"
 WIP,work in progress,进行中、未定稿,This is still a WIP. The last two charts may change.,这还不是终稿。最后两张图可能会改。,有些团队也用来称进度会。,"Y282,Y484"
 WIP,work in progress,进行中、未定稿,I'll share the WIP version so you can check the layout.,我先把还在修改的版本发给你，方便你看版式。,有些团队也用来称进度会。,"Y282,Y484"
 WIP,work in progress,进行中、未定稿,"The design is approved, but the copy is still a work in progress.",设计已经通过了，文字还在修改中。,有些团队也用来称进度会。,"Y282,Y484"
@@ -59,9 +59,9 @@ ETA,estimated time of arrival,预计到达或完成时间,Could you give us an u
 Q&A,questions and answers,提问和回答,We'll leave ten minutes for Q&A.,我们会留十分钟答疑。,控场时给出明确的提问环节。,Y431
 Q&A,questions and answers,提问和回答,Could we save questions about pricing for the Q&A?,价格方面的问题能留到答疑环节吗？,控场时给出明确的提问环节。,Y431
 Q&A,questions and answers,提问和回答,I'll post the questions we didn't get to during the Q&A.,答疑时没来得及讨论的问题，我会发出来。,控场时给出明确的提问环节。,Y431
-PTO,paid time off,带薪休假,I'm taking PTO on Friday.,我周五休带薪假。,不同公司的假别范围有差异。,补充
-PTO,paid time off,带薪休假,Could you cover my shift while I'm on PTO?,我休带薪假的时候你能替我值班吗？,不同公司的假别范围有差异。,补充
-PTO,paid time off,带薪休假,I put in a PTO request for next Thursday.,我提交了下周四的带薪休假申请。,不同公司的假别范围有差异。,补充
+PTO,paid time off,带薪休假,I'm taking PTO on Friday.,我周五休带薪假。,不同公司的假别范围有差异。,"Y242,Y410"
+PTO,paid time off,带薪休假,Could you cover my shift while I'm on PTO?,我休带薪假的时候你能替我值班吗？,不同公司的假别范围有差异。,"Y242,Y410"
+PTO,paid time off,带薪休假,I put in a PTO request for next Thursday.,我提交了下周四的带薪休假申请。,不同公司的假别范围有差异。,"Y242,Y410"
 WFH,working from home,居家办公,I'm working from home today. You can reach me on Teams.,今天我在家办公，Teams 上能找到我。,在家办公仍然在岗，休假用 OOO。,补充
 WFH,working from home,居家办公,Are you planning to work from home tomorrow?,你明天打算在家办公吗？,在家办公仍然在岗，休假用 OOO。,补充
 WFH,working from home,居家办公,I've marked Wednesday as a WFH day on my calendar.,我已在日历上把周三标为居家办公日。,在家办公仍然在岗，休假用 OOO。,补充

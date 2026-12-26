@@ -51,7 +51,7 @@
     "full": "end of day",
     "zh": "今天或指定日下班前",
     "tip": "重要交付用具体钟点。",
-    "refs": ["Y498", "Y069"],
+    "refs": ["Y498", "Y069", "Y174", "Y326"],
     "focus": ["EOD", "EOD", "EOD"],
     "examples": [
       ["Could you reply by EOD Thursday, London time?", "能在伦敦时间周四下班前回复吗？"],
@@ -65,7 +65,7 @@
     "full": "out of office",
     "zh": "不在岗",
     "tip": "说明何时回来和找谁。",
-    "refs": ["Y498", "Y037"],
+    "refs": ["Y498", "Y037", "Y145", "Y081", "Y208"],
     "focus": ["OOO", "OOO", "OOO"],
     "examples": [
       ["I'm OOO on Friday. Jo will cover urgent requests.", "我周五不在，紧急事项由 Jo 代管。"],
@@ -311,7 +311,7 @@
     "full": "paid time off",
     "zh": "带薪休假",
     "tip": "不同公司的假别范围有差异。",
-    "refs": [],
+    "refs": ["Y242", "Y410"],
     "focus": ["PTO", "PTO", "PTO"],
     "examples": [
       ["I'm taking PTO on Friday.", "我周五休带薪假。"],

@@ -15,6 +15,9 @@ const sets = {
 }
 const labels = {all:'全部', read:'已抽读', hot:'≥ 500 赞'}
 const picks = [
+  ['排查问题，回应质疑', ['Y506','Y067','Y041','Y345']],
+  ['谁来拍板，谁来帮忙', ['Y044','Y057','Y089','Y298']],
+  ['休假前后', ['Y071','Y242','Y145','Y070']],
   ['临时找你帮忙', ['Y121','Y079','Y088','Y493']],
   ['开会没跟上', ['Y455','Y076','Y200','Y510']],
   ['回邮件', ['Y265','Y227','Y339','Y525']],
@@ -78,7 +81,7 @@ function menu(id) {
       ${action('分享外企英语','share','id="share" aria-haspopup="dialog"')}
       <div class="links">
         <a href="https://github.com/holynova/office-english" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#guide" aria-label="关于外企英语 v0.3.5" title="关于">v0.3.5</a>
+        <a href="#guide" aria-label="关于外企英语 v0.3.6" title="关于">v0.3.6</a>
       </div>
     </footer>`
   $('#topics [aria-current]')?.scrollIntoView({block:'nearest'})
@@ -314,7 +317,7 @@ function content(id) {
   if (entry) return scene(entry)
   if (byNo.has(id)) return '<a class="back" href="#sources-all">全部原帖</a>'+source(byNo.get(id))
   if (id==='terms') return '<div class="title"><h1>缩写</h1>'+illustration('G')+'</div><nav class="tabs"><a href="#term-G01">邮件与会议</a><a href="#term-G53">在线协作</a><a href="#term-G41">程序员</a></nav>'+terms.map(term).join('')
-  if (id==='picks') return '<h1>日常选读</h1>'+picks.map(([label,ids]) =>
+  if (id==='picks') return '<div class="title"><h1>日常选读</h1><a href="#T01">程序员英语</a></div>'+picks.map(([label,ids]) =>
     `<section><h2>${label}</h2>${ids.map(no => source(byNo.get(no))).join('')}</section>`).join('')
   if (id==='map') return distribution()
   if (id==='sources'||id.startsWith('sources-')) return indexView(id)

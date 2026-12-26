@@ -23,10 +23,17 @@ for item,row in zip(catalog,index):
     assert no==row['编号'] and row['主场景'] in topics
     item.update(topic=row['主场景'],likes=row['主页赞数'],rank=int(row['排序']),hot=no in hot)
     if row['时间点']:
+        assert item['type']=='video' and row['阅读摘要'] and row['场景词']
         assert frames[no]['topic']==item['topic'] and frames[no]['at']==row['时间点']<frames[no]['duration']
         item.update(summary=row['阅读摘要'],keys=row['场景词'],at=row['时间点'])
         read.add(no)
 assert read==frames.keys() and hot<=read
+# Check the public counts against the individual source records.
+for row in getcsv('场景统计'):
+    group={no for no,s in sources.items() if s['topic']==row['主场景']}
+    actual=[len(group),len(group&read),len(group&hot),len(group&hot&read)]
+    assert actual==[int(row[k]) for k in ('总数','已抽读','500赞及以上','高赞已抽读')],row
+assert {r['编号'] for r in getcsv('待核读')}==sources.keys()-read
 chapters={'R':'忙碌与拒绝','B':'开会与发言','E':'邮件与即时消息','C':'进度与跟进','A':'同事间的分寸','D':'办公室日常','T':'程序员英语'}
 scenes=json.loads(Path('book/scenes.json').read_text())
 terms=json.loads(Path('book/terms.json').read_text())
@@ -36,6 +43,7 @@ assert list(dict.fromkeys(s['id'][0] for s in scenes))==list(chapters)
 assert len({t['term'].lower() for t in terms})==len(terms)
 examples=set()
 for item in entries:
+    assert len(set(item['refs']))==len(item['refs']),item['id']
     assert set(item['refs'])<=read and len(item['examples'])==3,item['id']
     lines=([item['prompt']] if 'prompt' in item else [])+item['examples']
     assert len(item['focus'])==len(lines),item['id']

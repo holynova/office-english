@@ -9,7 +9,8 @@
     "refs": [
       "Y121",
       "Y202",
-      "Y255"
+      "Y255",
+      "Y123"
     ],
     "focus": ["have a minute", "in the middle of", "send me the details", "tied up"],
     "prompt": ["Do you have a minute to talk through a change?", "有空聊一下要改的地方吗？"],
@@ -26,7 +27,7 @@
     "channel": "一对一",
     "key": "what's up",
     "tip": "第一句适合熟悉的同事。对方可能只想问个问题，先了解工作量再承诺时间。",
-    "refs": ["Y099", "Y079"],
+    "refs": ["Y099", "Y079", "Y287"],
     "focus": ["How busy are you", "What's up", "booked until", "Would that be enough"],
     "prompt": ["How busy are you this afternoon?", "你今天下午忙不忙？"],
     "examples": [
@@ -65,7 +66,8 @@
     "refs": [
       "Y079",
       "Y176",
-      "Y493"
+      "Y493",
+      "Y326"
     ],
     "focus": ["own the weekly report", "at capacity", "walk someone through", "take it on"],
     "prompt": ["Can you own the weekly report as well?", "每周的报告也能由你负责吗？"],
@@ -137,7 +139,9 @@
     "refs": [
       "Y013",
       "Y075",
-      "Y176"
+      "Y176",
+      "Y044",
+      "Y298"
     ],
     "focus": ["while I'm out", "give it a quick read", "you're unsure about", "handle the rest"],
     "prompt": ["Could you finish my draft while I'm out?", "我不在的时候能帮我把初稿写完吗？"],
@@ -170,7 +174,7 @@
     "channel": "跨组沟通",
     "key": "the right person",
     "tip": "第一句只指路，第二句承诺引荐。没有征得对方同意前，别代她承诺完成时间。",
-    "refs": ["Y096", "Y527"],
+    "refs": ["Y096", "Y527", "Y057"],
     "focus": ["request for access", "the right person to ask", "handles access requests", "where to submit it"],
     "prompt": ["Can you approve my request for access?", "你能批一下我的权限申请吗？"],
     "examples": [
@@ -206,7 +210,7 @@
     "channel": "同事求助",
     "key": "have time to",
     "tip": "具体说要检查哪部分、多久和截止日期。给出另一个人选，适合可以换人做的事。",
-    "refs": ["Y463", "Y132"],
+    "refs": ["Y463", "Y132", "Y082"],
     "focus": ["need a hand with", "Do you have ten minutes", "If you're tied up", "I'm stuck on"],
     "prompt": ["What do you need a hand with?", "你需要我帮什么忙？"],
     "examples": [
@@ -222,7 +226,7 @@
     "channel": "即时消息",
     "key": "can't guarantee",
     "tip": "说出你能控制的动作。提交申请、催一次、告知进展都可以承诺，批准时间由审批人决定。",
-    "refs": ["Y305", "Y395"],
+    "refs": ["Y305", "Y395", "Y337"],
     "focus": ["have approval by Friday", "can't guarantee", "up to the review team", "where things stand"],
     "prompt": ["Can you guarantee we'll have approval by Friday?", "你能保证周五前批下来吗？"],
     "examples": [
@@ -292,7 +296,7 @@
     "channel": "线上会议",
     "key": "share my screen",
     "tip": "问看见哪张图，比只问 Can you see it? 更容易发现对方还停在旧窗口。",
-    "refs": ["Y217", "Y404", "Y062"],
+    "refs": ["Y217", "Y404", "Y062", "Y367"],
     "focus": ["the latest figures", "share my screen", "sharing the wrong window", "Can everyone see"],
     "prompt": ["Can you show us the latest figures?", "能给我们看一下最新数字吗？"],
     "examples": [
@@ -308,7 +312,7 @@
     "channel": "主持会议",
     "key": "take this offline",
     "tip": "offline 在这里指转到当前会议之外，仍然可以在线聊。要把人和回报时间一起留下。",
-    "refs": ["Y060", "Y084", "Y110", "Y204"],
+    "refs": ["Y060", "Y084", "Y110", "Y204", "Y040"],
     "focus": ["go through", "park that", "take this offline", "save the exceptions for"],
     "prompt": ["Should we go through every exception now?", "现在要把每个例外情况都过一遍吗？"],
     "examples": [
@@ -341,7 +345,8 @@
     "key": "drop off",
     "tip": "drop off 偏线上口语。线下离场可以说 I need to head out. 留下怎么补上进度。",
     "refs": [
-      "Y141"
+      "Y141",
+      "Y331"
     ],
     "focus": ["stay for the discussion", "drop off", "confirm my availability", "stay for the first five minutes"],
     "prompt": ["Can you stay for the discussion about next week?", "你能留下来讨论下周的安排吗？"],
@@ -392,7 +397,7 @@
     "channel": "会议收尾",
     "key": "on the same page",
     "tip": "重复一个可以证实或纠正的结论，比跟着大家说 yes 更能发现分歧。",
-    "refs": ["Y238", "Y444"],
+    "refs": ["Y238", "Y444", "Y259"],
     "focus": ["on the same page", "Let me check my understanding", "Can we agree on", "planning to deliver"],
     "prompt": ["Are we all on the same page?", "我们理解一致吗？"],
     "examples": [
@@ -466,7 +471,7 @@
     "channel": "会议发言",
     "key": "jump in",
     "tip": "先排除听错。如果数字会影响当场决定，及时纠正，讲完把话交还给发言人。",
-    "refs": ["Y392", "Y460"],
+    "refs": ["Y392", "Y460", "Y111"],
     "focus": ["days left", "Sorry to jump in", "calendar days", "double-check that date"],
     "prompt": ["So we have fifteen days left before launch.", "这么说，离上线还有十五天。"],
     "examples": [
@@ -501,7 +506,8 @@
     "refs": [
       "Y446",
       "Y112",
-      "Y394"
+      "Y394",
+      "Y345"
     ],
     "focus": ["Can you explain", "walk us through it", "follow up after the meeting", "take it from there"],
     "prompt": ["Can you explain how the new process will work?", "可以讲一下新流程怎么走吗？"],
@@ -586,7 +592,7 @@
     "channel": "邮件更正",
     "key": "correction",
     "tip": "只改一处就说明改了什么。整份作废才用 disregard。若改了会议，还要更新日历邀请。",
-    "refs": ["Y001", "Y390", "Y283", "Y440"],
+    "refs": ["Y001", "Y390", "Y283", "Y440", "Y034", "Y295", "Y320"],
     "focus": ["on Tuesday or Thursday", "got the day wrong", "Please disregard", "updated the calendar invite"],
     "prompt": ["Is the review on Tuesday or Thursday?", "评审是周二还是周四？"],
     "examples": [
@@ -602,7 +608,7 @@
     "channel": "邮件抄送",
     "key": "loop in",
     "tip": "只需知会可用 for visibility。需要行动时，明确点名并写出动作，别指望对方从抄送名单猜到任务。",
-    "refs": ["Y430", "Y227"],
+    "refs": ["Y430", "Y227", "Y270"],
     "focus": ["on this thread", "for visibility", "looping in", "a separate summary"],
     "prompt": ["Should we include Priya on this thread?", "这串邮件要加上 Priya 吗？"],
     "examples": [
@@ -618,7 +624,7 @@
     "channel": "转发邮件",
     "key": "thread below",
     "tip": "转发之前补一句摘要，告诉对方是查结论还是要做选择。只转有必要共享的部分。",
-    "refs": ["Y225", "Y489"],
+    "refs": ["Y225", "Y489", "Y065"],
     "focus": ["forward the discussion", "the thread below", "still open", "forwarding just the latest reply"],
     "prompt": ["Can you forward the discussion about the deadline?", "能把讨论截止时间的邮件转给我吗？"],
     "examples": [
@@ -637,7 +643,8 @@
     "refs": [
       "Y134",
       "Y334",
-      "Y519"
+      "Y519",
+      "Y064"
     ],
     "focus": ["What changed", "the revised version", "highlighted the changes", "Everything else is unchanged"],
     "prompt": ["What changed since yesterday's draft?", "跟昨天的初稿相比，改了什么？"],
@@ -657,7 +664,9 @@
     "refs": [
       "Y417",
       "Y210",
-      "Y055"
+      "Y055",
+      "Y089",
+      "Y405"
     ],
     "focus": ["move ahead", "Could you confirm", "Could you approve", "reply with your preferred date"],
     "prompt": ["What do you need from me before we can move ahead?", "继续之前需要我做什么？"],
@@ -693,7 +702,9 @@
     "refs": [
       "Y012",
       "Y525",
-      "Y527"
+      "Y527",
+      "Y116",
+      "Y178"
     ],
     "focus": ["still waiting for", "for convenience", "a specific point I missed", "in a separate thread"],
     "prompt": ["We're still waiting for your comments.", "我们还在等你的意见。"],
@@ -790,7 +801,7 @@
     "channel": "例会",
     "key": "look into",
     "tip": "给不出结果时也可以承诺下一次更新，前提是你能控制这个时间点。",
-    "refs": ["Y048", "Y158"],
+    "refs": ["Y048", "Y158", "Y384", "Y248"],
     "focus": ["tests passed", "the exact count handy", "when those will be ready", "as soon as they finish"],
     "prompt": ["How many of the tests passed?", "测试通过了多少项？"],
     "examples": [
@@ -807,7 +818,8 @@
     "key": "pilot",
     "tip": "先小范围验证一个明确风险。如果分歧是价值取舍，先问成功标准，别把所有争论都变成试验。",
     "refs": [
-      "Y164"
+      "Y164",
+      "Y126"
     ],
     "focus": ["at once", "I see the appeal", "hold off on a full rollout", "I'd be more comfortable"],
     "prompt": ["Why don't we switch all teams over at once?", "为什么不一次把所有团队都切过去？"],
@@ -824,7 +836,7 @@
     "channel": "邮件",
     "key": "FYI / sign-off",
     "tip": "review 可以只要意见。写清你检查的是哪部分，以及谁有最终批准权。",
-    "refs": ["Y104", "Y227"],
+    "refs": ["Y104", "Y227", "Y106"],
     "focus": ["for your review", "do you need my sign-off", "approve the wording", "the final approval"],
     "prompt": ["Here's the revised deck for your review.", "修改版演示稿发你审阅。"],
     "examples": [
@@ -840,7 +852,7 @@
     "channel": "邮件",
     "key": "attachment",
     "tip": "发前打开附件看一眼。用共享链接时先确认收件人有权限，文件名应能区分新旧版本。",
-    "refs": ["Y382", "Y001"],
+    "refs": ["Y382", "Y001", "Y034"],
     "focus": ["resend it", "missed the attachment", "in case the file gets blocked", "a link to the shared folder"],
     "prompt": ["I don't see the file. Could you resend it?", "我没看到文件，能再发一次吗？"],
     "examples": [
@@ -856,7 +868,7 @@
     "channel": "项目群",
     "key": "milestone",
     "tip": "要判断上线日期，就问依赖和预计时间。只想知道谁负责时，没必要索要整份进度报告。",
-    "refs": ["Y241", "Y311"],
+    "refs": ["Y241", "Y311", "Y087"],
     "focus": ["working on it", "Which milestone", "what's blocked", "What still needs to happen"],
     "prompt": ["We're working on it.", "我们在做了。"],
     "examples": [
@@ -906,7 +918,7 @@
     "channel": "邮件",
     "key": "specific feedback",
     "tip": "先把抽象评价变成两个可回答的选项。有权决定发版时，才适合用第二句设默认动作。",
-    "refs": ["Y011", "Y215"],
+    "refs": ["Y011", "Y215", "Y041"],
     "focus": ["more strategic", "Which part would you like us to rethink", "suggest a change", "give me one example"],
     "prompt": ["I think the plan needs to be more strategic.", "我觉得这份方案还得更有战略性。"],
     "examples": [
@@ -940,7 +952,7 @@
     "channel": "群聊",
     "key": "credit",
     "tip": "把动作落到具体的人身上。lead 是主导，check 是核验，别用一句 team effort 抹掉分工。",
-    "refs": ["Y005", "Y018"],
+    "refs": ["Y005", "Y018", "Y468"],
     "focus": ["Great work", "the pattern I spotted", "led the analysis", "wrote up the findings"],
     "prompt": ["Great work, everyone. The analysis really helped.", "大家做得好，这份分析帮了大忙。"],
     "examples": [
@@ -975,7 +987,8 @@
     "key": "move up",
     "tip": "move up 通常是提前。复述时直接用日期，跨地区再加时区，避免只说几天后。",
     "refs": [
-      "Y199"
+      "Y199",
+      "Y066"
     ],
     "focus": ["the full report", "had next Wednesday down for this", "still need until", "If tomorrow is fixed"],
     "prompt": ["We'll need the full report tomorrow.", "我们明天就要完整报告。"],
@@ -1060,7 +1073,7 @@
     "channel": "即时消息",
     "key": "cover for",
     "tip": "确认对方愿意代班后再写进自动回复。交接说明里列清哪些情况算紧急。",
-    "refs": ["Y429", "Y037", "Y236", "Y226"],
+    "refs": ["Y429", "Y037", "Y236", "Y226", "Y071"],
     "focus": ["need me to cover", "keep an eye on", "handle urgent requests only", "Would you mind running"],
     "prompt": ["What do you need me to cover while you're away?", "你不在时要我代管哪些工作？"],
     "examples": [
@@ -1076,7 +1089,7 @@
     "channel": "一对一",
     "key": "catch up",
     "tip": "catch up 在这里指补上错过的进展。先看记录，再问缺口，节省代班人重复讲述的时间。",
-    "refs": ["Y388", "Y233"],
+    "refs": ["Y388", "Y233", "Y070", "Y108"],
     "focus": ["the launch thread", "catching up", "the two open questions", "while I was away"],
     "prompt": ["Welcome back! Did you see the launch thread?", "欢迎回来！你看过上线那串消息了吗？"],
     "examples": [
@@ -1093,7 +1106,9 @@
     "key": "access",
     "tip": "登录成功和有权查看某个文件是两个测试结果。说明失败的具体动作，截图要遮掉无关信息。",
     "refs": [
-      "Y353"
+      "Y353",
+      "Y506",
+      "Y067"
     ],
     "focus": ["close the ticket", "still can't open", "keep the ticket open", "whether I can edit"],
     "prompt": ["We've granted access. Can we close the ticket?", "权限已经开通。可以关闭工单了吗？"],
@@ -1162,7 +1177,7 @@
     "channel": "项目群",
     "key": "point of contact",
     "tip": "交接时说清从哪天开始、哪些问题找你、哪些仍要找原团队。对方最关心的是下一件事该发给谁。",
-    "refs": ["Y351", "Y354"],
+    "refs": ["Y351", "Y354", "Y270"],
     "focus": ["Who should we contact", "taking over from", "point of contact", "go over what's left"],
     "prompt": ["Who should we contact about the migration now that Alex has moved teams?", "Alex 转组后，迁移的事我们该联系谁？"],
     "examples": [
