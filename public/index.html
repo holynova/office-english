@@ -16,7 +16,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23e39a26'/%3E%3Cpath fill='white' d='M5 6h6v7l-3 5H6l2-5H5zm9 0h6v7l-3 5h-2l2-5h-3z'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=0.3.2">
+  <link rel="stylesheet" href="style.css?v=0.3.2-2">
 </head>
 <body>
   <aside>
@@ -40,8 +40,21 @@
     <p>我手上正忙。三点给你回电话行吗？</p>
     <a href="office-english.pdf">阅读 PDF</a>
   </main>
+  <dialog aria-labelledby="share-title">
+    <div class="share-head">
+      <strong id="share-title">分享外企英语</strong>
+      <button id="dismiss" aria-label="关闭" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </div>
+    <img width="1200" height="630" alt="外企英语例句与网站二维码" hidden>
+    <div class="share-actions">
+      <button id="copy-url">复制链接</button>
+      <a href="share-card.png" download="office-english.png" hidden>下载图片</a>
+      <button id="native-share" hidden>系统分享</button>
+    </div>
+    <p role="status" aria-live="polite"></p>
+  </dialog>
   <div id="notice" role="status"></div>
   <script defer src="data.js?v=0.3.2"></script>
-  <script defer src="app.js?v=0.3.2"></script>
+  <script defer src="app.js?v=0.3.2-2"></script>
 </body>
 </html>

@@ -7,7 +7,7 @@ out.mkdir(exist_ok=True)
 file=out/('office-english-v'+version+'.zip')
 include=['book/scenes.json','book/terms.json','public/index.html','public/style.css','public/app.js','public/data.js','public/office-english.pdf','research/双语例句.csv','research/缩写.csv','research/核读笔记.csv','research/catalog.csv','research/全量场景.csv','research/场景统计.csv','research/高赞核读.csv','research/方法与验收.md','research/frames.csv','research/待核读.csv','research/圆乐内容分析.md']
 include+=sorted(str(p) for p in Path('public/illustrations').glob('*.webp'))
-include+=['public/cover.png']
+include+=['public/cover.png','public/share-card.png','LICENSE']
 with ZipFile(file,'w',ZIP_DEFLATED)as z:
  for p in include:
     data=Path(p).read_bytes()

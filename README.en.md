@@ -1,12 +1,14 @@
 # Office English
 
-[中文](README.md) · [PDF](public/office-english.pdf) · [GitHub](https://github.com/holynova/office-english)
+[中文](README.md) · [Live demo](https://office-english.xiaosang.cc/) · [PDF](public/office-english.pdf) · [GitHub](https://github.com/holynova/office-english)
 
 A colleague asks if you have a minute. Would you rather arrange a call or ask for details in writing? This handbook for Chinese speakers puts three possible replies side by side, with the reusable English phrase in bold and a Chinese translation below.
 
 ![Three ways to respond to an interruption](assets/screenshot.png)
 
 [Mobile view](assets/mobile.png)
+
+![QR code for the reader](assets/qr.png)
 
 ## Try a reply
 

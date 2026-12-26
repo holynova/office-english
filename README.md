@@ -1,12 +1,14 @@
 # 外企英语
 
-[English](README.en.md) · [PDF 全书](public/office-english.pdf) · [GitHub](https://github.com/holynova/office-english)
+[English](README.en.md) · [在线阅读](https://office-english.xiaosang.cc/) · [PDF 全书](public/office-english.pdf) · [GitHub](https://github.com/holynova/office-english)
 
 同事问你有没有空，你想晚点聊，还是希望他先把问题写下来？这本中英对照手册把同一句开场白放进三种不同的回应里。英文加粗的部分可以直接换到下一次对话中。
 
 ![忙碌与拒绝，三种回应和中文翻译](assets/screenshot.png)
 
 [手机阅读效果](assets/mobile.png)
+
+![扫码阅读外企英语](assets/qr.png)
 
 ## 从一句话开始
 

@@ -41,6 +41,7 @@ const paths = {
   picks:'m12 3 2.7 5.9 6.4.7-4.8 4.5 1.3 6.5-5.6-3.3-5.6 3.3 1.3-6.5-4.8-4.5 6.4-.7Z',
   guide:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-10v5m0-9v.5',
   download:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
+  share:'M12 15V3m-5 5 5-5 5 5M5 11H3v10h18V11h-2',
   copy:'M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2Zm5-4V3H5Q3 3 3 5v10h1',
   prev:'m14.5 6-6 6 6 6', next:'m9.5 6 6 6-6 6', done:'m4 12 5 5L20 6', close:'M5 5l14 14M5 19 19 5'
 }
@@ -68,6 +69,7 @@ function menu(id) {
     <div>${links({picks:'选读',sources:'原帖',map:'场景分布'})}</div>
     <footer>
       <a href="office-english.pdf" download>${icon('download')}下载 PDF</a>
+      ${action('分享外企英语','share','id="share" aria-haspopup="dialog"')}
       <div class="links">
         <a href="https://github.com/holynova/office-english" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="#guide" aria-label="关于外企英语 v0.3.2" title="关于">v0.3.2</a>
@@ -260,6 +262,7 @@ document.addEventListener('click',async event => {
 })
 
 window.addEventListener('keydown',e => {
+  if (dialog.open) return
   if (e.key==='Escape') {
     if (document.body.classList.contains('open')) toggleMenu(false)
     else if (query.value || e.target===query) navigate()
@@ -272,6 +275,61 @@ window.addEventListener('keydown',e => {
   const next = scenes[i+(e.key==='ArrowRight'?1:-1)]
   if (i>=0 && next) location.hash=next.id
 })
+const dialog = $('dialog')
+const shareUrl = $('link[rel=canonical]').href
+const statusLine = $('dialog [role=status]')
+const preview = $('dialog img'), download = $('dialog a[download]'), native = $('#native-share')
+const track = name => window.umami?.track?.(name, {scope:'site'})
+library.addEventListener('click',async event => {
+  if (!event.target.closest('#share')) return
+  dialog.showModal()
+  track('share_card_open')
+  statusLine.textContent='正在加载图片…'
+  preview.hidden = download.hidden = native.hidden = true
+  preview.src = download.href
+  try {
+    await preview.decode()
+  } catch {
+    statusLine.textContent='图片加载失败，可以复制链接或重新打开。'
+    return
+  }
+  preview.hidden = download.hidden = false
+  statusLine.textContent='图片已就绪'
+  if (!navigator.share || !navigator.canShare || location.protocol==='file:') return
+  try {
+    const response = await fetch(download.href)
+    if (!response.ok) return
+    const files = [new File([await response.blob()],download.download,{type:'image/png'})]
+    if (!navigator.canShare({files})) return
+    native.hidden = false
+    native.onclick = async () => {
+      try {
+        await navigator.share({title:'外企英语',text:'74 个工作场景与 52 条缩写',url:shareUrl,files})
+        track('share_card_native')
+        statusLine.textContent='已分享'
+      } catch (error) {
+        statusLine.textContent=error.name==='AbortError'?'已取消':'分享失败，请下载图片。'
+      }
+    }
+  } catch { /* The downloaded card and link work without native sharing. */ }
+})
+download.onclick = () => {
+  statusLine.textContent='已开始下载'
+  track('share_card_download')
+}
+$('#copy-url').onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(shareUrl)
+    statusLine.textContent='已复制链接'
+    track('share_link_copy')
+  } catch { window.prompt('复制链接',shareUrl) }
+}
+$('#dismiss').onclick = () => dialog.close()
+dialog.onclick = event => {
+  if (event.target!==dialog) return
+  const rect = dialog.getBoundingClientRect()
+  if (event.clientX<rect.left || event.clientX>rect.right || event.clientY<rect.top || event.clientY>rect.bottom) dialog.close()
+}
 render()
 
 if (location.hostname === 'office-english.xiaosang.cc') {

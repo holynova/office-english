@@ -174,3 +174,15 @@ tbody tr:last-child th,tbody tr:last-child td { font-weight:600 }
   .result small { font-size:12px }
   .source small { font-size:12px }
 }
+
+dialog { width:min(92vw,600px);padding:16px;border:0;border-radius:16px;color:var(--ink);box-shadow:0 12px 52px #0002 }
+dialog::backdrop { background:#14151a50 }
+dialog [hidden] { display:none }
+.share-head,.share-actions { display:flex;align-items:center;justify-content:space-between;gap:8px }
+.share-head { margin:0 0 12px 4px }
+dialog img { display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px }
+.share-actions { justify-content:center;flex-wrap:wrap;margin-top:16px }
+.share-actions>* { width:auto;height:auto;padding:10px 12px;border-radius:8px;background:var(--side);color:var(--ink);font-size:14px }
+.share-actions a { background:var(--active);color:#614108 }
+.share-actions a:hover { background:#ffe4a2 }
+dialog p { text-align:center;color:var(--muted);font-size:13px;margin-top:10px }
