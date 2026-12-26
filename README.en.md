@@ -24,6 +24,8 @@ The 196-page illustrated book covers 68 everyday situations and 12 engineering c
 
 The [vocabulary list](https://office-english.xiaosang.cc/#vocab) groups 476 highlights into 359 entries. Filter by [engineering](https://office-english.xiaosang.cc/#vocab-T), hide the meanings and try explaining **flaky**. Expand a word for examples, bookmark it for later or [download the CSV](research/词汇表.csv).
 
+Tap the speaker to hear [how to arrange a callback](https://office-english.xiaosang.cc/#R01) or [ask for a PR review](https://office-english.xiaosang.cc/#T04). All 476 English lines have AI audio generated with OpenAI Sound, also available in expanded vocabulary entries. Written shorthand follows spoken usage, so **1:1** sounds like **one-on-one**. Save the entire `public` directory for offline playback.
+
 Press `/` to search for a Chinese phrase or a term like PR. Use the arrow keys to turn pages. Bookmarks stay in the current browser and are separate for each site and offline copy.
 
 ## Run locally

@@ -20,7 +20,7 @@ def compact(text):
     return re.sub(r'\s+', '',text.replace('’', "'").replace('ﬁ','fi').replace('ﬂ','fl'))
 def check_pairs(pairs,words):
     for pair in pairs:
-        for text in pair:
+        for text in pair[:2]:
             assert compact(text) in compact(words),(i+1,text)
 for i,p in enumerate(doc):
     words=p.get_text()

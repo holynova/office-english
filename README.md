@@ -24,6 +24,8 @@
 
 [词汇表](https://office-english.xiaosang.cc/#vocab)把 476 处加粗表达整理成 359 个词条。选[程序员英语](https://office-english.xiaosang.cc/#vocab-T)，藏起释义，试着解释 **flaky**。展开就能读原句，也可以收藏后集中复习。[下载词汇表 CSV](research/词汇表.csv) 可离线使用。
 
+点句旁的扬声器，听[如何约回电](https://office-english.xiaosang.cc/#R01)或[请同事看 PR](https://office-english.xiaosang.cc/#T04)。全部 476 条英文都有 OpenAI Sound 生成的配音，展开词条也能听。书面缩写按口语习惯读，如 **1:1** 读作 **one-on-one**。保存整个 `public` 目录即可离线播放。
+
 按 `/` 搜「没听懂」「催进度」或 PR。用方向键翻页。收藏只保存在当前浏览器和站点内，离线版与在线版各自保存。
 
 ## 本机阅读与维护

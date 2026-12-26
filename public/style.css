@@ -70,7 +70,10 @@ h2 { font-size:20px;line-height:1.5;letter-spacing:-.02em }
 .line [lang=en] { font-size:21px;line-height:1.48;letter-spacing:-.018em;font-weight:450;text-wrap:pretty }
 .line strong { font-weight:700;color:var(--ink) }
 .zh { color:var(--muted);font-size:15px;margin-top:7px;line-height:1.7 }
-.line button { margin-right:-6px;color:#919397 }
+.line-tools { display:flex;flex:none;margin-right:-6px }
+.line button { color:#797c82 }
+.line button.playing { color:#ac6700;background:#fff4dc }
+.line button.playing svg { fill:currentColor }
 .line button:hover { color:var(--ink) }
 blockquote { margin:30px 0 10px;border-left:3px solid #e7ad49;padding:1px 0 1px 18px }
 blockquote .line [lang=en] { color:#54565c;font-size:18px;font-weight:400 }
@@ -159,6 +162,7 @@ tbody tr:last-child th,tbody tr:last-child td { font-weight:600 }
   h1 { font-size:clamp(21px,5.65vw,24px);text-wrap:balance }
   .title { gap:8px }
   .line { gap:6px }
+  .line-tools { flex-direction:column }
   .line [lang=en] { font-size:19px }
   .zh { font-size:14px;margin-top:6px }
   blockquote { margin-top:24px;padding-left:13px }

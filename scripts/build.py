@@ -1,6 +1,6 @@
 """Compile the reviewed notebook and learning material without the private cache."""
 from pathlib import Path
-import json, csv, re
+import json, csv, re, hashlib
 from collections import Counter
 def getcsv(name):
     with open('research/'+name+'.csv',encoding='utf-8-sig') as f:return list(csv.DictReader(f))
@@ -105,6 +105,19 @@ def word_row(word):
             '\n'.join(en),'\n'.join(zh),','.join(dict.fromkeys(refs))]
 csvout('research/词汇表.csv',['词汇','释义','缩写全称','分类','英文例句','例句翻译','书中编号'],map(word_row,vocabulary))
 print('vocabulary',len(vocabulary),'entries,',sum(len(v['uses']) for v in vocabulary),'examples')
+# The English digest prevents a revised sentence from playing an old recording.
+recordings=set()
+for entry in entries:
+    pairs=([entry['prompt']] if 'prompt' in entry else [])+entry['examples']
+    for i,pair in enumerate(pairs):
+        digest=hashlib.sha256(pair[0].encode()).hexdigest()[:12]
+        clip=Path('public/audio')/f"{entry['id']}-{i}-{digest}.mp3"
+        if clip.is_file():
+            assert clip.stat().st_size>1000,clip
+            recordings.add(clip)
+            pair.append(clip.name)
+assert recordings==set(Path('public/audio').glob('*.mp3')), 'Unmatched audio in public/audio'
+print('recordings',len(recordings),'of',len(translations)+3*len(terms))
 data=dict(topics=topics,chapters=chapters,scenes=scenes,terms=terms,vocabulary=vocabulary,sources=catalog)
 raw=json.dumps(data,ensure_ascii=False,separators=(',',':'))
 assert not re.search(r'xsec_|xhscdn|\.work/|cookie=',raw,re.I)

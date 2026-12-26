@@ -40,8 +40,10 @@ try{
      if(rows.length!==pairs.length) throw Error('Missing sentence in '+id)
      rows.forEach((row,i)=>{
        const p=row.querySelector('[lang=en]'), strong=p.querySelector('strong')
-       const [en,zh]=pairs[i]
-       if(p.textContent!==en || row.querySelector('.zh').textContent!==zh || row.querySelector('button').dataset.copy!==en ||
+       const [en,zh,clip]=pairs[i]
+       if(!clip?.startsWith(id+'-'+i+'-') || row.querySelector('[data-audio]')?.dataset.audio!==clip)
+         throw Error('Incorrect recording: '+id+' '+i)
+       if(p.textContent!==en || row.querySelector('.zh').textContent!==zh || row.querySelector('[data-copy]').dataset.copy!==en ||
           strong?.textContent!==item.focus[i] || +getComputedStyle(strong).fontWeight<=+getComputedStyle(p).fontWeight)
          throw Error('Incorrect emphasis or sentence: '+id+' '+i)
      })
@@ -55,8 +57,21 @@ try{
  assert.equal(await page.locator('blockquote .line').count(),1)
  assert.equal(await page.locator('ol .line').count(),3)
  assert.equal(await page.locator('details p').isVisible(),false)
+ assert.equal(await page.locator('[data-audio]').count(),4)
+ assert.equal(await page.evaluate(()=>performance.getEntriesByType('resource').filter(r=>r.name.endsWith('.mp3')).length),0)
+ if(width===1440||width===390){
+   const first=page.locator('blockquote [data-audio]')
+   await first.press('Enter')
+   await page.waitForFunction(()=>playing?.player.currentTime>0)
+   assert.match(await page.textContent('#notice'),/AI 配音/)
+   await click('li:first-child [data-audio]')
+   await page.waitForFunction(()=>playing?.player.currentTime>0 && playing.button.dataset.audio.startsWith('R01-1-'))
+   assert.equal(await page.locator('button.playing').count(),1)
+   await click('li:first-child [data-audio]')
+   assert.equal(await page.locator('button.playing').count(),0)
+ }
  assert.deepEqual(await page.locator('.lesson strong').allTextContents(),['have a minute','in the middle of','send me the details','tied up'])
- await click('li:first-child button')
+ await click('li:first-child [data-copy]')
 
  assert.equal(await page.evaluate(()=>window.lastCopy),"I'm in the middle of something. Can I call you back at three?")
  await click('[data-fav="R01"]')
@@ -129,7 +144,7 @@ try{
  assert.equal(await page.locator('.term').evaluateAll(els=>els.every(el=>el.querySelectorAll('.line').length===3)),true)
  await checkExamples()
  await click('#term-G01 [data-fav]')
- await click('#term-G01 .line:last-of-type button')
+ await click('#term-G01 .line:last-of-type [data-copy]')
  assert.match(await page.evaluate(()=>window.lastCopy),/forwarding this as an FYI/)
 
  await fits()
@@ -158,9 +173,10 @@ try{
          throw Error('Word row '+w.id)
        w.uses.forEach(([id,i],n)=>{
          const item=entries.get(id)
-         const [en,zh]=(item.prompt?[item.prompt,...item.examples]:item.examples)[i]
-         if (!links.has('#'+id) || rows[n].querySelector('strong').textContent!==item.focus[i] ||
-             rows[n].querySelector('button').dataset.copy!==en || rows[n].querySelector('.zh').textContent!==zh ||
+         const [en,zh,clip]=(item.prompt?[item.prompt,...item.examples]:item.examples)[i]
+         if (!clip || rows[n].querySelector('[data-audio]')?.dataset.audio!==clip ||
+             !links.has('#'+id) || rows[n].querySelector('strong').textContent!==item.focus[i] ||
+             rows[n].querySelector('[data-copy]').dataset.copy!==en || rows[n].querySelector('.zh').textContent!==zh ||
              seen.has(id+':'+i)) throw Error('Word example '+w.id)
          seen.add(id+':'+i)
        })
@@ -177,7 +193,7 @@ try{
  await page.waitForSelector('.usage')
  assert.equal(await page.locator('.vocab-row summary span').innerText(),'忙得抽不开身')
  assert.equal(await page.locator('.usage .line').count(),2)
- await click('.usage .line button')
+ await click('.usage .line [data-copy]')
  assert.match(await page.evaluate(()=>window.lastCopy),/tied up until noon/)
  await click('.vocab-row [data-fav]')
  await click('.usage a[href="#R01"]')
@@ -274,6 +290,6 @@ try{
  await page.waitForSelector('[data-fav="T11"]')
  assert.deepEqual(errors,[])
  await page.close()
- console.log(width,'PASS: 476 bold phrases and intact bilingual pairs, copy payload (clipboard stub), favorites, search, reset, source, chapter, keys, all 80 lessons, vocabulary, recall, word filters, glossary, scene counts, hot/read/all filters, no overflow')
+ console.log(width,'PASS: 476 linked recordings, bold phrases and intact bilingual pairs, copy payload (clipboard stub), favorites, search, reset, source, chapter, keys, all 80 lessons, vocabulary, recall, word filters, glossary, scene counts, hot/read/all filters, no overflow')
  }
 }finally{await browser.close()}

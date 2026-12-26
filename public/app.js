@@ -44,6 +44,8 @@ const paths = {
   guide:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm0-10v5m0-9v.5',
   download:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
   share:'M12 15V3m-5 5 5-5 5 5M5 11H3v10h18V11h-2',
+  speak:'M3 9h4l5-4v14l-5-4H3zM16 8.5a5 5 0 0 1 0 7M19 5.5a9 9 0 0 1 0 13',
+  stop:'M6 6h12v12H6z',
   copy:'M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2Zm5-4V3H5Q3 3 3 5v10h1',
   prev:'m14.5 6-6 6 6 6', next:'m9.5 6 6 6-6 6', done:'m4 12 5 5L20 6', close:'M5 5l14 14M5 19 19 5'
 }
@@ -76,17 +78,67 @@ function menu(id) {
       ${action('分享外企英语','share','id="share" aria-haspopup="dialog"')}
       <div class="links">
         <a href="https://github.com/holynova/office-english" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#guide" aria-label="关于外企英语 v0.3.4" title="关于">v0.3.4</a>
+        <a href="#guide" aria-label="关于外企英语 v0.3.5" title="关于">v0.3.5</a>
       </div>
     </footer>`
   $('#topics [aria-current]')?.scrollIntoView({block:'nearest'})
 }
 
-function line([en,zh], focus) {
+let playing, noticeTimer
+let disclosed=false
+
+function notify(message) {
+  clearTimeout(noticeTimer)
+  $('#notice').textContent=message
+  noticeTimer=setTimeout(()=>{ $('#notice').textContent='' },2200)
+}
+
+function stopAudio() {
+  if (!playing) return
+  const {player,button}=playing
+  playing=null
+  player.pause()
+  player.removeAttribute('src')
+  player.load()
+  button.innerHTML=icon('speak')
+  button.setAttribute('aria-label',button.title='播放英文（AI 配音）')
+  button.classList.remove('playing')
+}
+
+async function speak(button) {
+  const same=playing?.button===button
+  stopAudio()
+  if (same) return
+  const player=new Audio('audio/'+button.dataset.audio)
+  playing={player,button}
+  button.innerHTML=icon('stop')
+  button.setAttribute('aria-label',button.title='停止播放')
+  button.classList.add('playing')
+  player.onended=()=>{ if (playing?.player===player) stopAudio() }
+  const failed=()=>{
+    if (playing?.player!==player) return
+    stopAudio()
+    notify('播放失败，请重试')
+  }
+  player.onerror=failed
+  try {
+    await player.play()
+    if (playing?.player===player && !disclosed) {
+      disclosed=true
+      notify('英文由 AI 配音')
+    }
+  } catch { failed() }
+}
+window.addEventListener('pagehide',stopAudio)
+
+function line([en,zh,clip], focus) {
   const english = esc(en).replace(esc(focus),'<strong>$&</strong>')
   return `<div class="line">
     <div><p lang="en">${english}</p><p class="zh">${esc(zh)}</p></div>
-    ${action('复制英文','copy',`data-copy="${esc(en)}"`)}
+    <div class="line-tools">
+      ${clip?action('播放英文（AI 配音）','speak',`data-audio="${esc(clip)}"`):''}
+      ${action('复制英文','copy',`data-copy="${esc(en)}"`)}
+    </div>
   </div>`
 }
 
@@ -157,6 +209,7 @@ function wordRow(w) {
 // Only render the sentences the reader opens. The examples stay in the book.
 view.addEventListener('toggle',e => {
   const d=e.target
+  if (!d.open && playing && d.contains(playing.button)) stopAudio()
   if (!d.open || !d.dataset.word || d.children.length>1) return
   const w=byWord.get(d.dataset.word), full=byId.get(w.id)?.full
   const examples=w.uses.map(([id,i]) => {
@@ -252,7 +305,7 @@ function guide() {
     <p>例句和翻译由编者独立编写。工作情境参考${external('https://www.xiaohongshu.com/user/profile/572453e350c4b41cb36287a2','圆乐的公开主页')}，程序员专题为原创。原帖可能需要登录。</p>
     <p>2026 年 12 月 26 日收录 ${sources.length} 条题名，抽读 ${read.length} 条配文和画面字幕，包括 ${sets.hot.length} 条至少 500 赞的笔记。原帖时间点为估算，未听写音轨。其余 ${sources.length-read.length} 条仅按标题分类。</p>
     <p>术语参考 ${external('https://dictionary.cambridge.org/dictionary/english/tbd?topic=schedules-and-agendas','Cambridge Dictionary')}、${external('https://docs.github.com/en/pull-requests/reference/pull-request-reviews','GitHub')} 和 ${external('https://sre.google/sre-book/service-level-objectives/','Google SRE')}。</p>
-    <p>插图使用 OpenAI ImageGen 生成。本站用 Umami 统计访问和分享操作，搜索词与收藏只留在当前浏览器。按 / 搜索，Esc 退出，左右方向键翻页。</p></article>`
+    <p>英文配音由 OpenAI Sound 生成，插图由 OpenAI ImageGen 生成。本站用 Umami 统计访问和分享操作，搜索词与收藏只留在当前浏览器。按 / 搜索，Esc 退出，左右方向键翻页。</p></article>`
 }
 
 function content(id) {
@@ -270,6 +323,7 @@ function content(id) {
 }
 
 function toggleMenu(open) {
+  if (open) stopAudio()
   document.body.classList.toggle('open',open)
   $('#menu').setAttribute('aria-expanded',String(open))
   $('#menu').innerHTML = icon(open?'close':'menu')
@@ -277,6 +331,7 @@ function toggleMenu(open) {
 }
 
 function render() {
+  stopAudio()
   const id = route(), key = query.value.trim(), where = id.startsWith('term-')?'terms':id
   toggleMenu(false)
   const learning = isVocab(where)
@@ -334,12 +389,13 @@ document.addEventListener('click',async event => {
     else location.hash=scenes[0].id
     return
   }
+  if (el.dataset.audio) return speak(el)
   if (el.dataset.copy) {
     try {
       await navigator.clipboard.writeText(el.dataset.copy)
       el.innerHTML=icon('done')
-      $('#notice').textContent='已复制'
-      setTimeout(() => { el.innerHTML=icon('copy'); $('#notice').textContent='' },1200)
+      notify('已复制')
+      setTimeout(() => { el.innerHTML=icon('copy') },1200)
     } catch { window.prompt('复制',el.dataset.copy) }
     return
   }
@@ -350,7 +406,9 @@ document.addEventListener('click',async event => {
     try { localStorage.setItem('inpractice',JSON.stringify([...saved])) }
     catch { $('#notice').textContent='浏览器未允许保存，收藏仅在本页有效' }
     if (route()==='vocab-saved' && !saved.has(id)) {
-      el.closest('.vocab-row').remove()
+      const row=el.closest('.vocab-row')
+      if (playing && row.contains(playing.button)) stopAudio()
+      row.remove()
       const count=view.querySelectorAll('.vocab-row').length
       if (count) $('.word-tools span').textContent=count
       else render()
