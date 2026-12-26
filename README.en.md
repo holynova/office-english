@@ -1,0 +1,42 @@
+# Office English
+
+[中文](README.md) · [PDF](public/office-english.pdf) · [GitHub](https://github.com/holynova/office-english)
+
+A colleague asks if you have a minute. Would you rather arrange a call or ask for details in writing? This handbook for Chinese speakers puts three possible replies side by side, with the reusable English phrase in bold and a Chinese translation below.
+
+![Three ways to respond to an interruption](assets/screenshot.png)
+
+[Mobile view](assets/mobile.png)
+
+## Try a reply
+
+> I'm **in the middle of** something. Can I call you back at three?
+>
+> 我手上正忙。三点给你回电话行吗？
+
+> Yes. Could you **focus on the retry logic**? The rest is mostly renaming.
+>
+> 可以。能重点看一下重试逻辑吗？剩下的主要是改名。
+
+The 154-page illustrated book covers 62 everyday situations and 12 engineering conversations, from code reviews to incidents. Each of the 52 abbreviations has three examples. In total there are 378 bilingual examples and 74 conversation starters.
+
+Press `/` to search for a Chinese phrase or a term like PR. Use the arrow keys to turn pages. Bookmarks stay in the current browser and are separate for each site and offline copy.
+
+## Run locally
+
+Open [public/index.html](public/index.html) directly. To rebuild, install Python 3, Node.js, pnpm, Chrome and fonts with Chinese glyphs.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm run build
+pnpm test
+pnpm start
+```
+
+The local site runs on port 48761. Edit the [scenarios](book/scenes.json) and [glossary](book/terms.json). Keep IDs and search aliases stable. The build updates the reader, CSV files and PDF.
+
+## Credits
+
+The topic index draws on [圆乐 on Xiaohongshu](https://www.xiaohongshu.com/user/profile/572453e350c4b41cb36287a2). Of 535 indexed posts, 240 were reviewed using captions and sampled frames, including all 110 showing at least 500 likes. The remaining 295 were classified by title alone. The dialogues, translations and engineering chapter were written independently. Original posts belong to their authors. For personal study.
+
+[Research notes](research/圆乐内容分析.md) · [Method](research/方法与验收.md) · [Examples](research/双语例句.csv) · [Illustrations](design/illustrations.md) · [Terms of use](LICENSE)

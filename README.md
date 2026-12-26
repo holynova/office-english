@@ -1,0 +1,42 @@
+# 外企英语
+
+[English](README.en.md) · [PDF 全书](public/office-english.pdf) · [GitHub](https://github.com/holynova/office-english)
+
+同事问你有没有空，你想晚点聊，还是希望他先把问题写下来？这本中英对照手册把同一句开场白放进三种不同的回应里。英文加粗的部分可以直接换到下一次对话中。
+
+![忙碌与拒绝，三种回应和中文翻译](assets/screenshot.png)
+
+[手机阅读效果](assets/mobile.png)
+
+## 从一句话开始
+
+> I'm **in the middle of** something. Can I call you back at three?
+>
+> 我手上正忙。三点给你回电话行吗？
+
+> Yes. Could you **focus on the retry logic**? The rest is mostly renaming.
+>
+> 可以。能重点看一下重试逻辑吗？剩下的主要是改名。
+
+62 个日常场景覆盖会议、邮件、跟进、拒绝和同事协作。12 个技术场景练习代码评审、发布和故障沟通。另有 52 条缩写，每条配三个完整例句，共 378 组双语例句和 74 句开场白。插图版 PDF 共 154 页。
+
+按 `/` 搜「没听懂」「催进度」或 PR。用方向键翻页。收藏只保存在当前浏览器和站点内，离线版与在线版各自保存。
+
+## 本机阅读与维护
+
+可直接打开 [public/index.html](public/index.html)。重新构建需要 Python 3、Node.js、pnpm、Chrome 和中文字体。
+
+```sh
+pnpm install --frozen-lockfile
+pnpm run build
+pnpm test
+pnpm start
+```
+
+预览端口为 48761。[场景](book/scenes.json)和[缩写](book/terms.json)按阅读顺序标记重点短语。修改时保留编号和旧标题搜索词，构建会同步网页、CSV 与 PDF。
+
+## 选题与署名
+
+参考[圆乐的公开主页](https://www.xiaohongshu.com/user/profile/572453e350c4b41cb36287a2)，整理 535 条标题，抽读其中 240 条的配文和画面，覆盖当时全部 110 条显示至少 500 赞的笔记。其余 295 条仅按标题分类。对话、译文和技术篇独立编写，原帖权利归原作者。本项目供个人学习。
+
+[选题分析](research/圆乐内容分析.md) · [核读方法](research/方法与验收.md) · [双语例句](research/双语例句.csv) · [缩写表](research/缩写.csv) · [插图说明](design/illustrations.md) · [使用范围](LICENSE)

@@ -1,0 +1,8 @@
+{
+  "name": "office-english",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "office-english.xiaosang.cc", "custom_domain": true }]
+}

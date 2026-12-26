@@ -1,0 +1,54 @@
+@page {size:660px 880px;margin:0}
+* {box-sizing:border-box}
+body {margin:0;color:#202124;font:16px/1.6 'PingFang SC',sans-serif;-webkit-print-color-adjust:exact}
+section {width:660px;height:880px;padding:34px 48px;break-after:page}
+section:last-child {break-after:auto}
+header,footer,.indexhead,.toc {display:flex;justify-content:space-between;align-items:center}
+header,footer,small,.source {font:13px/1.5 'PingFang SC',sans-serif;color:#64676d}
+header {border-bottom:1px solid #e4e4e6;padding-bottom:12px}
+footer {border-top:1px solid #e4e4e6;padding-top:10px}
+main {height:752px;position:relative;padding:22px 0}
+a,b,i {color:#885300;text-decoration:none}
+h1,h2,p {margin:0}
+h1 {font-size:30px;line-height:1.35;margin:8px 0 22px;letter-spacing:-.025em}
+h2 {font-size:20px}
+i {font:18px/1.4 -apple-system,sans-serif}
+.cover header,.cover footer {visibility:hidden}
+.cover main {display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.cover img {width:375px;height:250px}
+.lesson h1 {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lesson h1 img {flex-shrink:0}
+.word h2 img {float:right;width:81px;height:54px}
+.cover h1 {font-size:74px;margin:30px 0 4px}
+.cover p {font-size:20px;color:#626469}
+.cover main a {margin-top:90px}
+.intro main {line-height:1.85}
+.intro p {margin:9px 0}
+.intro h2 {margin:30px 0 8px}
+.index main {padding-top:12px}
+.indexhead h1 {margin:0;font-size:26px}
+.indexhead a,.toc {font-size:14px}
+.index h2 {font-size:17px;line-height:1.45;margin:9px 0 3px}
+.toc {line-height:19px;color:#343437}
+.toc b {font-size:12px;font-weight:400}
+.pair {color:#65676b;font-size:14px;line-height:1.55}
+.english {font:450 20px/1.37 -apple-system,sans-serif;color:#202124;margin:0 0 6px}
+blockquote {border-left:3px solid #e7ad49;margin:0 0 10px;padding:0 0 0 15px}
+strong {font-weight:700;color:#202124}
+blockquote .english {font-size:17px;color:#505359}
+.lesson .english {text-wrap:balance}
+.lesson main>.pair {padding:16px 0;border-bottom:1px solid #e4e4e6}
+aside {font-size:14px;line-height:1.65;margin:18px 0 10px}
+.word {height:354px;padding:10px 0;font-size:14px;border-bottom:1px solid #e4e4e6}
+.word h2 {font-size:22px}
+.word h2 span {font-size:16px;font-weight:450}
+.word .pair {margin:12px 0}
+.word .english {font-size:16px;margin:0 0 1px}
+.word i {font-size:15px}
+.word:last-child,.entry:last-child {border:0}
+.notes main {display:flex;flex-direction:column;justify-content:space-evenly}
+.entry {font-size:15px;padding:14px 0;border-bottom:1px solid #e4e4e6;flex-shrink:0}
+.entry b {font:12px monospace;color:#65676b}
+.entry i {font-size:15px}
+.entry p {margin:4px 0}
+.entry a {font-weight:600}

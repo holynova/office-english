@@ -1,0 +1,72 @@
+import {chromium} from 'playwright-core'
+import fs from 'node:fs'
+import vm from 'node:vm'
+import path from 'node:path'
+const {scenes,terms,chapters,sources}=vm.runInNewContext(fs.readFileSync('public/data.js','utf8')+'book')
+const notes=sources.filter(n=>n.at)
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const art=key=>`<img src="../public/illustrations/${key}.webp" alt="" width="114" height="76">`
+const pages=[]
+function add(id,section,body,css=''){
+ const page=String(pages.length+1).padStart(2,'0')
+ pages.push(`<section id="${id}" class="${css}"><header><a href="#contents">外企英语</a><span>${section}</span></header><main>${body}</main><footer><a href="#contents">返回目录 ↗</a><b>${page}</b></footer></section>`)
+}
+function origin(s){
+ return s.refs.map(id=>`<a href="#${id}">${id} · ${notes.find(x=>x.no===id).at}</a>`).join('　')||'原创补充'
+}
+const sections=[['R','B'],['E','C','A'],['D','T']]
+const first=3+sections.length
+const gloss=first+scenes.length
+const appendix=gloss+Math.ceil(terms.length/2)
+const contents=(label,id,page)=>`<a class="toc" href="#${id}"><span>${label}</span><b>${page}</b></a>`
+add('cover','',`${art('R')}<h1>外企英语</h1><p>${scenes.length} 个工作场景　·　${terms.length} 条缩写</p><a href="#contents">目录 →</a>`,'cover')
+add('intro','同事沟通',`<h1>“说过”和“定了”</h1>
+<h2>第一次听说</h2><i>This is <strong>the first I've heard of</strong> the change.</i><p>我第一次听说这项变动。</p>
+<h2>谈过，还没定</h2><i>We discussed the option, but we <strong>didn't agree to</strong> it.</i><p>我们讨论过这个选项，但没有同意。</p>
+<h2>双方同意了，还差批准</h2><i>Both teams agree. We're waiting for Finance to <strong>sign off</strong>.</i><p>两个团队都同意了，还在等财务批准。</p>`,'intro')
+for (const [j,keys] of sections.entries()){
+ const next=j+1===sections.length?0:j+1
+ const links=sections.map((_,i)=>i===j?'':`<a href="#contents${i?i+1:''}">${['忙与开会','邮件与协作','日常与技术'][i]} ↗</a>`).join('　')
+ add(j?'contents'+(j+1):'contents',`目录　0${j+1} / 0${sections.length}`,`<div class="indexhead"><h1>目 录</h1><div>${links}</div></div>`+keys.map(key=>`<h2>${key}　${chapters[key]}</h2>`+scenes.map((s,i)=>s.id[0]===key?contents(s.title,s.id,i+first):'').join('')).join('')+(next===0?contents('G　缩写速查','gloss',gloss)+contents('Y　圆乐 · 阅读笔记','appendix',appendix):''),'index')
+}
+const line=([en,zh],focus)=>`<div class="pair"><p class="english">${esc(en).replace(esc(focus),'<strong>$&</strong>')}</p><p>${esc(zh)}</p></div>`
+for(const s of scenes){
+ add(s.id,chapters[s.id[0]],`<h1>${esc(s.title)}${s.id.endsWith("01")?art(s.id[0]):""}</h1>
+ <blockquote>${line(s.prompt,s.focus[0])}</blockquote>
+ ${s.examples.map((pair,i)=>line(pair,s.focus[i+1])).join('')}
+ <aside>${esc(s.tip)}</aside><div class="source">${origin(s)}</div>`,'lesson')
+}
+for(let i=0;i<terms.length;i+=2){
+ add(i?'gloss'+i:'gloss','缩写',terms.slice(i,i+2).map(t=>`<div class="word">
+ <h2>${t.id==="G01"?art("G"):""}${esc(t.term)}　<span>${esc(t.zh)}</span></h2><i>${esc(t.full)}</i>
+ ${t.examples.map((pair,i)=>line(pair,t.focus[i])).join('')}<small>${esc(t.tip)}　${origin(t)}</small></div>`).join(''),'words')
+}
+const per=5
+for(let i=0;i<notes.length;i+=per){
+ add(i?'notes'+i:'appendix','圆乐 · 原帖摘记',notes.slice(i,i+per).map(s=>`<div class="entry" id="${s.no}"><b>${s.no}　·　约 ${s.at}　·　${s.likes} 赞</b>　<a href="${s.url}">${esc(s.title)} ↗</a><p>${s.summary}</p><i>${esc(s.keys)}</i></div>`).join(''),'notes')
+}
+add('refs','资料与方法',`<h1>这本手册如何编写</h1><p>选题来自<a href="https://www.xiaohongshu.com/user/profile/572453e350c4b41cb36287a2">小红书 · 圆乐的公开主页 ↗</a>。2026 年 12 月 26 日在浏览器中读到 ${sources.length} 个不同的笔记编号，选取 ${notes.length} 条视频抽读配文与画面字幕。抽样间隔一至两秒，时间点供回看。含全部 ${notes.filter(s=>s.hot).length} 条主页显示至少 500 赞的笔记。未逐字听写音轨，未核读其余笔记。</p><p>原帖标题可点击。若平台要求登录或链接失效，请在作者主页按标题查找。Y 编号表示选题关联，英语对话、译文和使用建议为编者独立撰写。插图由 OpenAI ImageGen 生成。本书供个人学习，未经原作者审定。</p><h2>术语参考</h2>
+<p><a href="https://dictionary.cambridge.org/dictionary/english/tbd?topic=schedules-and-agendas">Cambridge Dictionary · TBD ↗</a>　　 <a href="https://dictionary.cambridge.org/dictionary/english/tbc?topic=schedules-and-agendas">TBC ↗</a></p>
+<p>GitHub　<a href="https://docs.github.com/en/pull-requests/reference/pull-request-reviews">Pull request reviews ↗</a>　　 <a href="https://docs.github.com/en/actions/get-started/continuous-integration">CI ↗</a></p>
+<p>Google SRE　<a href="https://sre.google/sre-book/service-level-objectives/">Service level objectives ↗</a>　　 <a href="https://sre.google/sre-book/managing-incidents/">故障管理 ↗</a></p><p><a href="https://developer.mozilla.org/en-US/docs/Glossary/API">MDN · API ↗</a></p>`,'intro')
+const html=`<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>外企英语</title><style>${fs.readFileSync('book/print.css','utf8')}</style><body>${pages.join('')}</body></html>`
+fs.mkdirSync('.work',{recursive:true})
+fs.writeFileSync('.work/book.html',html)
+const browser=await chromium.launch({channel:'chrome'})
+try{
+ const p=await browser.newPage()
+ await p.goto(new URL('../.work/book.html',import.meta.url).href)
+ if(!await p.evaluate(()=>[...document.images].every(img=>img.naturalWidth>0))) throw Error('Missing illustration')
+ const expected=[...scenes,...terms].flatMap(item=>item.focus)
+ const emphasized=await p.$$eval('.english strong',els=>els.map(el=>
+   +getComputedStyle(el).fontWeight>+getComputedStyle(el.parentElement).fontWeight ? el.textContent : null))
+ if(emphasized.length!==expected.length || expected.some((phrase,i)=>phrase!==emphasized[i])) throw Error('Incorrect PDF emphasis')
+ console.log(emphasized.length,'emphasized phrases in print layout')
+ const errors=await p.evaluate(()=>[...document.querySelectorAll('main,.word')].filter(el=>
+   el.scrollHeight>el.clientHeight+1 || el.scrollWidth>el.clientWidth+1 ||
+   el.lastElementChild.getBoundingClientRect().bottom>el.getBoundingClientRect().bottom+1
+ ).map(el=>[el.closest('section').id,el.scrollHeight-el.clientHeight]))
+ if(errors.length)throw Error(JSON.stringify(errors))
+ await p.pdf({path:path.resolve('public/office-english.pdf'),preferCSSPageSize:true,printBackground:true,outline:true,tagged:true})
+ console.log(pages.length,'pages')
+}finally{await browser.close()}
